@@ -64,6 +64,8 @@ Sin banderas ni logos (no hay). `theme` opcional por escena: 0–3 o "tip" para 
 ## Voz clonada del creador (Shorts educativos y videos largos; NO para MONEticias)
 Modelo Chatterbox Multilingual (Resemble AI, licencia MIT, uso comercial permitido), local en CPU, gratis.
 Necesita acceso de red a pypi, huggingface.co y *.hf.co. Velocidad aprox. 10× tiempo real (Short de 60 s ≈ 10 min).
+Cada frase se verifica transcribiéndola (faster-whisper) y se regenera si faltan palabras.
+Ajustes aprobados por Carlos (2 dic): `"voice_exaggeration": 0.8, "voice_cfg": 0.35` en el JSON y referencia = primeros 12 s de su muestra (la parte más expresiva). Escribe los `say` con ¡! y preguntas para dar emoción.
 Chatterbox añade una marca de agua inaudible (Perth) que identifica el audio como generado por IA.
 ```
 python3 noticias/voz_clon.py --ref muestra.m4a voz/carlos.ref.wav        # prepara 12 s de referencia
