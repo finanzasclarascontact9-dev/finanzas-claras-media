@@ -3,8 +3,8 @@
  "ticker": "PESO $19.67 ▼ 4.6% EN NOV  •  BOLSA IPC 71,948 ▲ 3.11% EN NOV  •  INGRESOS DEL GOBIERNO −1.7% REAL ENE–OCT  •  IVA +14%",
  "lines": [
   {
-   "say": "¡Hola! Soy MONE, y estas son las tres noticias de finanzas más importantes de hoy, lunes treinta de noviembre.",
-   "cap": "¡Hola! Soy MONE: las 3 noticias de finanzas de hoy",
+   "say": "¡Hola! Soy MONE, y esto es MONEticias: las tres noticias de finanzas más importantes de hoy, lunes treinta de noviembre.",
+   "cap": "¡Hola! Soy MONE y esto es MONEticias 📰",
    "scene": {
     "type": "intro"
    }
@@ -240,12 +240,12 @@
    }
   },
   {
-   "say": "Sígueme para entender las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
-   "cap": "Sígueme: noticias de finanzas cada mañana en 1 minuto",
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
    "scene": {
     "type": "outro",
     "title": "SÍGUEME",
-    "text": "Noticias de finanzas cada mañana, explicadas en 1 minuto"
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
    }
   }
  ]

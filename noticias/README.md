@@ -1,4 +1,6 @@
-# Noticias diarias con MONE (0 créditos)
+# MONEticias — noticias diarias con MONE (0 créditos)
+
+Nombre de la sección: **MONEticias** (MONE + noticias). Lema: "Las 3 noticias de tu lana en 1 minuto". Hashtag fijo: #MONEticias.
 
 Video vertical 1080x1920 (~60-75 s) "Las 3 noticias de finanzas de hoy" presentado por MONE.
 

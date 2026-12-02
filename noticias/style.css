@@ -6,7 +6,7 @@ body{width:1080px;height:1920px;overflow:hidden;background:var(--navy);font-fami
 .hdr{position:absolute;top:110px;left:60px;right:60px;height:110px;display:flex;align-items:center;gap:22px}
 .live{background:var(--red);color:#fff;font-weight:700;font-size:34px;padding:8px 22px;border-radius:12px;letter-spacing:2px;display:flex;align-items:center;gap:12px}
 .dot{width:16px;height:16px;border-radius:50%;background:#fff}
-.brand{font-weight:700;font-size:38px;letter-spacing:6px;color:var(--yel)}
+.brand{font-weight:700;font-size:34px;letter-spacing:4px;color:var(--yel)}
 .date{margin-left:auto;font-weight:600;font-size:32px;color:var(--light)}
 .line{position:absolute;top:232px;left:60px;right:60px;height:6px;background:var(--yel);transform-origin:left}
 .scene{position:absolute;left:0;right:0;top:270px;height:800px;opacity:0}

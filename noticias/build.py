@@ -68,7 +68,7 @@ def scene(i,sc):
     if T=='intro':
         im=imgs(sc) or ['dollar-banknote','coin','money-bag','chart-increasing','newspaper']
         rain=''.join(f'<div class="rain" data-d="{RNG.uniform(0,1.6):.2f}" data-r="{RNG.randint(-200,200)}" style="left:{RNG.randint(-40,980)}px">{icon(im[k%len(im)],RNG.choice([110,140,170]))}</div>' for k in range(16))
-        return rain+f'<div class="namecard"><div class="n">MONE</div><div class="s">Las <span class="yel">{len([l for l in LINES if l["scene"].get("badge")])} noticias</span> de finanzas de hoy</div></div>'
+        return rain+f'<div class="namecard"><div class="n" style="font-size:112px;letter-spacing:3px">MONE<span style="color:#fff">ticias</span></div><div class="s">Las <span class="yel">{len([l for l in LINES if l["scene"].get("badge")])} noticias</span> de finanzas de hoy</div></div>'
     if T=='outro':
         im=imgs(sc) or ['party-popper','money-bag','star-struck','coin']
         conf=''
@@ -76,7 +76,7 @@ def scene(i,sc):
             import math
             a=-3.1416*RNG.uniform(.05,.95);r=RNG.uniform(350,620)
             conf+=f'<div class="part" style="top:840px" data-x="{math.cos(a)*r:.0f}" data-y="{math.sin(a)*r:.0f}" data-r="{RNG.randint(-300,300)}">{icon(im[k%len(im)],RNG.choice([100,130,160]))}</div>'
-        return conf+f'<div class="namecard"><div class="n" style="font-size:96px">{e(sc.get("title","SÍGUEME"))}</div><div class="s">{e(sc.get("text","Noticias de finanzas cada mañana"))}</div></div>'
+        return conf+f'<div class="namecard"><div class="n" style="font-size:96px">{e(sc.get("title","SÍGUEME"))}</div><div class="s">{e(sc.get("text","MONEticias: noticias de finanzas cada mañana en 1 minuto"))}</div></div>'
     o+=head(sc)
     im=imgs(sc)
     if im:
@@ -140,7 +140,7 @@ IMGS=''.join(f'<img id="m_{p}_{k}" src="assets/{p}_{k}.png">' for p in ['firma',
 TK=e(EP['ticker']);TK=(TK+' &nbsp;•&nbsp; ')*3
 CSS=open(os.path.join(HERE,'style.css')).read()
 html=f'''<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body><div id="root">{BG}<div class="rays" id="rays"></div><div class="grid"></div><div class="prog" id="prog"></div>
-<div class="hdr" id="hdr"><div class="live"><div class="dot" id="ldot"></div>NOTICIAS</div><div class="brand">FINANZAS CLARAS</div><div class="date">{e(EP["date_label"])}</div></div>
+<div class="hdr" id="hdr"><div class="live"><div class="dot" id="ldot"></div>MONEticias</div><div class="brand">FINANZAS CLARAS</div><div class="date">{e(EP["date_label"])}</div></div>
 <div class="line" id="hline"></div>{SC}
 <div id="mone"><div id="monej">{IMGS}</div></div><div class="bubble" id="bub">{CAPS}</div>
 <div class="ticker"><div class="tlabel">HOY</div><div id="tk">{TK}</div></div>
