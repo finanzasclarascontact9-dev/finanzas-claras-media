@@ -6,8 +6,14 @@ Video vertical 1080x1920 (~60-75 s) "Las 3 noticias de finanzas de hoy" presenta
 bash noticias/make.sh episodio.json salida.mp4     # ~3-4 min
 ```
 
-Todo es gratis: voz Kokoro local (`em_alex`), música de noticiero generada por código (`music.py`),
-animación GSAP capturada con Playwright, mezcla ffmpeg. `make.sh` instala lo que falte.
+Todo es gratis: voz Kokoro local (`em_alex`), música de noticiero y efectos de sonido generados por código
+(`music.py`, `sfx.py`), imágenes = iconos 3D Fluent Emoji de Microsoft (licencia MIT, paquete npm
+`@iconify-json/fluent-emoji`), animación GSAP capturada con Playwright, mezcla ffmpeg. `make.sh` instala lo que falte.
+
+Ritmo "dinámico": cada noticia cambia el color de fondo (azul → verde → morado; el tip en ámbar), rayos girando,
+barra de progreso arriba, transición con barrido amarillo + flash y *whoosh* al empezar cada noticia, la imagen
+principal entra grande con explosión de iconos y *pop*, luego queda de fondo; a media escena aparece un sticker;
+los contadores terminan con *ding* y "golpe" de cámara; MONE brinca en cada cambio de escena.
 
 ## episodio.json
 
@@ -33,6 +39,19 @@ animación GSAP capturada con Playwright, mezcla ffmpeg. `make.sh` instala lo qu
 | `outro` | title, text |
 
 Colores: red, green, yel, white, panel. Títulos ≤ 30 caracteres; pills ≤ 32.
+
+### Imágenes (`img`) — OBLIGATORIO en cada escena de noticia
+Cada `scene` (excepto intro/outro, donde es opcional) lleva `"img": ["icono-principal", "icono-2", "icono-3"]`
+(1 a 3 nombres de Fluent Emoji). El 1.º entra grande y queda de fondo; el 2.º es el sticker; todos salen en la explosión.
+Elige íconos que ilustren literalmente la noticia. Si un nombre no existe, `build.py` se detiene y sugiere parecidos.
+Catálogo útil (hay 3,000+; cualquiera de https://icon-sets.iconify.design/fluent-emoji/ sirve):
+- Dinero: `dollar-banknote` `euro-banknote` `money-bag` `money-with-wings` `coin` `heavy-dollar-sign` `currency-exchange` `credit-card` `atm-sign` `receipt` `purse` `bank`
+- Mercados: `chart-increasing` `chart-decreasing` `bar-chart` `rocket` `fire` `trophy` `police-car-light` `warning`
+- Gobierno/leyes: `classical-building` `balance-scale` `scroll` `memo` `newspaper` `megaphone` `check-mark-button` `cross-mark` `prohibited`
+- Precios/consumo: `shopping-cart` `shopping-bags` `fuel-pump` `oil-drum` `high-voltage` `electric-plug` `taco` `ear-of-corn` `egg` `tomato` `avocado` `bread` `pill` `house` `wrapped-gift` `christmas-tree`
+- Comercio/empleo: `ship` `package` `delivery-truck` `factory` `briefcase` `office-building` `construction` `airplane` `globe-showing-americas`
+- Transporte/otros: `automobile` `motorway` `bus` `mobile-phone` `laptop` `robot` `light-bulb` `calendar` `alarm-clock` `thinking-face` `magnifying-glass-tilted-right`
+Sin banderas ni logos (no hay). `theme` opcional por escena: 0–3 o "tip" para forzar el color de fondo.
 
 ## Reglas editoriales
 - Solo datos verificados en al menos una fuente del día; la fuente va en `source`. Nunca inventar cifras.

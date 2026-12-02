@@ -30,6 +30,27 @@ gs=os.path.join(HERE,'node_modules/gsap/dist/gsap.min.js')
 shutil.copy(gs if os.path.exists(gs) else os.path.join(W,'node_modules/gsap/dist/gsap.min.js'),A)
 
 e=H.escape
+# ---- imágenes: iconos 3D Fluent Emoji (Microsoft, licencia MIT) vía @iconify-json/fluent-emoji
+ICJ=next(x for x in [os.path.join(HERE,'node_modules/@iconify-json/fluent-emoji/icons.json'),os.path.join(W,'node_modules/@iconify-json/fluent-emoji/icons.json')] if os.path.exists(x))
+ICONS=json.load(open(ICJ));AL=ICONS.get('aliases',{})
+def icon(name,size,cls='',style=''):
+    n=name
+    while n in AL and n not in ICONS['icons']:n=AL[n]['parent']
+    if n not in ICONS['icons']:
+        import difflib;raise SystemExit(f'Icono desconocido "{name}". Parecidos: {difflib.get_close_matches(name,list(ICONS["icons"]),6,.5)}')
+    ic=ICONS['icons'][n];w=ic.get('width',ICONS.get('width',32));h=ic.get('height',ICONS.get('height',32))
+    return f'<svg class="{cls}" style="{style}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{size}" height="{size}">{ic["body"]}</svg>'
+import random
+RNG=random.Random(11)
+def imgs(sc):return sc.get('img') or []
+# tema de color por bloque de noticia (cambia el fondo en cada noticia)
+THEMES={0:('#1a2d5e','#081024','#FFD54A'),1:('#123a7a','#06102a','#4FC3FF'),2:('#0e5a4e','#04161a','#3DDC97'),3:('#4a2378','#120724','#C08BFF'),'tip':('#6a4a08','#1a1003','#FFD54A')}
+TH=[];cur=0
+for l in LINES:
+    sc=l['scene']
+    if sc.get('badge'):cur=sc['badge']
+    t=sc.get('theme') or ('tip' if sc.get('title','').upper().startswith('TIP') else (0 if sc['type'] in ('intro','outro') else cur))
+    TH.append(t if t in THEMES else 0)
 COL={'red':'var(--red)','green':'var(--green)','yel':'var(--yel)','white':'#fff','panel':'var(--panel)'}
 def pill(p,size=44):
     c=p.get('color','red');fg='var(--navy)' if c in('green','yel') else '#fff'
@@ -45,10 +66,21 @@ def cnt(c):
 def scene(i,sc):
     T=sc['type'];o=''
     if T=='intro':
-        return f'<div class="namecard"><div class="n">MONE</div><div class="s">Las <span class="yel">{len([l for l in LINES if l["scene"].get("badge")])} noticias</span> de finanzas de hoy</div></div>'
+        im=imgs(sc) or ['dollar-banknote','coin','money-bag','chart-increasing','newspaper']
+        rain=''.join(f'<div class="rain" data-d="{RNG.uniform(0,1.6):.2f}" data-r="{RNG.randint(-200,200)}" style="left:{RNG.randint(-40,980)}px">{icon(im[k%len(im)],RNG.choice([110,140,170]))}</div>' for k in range(16))
+        return rain+f'<div class="namecard"><div class="n">MONE</div><div class="s">Las <span class="yel">{len([l for l in LINES if l["scene"].get("badge")])} noticias</span> de finanzas de hoy</div></div>'
     if T=='outro':
-        return f'<div class="namecard"><div class="n" style="font-size:96px">{e(sc.get("title","SÍGUEME"))}</div><div class="s">{e(sc.get("text","Noticias de finanzas cada mañana"))}</div></div>'
+        im=imgs(sc) or ['party-popper','money-bag','star-struck','coin']
+        conf=''
+        for k in range(14):
+            import math
+            a=-3.1416*RNG.uniform(.05,.95);r=RNG.uniform(350,620)
+            conf+=f'<div class="part" style="top:840px" data-x="{math.cos(a)*r:.0f}" data-y="{math.sin(a)*r:.0f}" data-r="{RNG.randint(-300,300)}">{icon(im[k%len(im)],RNG.choice([100,130,160]))}</div>'
+        return conf+f'<div class="namecard"><div class="n" style="font-size:96px">{e(sc.get("title","SÍGUEME"))}</div><div class="s">{e(sc.get("text","Noticias de finanzas cada mañana"))}</div></div>'
     o+=head(sc)
+    im=imgs(sc)
+    if im:
+        o=f'<div class="ghost">{icon(im[0],560)}</div>'+o
     if T=='stat':
         c=sc['counter'];col=COL.get(c.get('color','white'))
         o+=(f'<div class="card" style="left:90px;right:90px;top:190px;height:330px;text-align:center">'
@@ -89,19 +121,43 @@ def scene(i,sc):
             o+=(f'<div class="hb" style="top:{200+j*170}px"><div class="lab">{e(v["label"])}</div>'
                 f'<div class="val hbv" data-w="{wd:.0f}" style="left:0;background:{COL[c]}"></div><div class="num hbn" data-w="{wd:.0f}" style="color:{COL[c]}">{e(v["text"])}</div></div>')
     if sc.get('source'):o+=f'<div class="src">Fuente: {e(sc["source"])}</div>'
+    if im:
+        o+='<div class="glow"></div>'
+        if sc.get('badge'):
+            for k in range(12):
+                a=k/12*6.283+RNG.uniform(-.2,.2);r=RNG.uniform(380,560)
+                import math
+                o+=f'<div class="part" data-x="{math.cos(a)*r:.0f}" data-y="{math.sin(a)*r:.0f}" data-r="{RNG.randint(-260,260)}">{icon(im[k%len(im)],RNG.choice([90,110,130]))}</div>'
+        ex=''.join(icon(x,200,'sub',f'margin:0 -10px') for x in im[1:3])
+        o+=f'<div class="stk">{icon(im[1] if len(im)>1 else im[0],150)}</div>'
+        o+=f'<div class="hero">{icon(im[0],420)}<div class="subs">{ex}</div></div>'
     return o
-SC=''.join(f'<div class="scene" id="s{i}" {"style=\"top:0;height:1400px\"" if l["scene"]["type"] in ("intro","outro") else ""}>{scene(i,l["scene"])}</div>' for i,l in enumerate(LINES))
+SC=''.join(f'<div class="scene" id="s{i}" data-hero="{1 if imgs(l["scene"]) and l["scene"]["type"] not in ("intro","outro") else 0}" data-big="{1 if l["scene"].get("badge") or l["scene"]["type"]=="outro" else 0}" {"style=\"top:0;height:1400px\"" if l["scene"]["type"] in ("intro","outro") else ""}>{scene(i,l["scene"])}</div>' for i,l in enumerate(LINES))
+BG=''.join(f'<div class="bgl" id="bg{i}" style="background:radial-gradient(circle at 50% 30%,{THEMES[t][0]} 0%,{THEMES[t][1]} 68%);opacity:{1 if i==0 else 0}"></div>' for i,t in enumerate(TH))
+ACC=json.dumps([THEMES[t][2] for t in TH])
 CAPS=''.join(f'<span id="cap{i}">{e(l["cap"])}</span>' for i,l in enumerate(LINES))
 IMGS=''.join(f'<img id="m_{p}_{k}" src="assets/{p}_{k}.png">' for p in ['firma','contento','celebrando'] for k in range(4))
 TK=e(EP['ticker']);TK=(TK+' &nbsp;•&nbsp; ')*3
 CSS=open(os.path.join(HERE,'style.css')).read()
-html=f'''<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body><div id="root"><div class="grid"></div>
+html=f'''<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body><div id="root">{BG}<div class="rays" id="rays"></div><div class="grid"></div><div class="prog" id="prog"></div>
 <div class="hdr" id="hdr"><div class="live"><div class="dot" id="ldot"></div>NOTICIAS</div><div class="brand">FINANZAS CLARAS</div><div class="date">{e(EP["date_label"])}</div></div>
 <div class="line" id="hline"></div>{SC}
-<div id="mone">{IMGS}</div><div class="bubble" id="bub">{CAPS}</div>
+<div id="mone"><div id="monej">{IMGS}</div></div><div class="bubble" id="bub">{CAPS}</div>
 <div class="ticker"><div class="tlabel">HOY</div><div id="tk">{TK}</div></div>
-<div class="disc">Contenido educativo, no constituye asesoría financiera · Voz generada con IA</div></div>
-<script>const S={json.dumps(S)},D={json.dumps(D)},TOT={TOT},FPS=30,N={N};const MOUTH={json.dumps(MOUTH)};
+<div class="disc">Contenido educativo, no constituye asesoría financiera</div><div class="whip" id="whip"></div><div class="flash" id="flash"></div></div>
+<script>const S={json.dumps(S)},D={json.dumps(D)},TOT={TOT},FPS=30,N={N};const MOUTH={json.dumps(MOUTH)},ACC={ACC};
 {open(os.path.join(HERE,'anim.js')).read()}</script></body></html>'''
 open(W+'/index.html','w').write(html)
+# ---- efectos de sonido (deben coincidir con anim.js)
+EV=[['boom',0.05]]
+for i,l in enumerate(LINES):
+    sc=l['scene'];s0=S[i];hero=bool(imgs(sc)) and sc['type'] not in ('intro','outro');HO=.9 if hero else 0
+    if i>0:EV.append(['whoosh' if (sc.get('badge') or sc['type']=='outro') else 'swish',max(0,s0-.25)])
+    if hero:EV+=[['pop',s0],['pop',s0+HO+max(1.2,D[i]*.45)]]
+    if sc['type']=='stat':EV.append(['ding',s0+HO+.4+1.6])
+    if sc['type'] in('stat','compare','flow'):
+        n=len(sc.get('pills',[]))+len(sc.get('chips',[]))+(1 if sc.get('pill') else 0)+(1 if sc.get('note') else 0)+(2 if sc['type']=='compare' else 0)
+        for j in range(n):EV.append(['tick',s0+HO+1.6+j*max(.5,(D[i]-2.4-HO)/max(1,n))])
+    if sc['type']=='outro':EV.append(['pop',s0+.2])
+json.dump(EV,open(W+'/sfx.json','w'))
 print('total',TOT,'starts',S)
