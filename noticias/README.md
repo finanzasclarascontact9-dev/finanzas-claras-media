@@ -69,6 +69,9 @@ Chatterbox añade una marca de agua inaudible (Perth) que identifica el audio co
 python3 noticias/voz_clon.py --ref muestra.m4a voz/carlos.ref.wav        # prepara 12 s de referencia
 MONE_VOZ_REF=voz/carlos.ref.wav bash noticias/make.sh shorts/tema.json salida.mp4
 ```
-La muestra de voz NO se sube al repo (es público): `voz/` está en .gitignore.
+La muestra de voz NO se sube al repo (es público): `voz/` está en .gitignore. La referencia de Carlos está en el
+proyecto de Claude "contenido finanzas" como `claude/voz_carlos_ref_opus.b64` (opus en base64): recupérala con
+`base64 -d > voz/carlos.ref.opus && ffmpeg -i voz/carlos.ref.opus -ar 24000 -ac 1 voz/carlos.ref.wav`.
+Con voz clonada, make.sh tarda más de 10 min: córrelo con `nohup ... &` y revisa el log, porque una llamada de shell se corta a los 10 min.
 Episodios que no son noticias: `"section": "APRENDE"` (etiqueta de la cabecera), `date_label` libre, `ticker` opcional,
 y la escena `intro` usa `title`, `text`, `size` e `img`. Ejemplo: `shorts/interes_compuesto.json`.

@@ -6,7 +6,7 @@ def prep_ref(src,dst):
     # mono 24 kHz, sin silencios largos, volumen normalizado; se queda con ~12 s de habla continua
     tmp=dst+'.full.wav'
     subprocess.run(['ffmpeg','-v','error','-y','-i',src,'-ac','1','-ar','24000','-af',
-      'highpass=f=70,silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.6:stop_threshold=-45dB,loudnorm=I=-18:TP=-2',tmp],check=True)
+      'highpass=f=70,loudnorm=I=-18:TP=-2,silenceremove=start_periods=1:start_threshold=-42dB:stop_periods=-1:stop_duration=0.6:stop_threshold=-42dB,loudnorm=I=-18:TP=-2',tmp],check=True)
     import soundfile as sf;a,sr=sf.read(tmp);n=len(a)/sr
     st=min(max(0,n/2-6),max(0,n-12));subprocess.run(['ffmpeg','-v','error','-y','-ss',str(st),'-t','12','-i',tmp,dst],check=True)
     os.remove(tmp);print('referencia',dst,round(min(12,n),1),'s de',round(n,1),'s')
