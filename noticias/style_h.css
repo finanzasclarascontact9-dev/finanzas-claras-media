@@ -1,0 +1,15 @@
+/* Formato horizontal 1920x1080 para videos largos: MONE a la izquierda, gráficos a la derecha */
+body,#root{width:1920px;height:1080px}
+.hdr{top:28px;height:80px}
+.line{top:112px}
+.scene{left:800px;right:auto;width:1080px;top:150px;height:800px}
+#mone{left:70px;top:150px;width:560px;height:616px}
+.bubble{left:40px;width:720px;right:auto;top:780px;min-height:170px;font-size:36px;padding:24px 32px}
+.bubble:before{left:110px;top:-30px;border:18px solid transparent;border-bottom:30px solid #fff;border-top:0}
+.bubble span{left:32px;right:32px}
+.ticker{top:1000px;height:80px}
+#tk{font-size:34px}
+.disc{left:800px;right:40px;top:958px;text-align:right;font-size:22px}
+.rays{left:1340px;top:540px}
+.namecard{top:300px}
+.whip{width:1200px;left:-1500px}

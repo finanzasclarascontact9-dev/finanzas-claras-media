@@ -12,7 +12,7 @@ for(let i=0;i<N;i++){
   const sc=document.getElementById('s'+i),s=S[i],d=D[i],HO=sc.dataset.hero=='1'?.9:0,big=sc.dataset.big=='1';
   tl.fromTo(sc,{opacity:0,y:40,scale:1},{opacity:1,y:0,duration:.35,ease:'power2.out'},Math.max(0,s-.15));
   if(i>0){tl.to('#bg'+i,{opacity:1,duration:.4},s-.2);
-    if(big){tl.fromTo('#whip',{x:0},{x:3400,duration:.45,ease:'power2.inOut',immediateRender:false},s-.35);tl.fromTo('#flash',{opacity:.55},{opacity:0,duration:.35,immediateRender:false},s-.05);}
+    if(big){tl.fromTo('#whip',{x:0},{x:HZ?4200:3400,duration:.45,ease:'power2.inOut',immediateRender:false},s-.35);tl.fromTo('#flash',{opacity:.55},{opacity:0,duration:.35,immediateRender:false},s-.05);}
     else tl.fromTo('#flash',{opacity:.3},{opacity:0,duration:.25,immediateRender:false},s-.1);
     if(i<N-1)tl.fromTo('#monej',{y:0,scaleY:1},{y:-70,scaleY:1.06,duration:.16,yoyo:true,repeat:1,ease:'power2.out',immediateRender:false},s);}
   q('.hero',sc).forEach(h=>{
@@ -20,6 +20,11 @@ for(let i=0;i<N;i++){
     tl.to(h,{scale:1.06,duration:.22,yoyo:true,repeat:1,ease:'sine.inOut'},s+.4);
     tl.to(h,{opacity:0,scale:.3,x:360,y:-300,rotation:20,duration:.35,ease:'power3.in'},s+HO-.05);});
   q('.glow',sc).forEach(g=>{tl.fromTo(g,{opacity:0,scale:.4},{opacity:1,scale:1.15,duration:.4,immediateRender:false},s-.05);tl.to(g,{opacity:0,duration:.3},s+HO-.05)});
+  q('.chapimg',sc).forEach(k=>{tl.fromTo(k,{opacity:0,scale:.1,rotation:-30},{opacity:1,scale:1,rotation:0,duration:.5,ease:'back.out(2.5)',immediateRender:false},s);
+    tl.to(k,{y:-20,rotation:6,duration:1.2,yoyo:true,repeat:Math.max(0,Math.floor((d-.5)/1.2)),ease:'sine.inOut'},s+.5)});
+  q('.chapk',sc).forEach(k=>tl.from(k,{y:-30,opacity:0,duration:.4},s+.15));
+  q('.chapt',sc).forEach(k=>tl.from(k,{scale:.3,opacity:0,duration:.5,ease:'back.out(2)'},s+.25));
+  q('.chaps',sc).forEach(k=>tl.from(k,{y:30,opacity:0,duration:.4},s+.6));
   q('.stk',sc).forEach(k=>{const t=s+HO+Math.max(1.2,d*.45);tl.fromTo(k,{opacity:0,scale:0,rotation:-40},{opacity:1,scale:1,rotation:8,duration:.45,ease:'back.out(3)',immediateRender:false},t);
     tl.to(k,{rotation:-8,y:-12,duration:.9,yoyo:true,repeat:Math.max(0,Math.floor((d-HO-d*.45)/.9)),ease:'sine.inOut'},t+.45)});
   q('.ghost',sc).forEach(g=>{tl.fromTo(g,{opacity:0,scale:.8},{opacity:.16,scale:1,duration:.6,immediateRender:false},s+HO);
@@ -50,10 +55,10 @@ for(let i=0;i<N;i++){
 }
 // MONE: grande en intro -> esquina -> grande en cierre
 tl.from('#mone',{y:-1200,rotation:-8,duration:.9,ease:'bounce.out'},0);
-tl.to('#mone',{x:-370,y:395,scale:.5,duration:.6,ease:'power3.inOut'},S[1]-.5);
+if(!HZ)tl.to('#mone',{x:-370,y:395,scale:.5,duration:.6,ease:'power3.inOut'},S[1]-.5);
 tl.fromTo('#bub',{opacity:0,scale:.8},{opacity:1,scale:1,duration:.35,ease:'back.out(2)'},S[1]-.2);
 tl.to('#bub',{opacity:0,duration:.3},S[N-1]-.6);
-tl.to('#mone',{x:0,y:0,scale:1,duration:.7,ease:'power3.inOut'},S[N-1]-.6);
+if(!HZ)tl.to('#mone',{x:0,y:0,scale:1,duration:.7,ease:'power3.inOut'},S[N-1]-.6);
 tl.to('#mone',{rotation:4,duration:1.6,yoyo:true,repeat:Math.ceil(TOT/1.6),ease:'sine.inOut'},1);
 tl.to({},{duration:0},TOT);
 const pose=t=>t>=S[N-1]-.6?'celebrando':(t<S[1]-.5?'firma':'contento');

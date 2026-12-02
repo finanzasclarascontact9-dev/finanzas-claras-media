@@ -63,8 +63,17 @@ def head(sc):
 def cnt(c):
     return (f'<span class="cnt" data-from="{c["from"]}" data-to="{c["to"]}" data-dec="{c.get("decimals",2)}" '
             f'data-comma="{1 if c.get("comma") else 0}" data-sign="{1 if c.get("sign") else 0}">{c["from"]}</span>')
+HZ=EP.get('format')=='horizontal'
 def scene(i,sc):
     T=sc['type'];o=''
+    if T=='chapter':
+        im=imgs(sc) or ['open-book']
+        import math
+        for k in range(12):
+            a=k/12*6.283+RNG.uniform(-.2,.2);r=RNG.uniform(380,560)
+            o+=f'<div class="part" style="top:250px" data-x="{math.cos(a)*r:.0f}" data-y="{math.sin(a)*r:.0f}" data-r="{RNG.randint(-260,260)}">{icon(im[k%len(im)],RNG.choice([90,110,130]))}</div>'
+        o+=f'<div class="chapimg">{icon(im[0],300)}</div><div class="chapk">CAPÍTULO {e(str(sc.get("num","")))}</div><div class="chapt">{e(sc["title"])}</div><div class="chaps">{e(sc.get("text",""))}</div>'
+        return o
     if T=='intro':
         im=imgs(sc) or ['dollar-banknote','coin','money-bag','chart-increasing','newspaper']
         rain=''.join(f'<div class="rain" data-d="{RNG.uniform(0,1.6):.2f}" data-r="{RNG.randint(-200,200)}" style="left:{RNG.randint(-40,980)}px">{icon(im[k%len(im)],RNG.choice([110,140,170]))}</div>' for k in range(16))
@@ -75,7 +84,7 @@ def scene(i,sc):
         for k in range(14):
             import math
             a=-3.1416*RNG.uniform(.05,.95);r=RNG.uniform(350,620)
-            conf+=f'<div class="part" style="top:840px" data-x="{math.cos(a)*r:.0f}" data-y="{math.sin(a)*r:.0f}" data-r="{RNG.randint(-300,300)}">{icon(im[k%len(im)],RNG.choice([100,130,160]))}</div>'
+            conf+=f'<div class="part" style="top:{300 if HZ else 840}px" data-x="{math.cos(a)*r:.0f}" data-y="{math.sin(a)*r:.0f}" data-r="{RNG.randint(-300,300)}">{icon(im[k%len(im)],RNG.choice([100,130,160]))}</div>'
         return conf+f'<div class="namecard"><div class="n" style="font-size:96px">{e(sc.get("title","SÍGUEME"))}</div><div class="s">{e(sc.get("text","MONEticias: noticias de finanzas cada mañana en 1 minuto"))}</div></div>'
     o+=head(sc)
     im=imgs(sc)
@@ -93,7 +102,7 @@ def scene(i,sc):
         a,b=sc['a'],sc['b']
         for side,v,brd in (('left',a,'rgba(201,212,242,.15)'),('right',b,'var(--red)')):
             o+=(f'<div class="card rv" style="{side}:90px;width:420px;top:220px;height:300px;text-align:center;border-color:{brd}">'
-                f'<div style="font-size:38px;color:var(--light);margin-top:40px;font-weight:600">{e(v["label"])}</div><div class="big" style="font-size:92px">{e(v["value"])}</div></div>')
+                f'<div style="font-size:38px;color:var(--light);margin-top:40px;font-weight:600">{e(v["label"])}</div><div class="big" style="font-size:{92 if len(v["value"])<=6 else max(50,int(92*6/len(v["value"])))}px">{e(v["value"])}</div></div>')
         if sc.get('pill'):o+='<div class="row" style="top:570px">'+pill(sc['pill'],46)+'</div>'
         if sc.get('note'):o+=f'<div class="note rv" style="top:680px">{e(sc["note"])}</div>'
     elif T=='flow':
@@ -132,27 +141,28 @@ def scene(i,sc):
         o+=f'<div class="stk">{icon(im[1] if len(im)>1 else im[0],150)}</div>'
         o+=f'<div class="hero">{icon(im[0],420)}<div class="subs">{ex}</div></div>'
     return o
-SC=''.join(f'<div class="scene" id="s{i}" data-hero="{1 if imgs(l["scene"]) and l["scene"]["type"] not in ("intro","outro") else 0}" data-big="{1 if l["scene"].get("badge") or l["scene"]["type"]=="outro" else 0}" {"style=\"top:0;height:1400px\"" if l["scene"]["type"] in ("intro","outro") else ""}>{scene(i,l["scene"])}</div>' for i,l in enumerate(LINES))
+SC=''.join(f'<div class="scene" id="s{i}" data-hero="{1 if imgs(l["scene"]) and l["scene"]["type"] not in ("intro","outro") else 0}" data-big="{1 if l["scene"].get("badge") or l["scene"]["type"] in ("outro","chapter") else 0}" {"style=\"top:0;height:1400px\"" if l["scene"]["type"] in ("intro","outro") and not HZ else ""}>{scene(i,l["scene"])}</div>' for i,l in enumerate(LINES))
 BG=''.join(f'<div class="bgl" id="bg{i}" style="background:radial-gradient(circle at 50% 30%,{THEMES[t][0]} 0%,{THEMES[t][1]} 68%);opacity:{1 if i==0 else 0}"></div>' for i,t in enumerate(TH))
 ACC=json.dumps([THEMES[t][2] for t in TH])
 CAPS=''.join(f'<span id="cap{i}">{e(l["cap"])}</span>' for i,l in enumerate(LINES))
 IMGS=''.join(f'<img id="m_{p}_{k}" src="assets/{p}_{k}.png">' for p in ['firma','contento','celebrando'] for k in range(4))
 TK=e(EP.get('ticker','FINANZAS CLARAS  •  EDUCACIÓN FINANCIERA EN 1 MINUTO'));TK=(TK+' &nbsp;•&nbsp; ')*3
-CSS=open(os.path.join(HERE,'style.css')).read()
+CSS=open(os.path.join(HERE,'style.css')).read()+(open(os.path.join(HERE,'style_h.css')).read() if HZ else '')
 html=f'''<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body><div id="root">{BG}<div class="rays" id="rays"></div><div class="grid"></div><div class="prog" id="prog"></div>
 <div class="hdr" id="hdr"><div class="live"><div class="dot" id="ldot"></div>{e(EP.get("section","MONEticias"))}</div><div class="brand">FINANZAS CLARAS</div><div class="date">{e(EP.get("date_label",""))}</div></div>
 <div class="line" id="hline"></div>{SC}
 <div id="mone"><div id="monej">{IMGS}</div></div><div class="bubble" id="bub">{CAPS}</div>
-<div class="ticker"><div class="tlabel">HOY</div><div id="tk">{TK}</div></div>
+<div class="ticker"><div class="tlabel">{e(EP.get("ticker_label","HOY"))}</div><div id="tk">{TK}</div></div>
 <div class="disc">Contenido educativo, no constituye asesoría financiera</div><div class="whip" id="whip"></div><div class="flash" id="flash"></div></div>
-<script>const S={json.dumps(S)},D={json.dumps(D)},TOT={TOT},FPS=30,N={N};const MOUTH={json.dumps(MOUTH)},ACC={ACC};
+<script>const S={json.dumps(S)},D={json.dumps(D)},TOT={TOT},FPS=30,N={N};const MOUTH={json.dumps(MOUTH)},ACC={ACC},HZ={'true' if HZ else 'false'};
 {open(os.path.join(HERE,'anim.js')).read()}</script></body></html>'''
 open(W+'/index.html','w').write(html)
 # ---- efectos de sonido (deben coincidir con anim.js)
 EV=[['boom',0.05]]
 for i,l in enumerate(LINES):
     sc=l['scene'];s0=S[i];hero=bool(imgs(sc)) and sc['type'] not in ('intro','outro');HO=.9 if hero else 0
-    if i>0:EV.append(['whoosh' if (sc.get('badge') or sc['type']=='outro') else 'swish',max(0,s0-.25)])
+    if i>0:EV.append(['whoosh' if (sc.get('badge') or sc['type'] in ('outro','chapter')) else 'swish',max(0,s0-.25)])
+    if sc['type']=='chapter':EV+=[['boom',s0],['pop',s0+.1]]
     if hero:EV+=[['pop',s0],['pop',s0+HO+max(1.2,D[i]*.45)]]
     if sc['type']=='stat':EV.append(['ding',s0+HO+.4+1.6])
     if sc['type'] in('stat','compare','flow'):

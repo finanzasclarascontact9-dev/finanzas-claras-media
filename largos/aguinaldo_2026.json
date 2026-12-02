@@ -1,0 +1,1083 @@
+{
+ "format": "horizontal",
+ "section": "APRENDE",
+ "date_label": "AGUINALDO 2026",
+ "ticker_label": "CLAVE",
+ "ticker": "MÍNIMO 15 DÍAS DE SALARIO  •  SE PAGA ANTES DEL 20 DE DICIEMBRE  •  EXENTO DE ISR HASTA $3,519.30 (30 UMA)  •  SI NO TE PAGAN: PROFEDET, GRATIS",
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35,
+ "lines": [
+  {
+   "say": "¿Ya sabes cuánto te toca de aguinaldo este año? ¡Muchas personas reciben menos de lo que les corresponde y ni se dan cuenta!",
+   "cap": "¿Ya sabes cuánto te toca de aguinaldo este año? 🎁",
+   "scene": {
+    "type": "intro",
+    "title": "AGUINALDO 2026",
+    "size": 96,
+    "text": "Cuánto te toca y qué hacer con él",
+    "img": [
+     "wrapped-gift",
+     "money-bag",
+     "dollar-banknote",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "En este video te explico, paso a paso, cómo calcularlo, cuánto te quita el SAT, qué hacer si no te lo pagan, y cómo usarlo sin que se te vaya en enero.",
+   "cap": "Cálculo, impuestos, qué hacer si no te pagan y cómo usarlo",
+   "scene": {
+    "type": "hbars",
+    "title": "LO QUE VAS A APRENDER",
+    "subtitle": "En menos de 10 minutos",
+    "items": [
+     {
+      "label": "Calcular tu aguinaldo",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Lo que te quita el SAT",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Qué hacer con él",
+      "value": 3,
+      "text": "✔"
+     }
+    ],
+    "img": [
+     "memo",
+     "light-bulb"
+    ]
+   }
+  },
+  {
+   "say": "Capítulo uno: ¿qué es el aguinaldo y a quién le toca?",
+   "cap": "Capítulo 1: ¿Qué es el aguinaldo y a quién le toca?",
+   "scene": {
+    "type": "chapter",
+    "num": 1,
+    "title": "¿A QUIÉN LE TOCA?",
+    "text": "Lo que dice la ley",
+    "img": [
+     "balance-scale",
+     "scroll"
+    ]
+   }
+  },
+  {
+   "say": "El aguinaldo es un pago anual obligatorio que la Ley Federal del Trabajo garantiza a los trabajadores. No es un regalo ni un favor de tu patrón: ¡es tu derecho!",
+   "cap": "No es un regalo: es un derecho por ley",
+   "scene": {
+    "type": "compare",
+    "title": "¿REGALO O DERECHO?",
+    "subtitle": "Ley Federal del Trabajo, artículo 87",
+    "a": {
+     "label": "REGALO",
+     "value": "NO ✖"
+    },
+    "b": {
+     "label": "DERECHO",
+     "value": "SÍ ✔"
+    },
+    "pill": {
+     "text": "es obligatorio por ley",
+     "color": "green"
+    },
+    "source": "Ley Federal del Trabajo, art. 87",
+    "img": [
+     "balance-scale",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Le toca a toda persona que tiene un patrón y recibe un salario: de planta, eventual, de confianza o por obra. Si trabajas por honorarios o por tu cuenta, normalmente no aplica.",
+   "cap": "Si tienes patrón y salario, te toca. Por honorarios, normalmente no",
+   "scene": {
+    "type": "compare",
+    "title": "¿A QUIÉN LE TOCA?",
+    "subtitle": "Regla general",
+    "a": {
+     "label": "CON PATRÓN",
+     "value": "SÍ ✔"
+    },
+    "b": {
+     "label": "HONORARIOS",
+     "value": "NO"
+    },
+    "pill": {
+     "text": "planta, eventual, confianza, por obra",
+     "color": "yel"
+    },
+    "source": "Ley Federal del Trabajo",
+    "img": [
+     "briefcase",
+     "office-building"
+    ]
+   }
+  },
+  {
+   "say": "Y ojo: aunque renuncies o te despidan antes de diciembre, también te toca la parte proporcional al tiempo que trabajaste.",
+   "cap": "Aunque renuncies o te despidan, te toca la parte proporcional",
+   "scene": {
+    "type": "flow",
+    "title": "¿TE FUISTE ANTES?",
+    "subtitle": "Igual te toca una parte",
+    "left": {
+     "title": "RENUNCIA",
+     "sub": "o despido"
+    },
+    "right": {
+     "title": "AGUINALDO",
+     "sub": "proporcional"
+    },
+    "direction": "out",
+    "note": "Se paga con tu finiquito",
+    "pill": {
+     "text": "es tu dinero: pídelo",
+     "color": "green"
+    },
+    "source": "Ley Federal del Trabajo, art. 87",
+    "img": [
+     "door",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "¿Cuándo te lo deben pagar? La ley dice que antes del veinte de diciembre. Muchas empresas lo pagan antes, pero esa es la fecha límite.",
+   "cap": "Fecha límite: antes del 20 de diciembre",
+   "scene": {
+    "type": "stat",
+    "title": "FECHA LÍMITE",
+    "subtitle": "Para que te paguen tu aguinaldo",
+    "counter": {
+     "label": "Diciembre",
+     "from": 1,
+     "to": 20,
+     "decimals": 0,
+     "size": 200,
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "antes del 20 de diciembre",
+      "color": "yel"
+     }
+    ],
+    "source": "Ley Federal del Trabajo, art. 87",
+    "img": [
+     "calendar",
+     "alarm-clock"
+    ]
+   }
+  },
+  {
+   "say": "Capítulo dos: ¿cuánto te toca? Vamos a calcularlo juntos, con números reales.",
+   "cap": "Capítulo 2: ¿Cuánto te toca? Vamos a calcularlo",
+   "scene": {
+    "type": "chapter",
+    "num": 2,
+    "title": "¿CUÁNTO TE TOCA?",
+    "text": "El cálculo en 3 pasos",
+    "img": [
+     "abacus",
+     "dollar-banknote"
+    ]
+   }
+  },
+  {
+   "say": "La ley marca un mínimo de quince días de salario. Tu empresa puede darte más, pero nunca menos.",
+   "cap": "Mínimo por ley: 15 días de salario",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "EL MÍNIMO",
+    "subtitle": "Por un año completo trabajado",
+    "counter": {
+     "label": "Días de salario",
+     "from": 0,
+     "to": 15,
+     "decimals": 0,
+     "size": 200
+    },
+    "pills": [
+     {
+      "text": "pueden darte más, nunca menos",
+      "color": "green"
+     }
+    ],
+    "source": "Ley Federal del Trabajo, art. 87",
+    "img": [
+     "spiral-calendar",
+     "coin"
+    ]
+   }
+  },
+  {
+   "say": "Paso uno: saca tu salario diario. Divide tu sueldo mensual entre treinta. Si ganas doce mil pesos al mes, tu salario diario es de cuatrocientos.",
+   "cap": "Paso 1: sueldo mensual ÷ 30. Ej.: $12,000 ÷ 30 = $400 al día",
+   "scene": {
+    "type": "compare",
+    "badge": 1,
+    "title": "PASO 1: SALARIO DIARIO",
+    "subtitle": "Ejemplo ilustrativo",
+    "a": {
+     "label": "AL MES",
+     "value": "$12,000"
+    },
+    "b": {
+     "label": "AL DÍA",
+     "value": "$400"
+    },
+    "pill": {
+     "text": "sueldo mensual ÷ 30",
+     "color": "yel"
+    },
+    "img": [
+     "abacus",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "Paso dos: multiplica tu salario diario por quince. Cuatrocientos por quince da seis mil pesos. ¡Ese es tu aguinaldo mínimo!",
+   "cap": "Paso 2: $400 × 15 días = $6,000 de aguinaldo",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "PASO 2: × 15 DÍAS",
+    "subtitle": "Ejemplo ilustrativo con $12,000 al mes",
+    "counter": {
+     "label": "Tu aguinaldo mínimo",
+     "prefix": "$",
+     "from": 0,
+     "to": 6000,
+     "decimals": 0,
+     "comma": true
+    },
+    "pills": [
+     {
+      "text": "$400 × 15 = $6,000",
+      "color": "green"
+     }
+    ],
+    "img": [
+     "money-bag",
+     "dollar-banknote"
+    ]
+   }
+  },
+  {
+   "say": "¿Y si ganas el salario mínimo? En dos mil veintiséis es de trescientos quince pesos con cuatro centavos al día, así que tu aguinaldo mínimo es de unos cuatro mil setecientos veinticinco pesos.",
+   "cap": "Con salario mínimo ($315.04 al día): $4,725.60 de aguinaldo mínimo",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "CON SALARIO MÍNIMO",
+    "subtitle": "Salario mínimo general 2026: $315.04 al día",
+    "counter": {
+     "label": "Aguinaldo mínimo (15 días)",
+     "prefix": "$",
+     "from": 0,
+     "to": 4725.6,
+     "decimals": 2,
+     "comma": true
+    },
+    "pills": [
+     {
+      "text": "$315.04 × 15",
+      "color": "yel"
+     }
+    ],
+    "note": "Frontera norte: $340.87 al día → $5,113.05",
+    "source": "Conasami vía Excélsior",
+    "img": [
+     "coin",
+     "house"
+    ]
+   }
+  },
+  {
+   "say": "Aquí van más ejemplos para que te ubiques. Con ocho mil al mes, son cuatro mil. Con doce mil, seis mil. Y con veinte mil, diez mil pesos.",
+   "cap": "Ejemplos: $8,000 → $4,000 · $12,000 → $6,000 · $20,000 → $10,000",
+   "scene": {
+    "type": "hbars",
+    "title": "EJEMPLOS RÁPIDOS",
+    "subtitle": "Aguinaldo mínimo según sueldo mensual",
+    "items": [
+     {
+      "label": "Sueldo $8,000",
+      "value": 4000,
+      "text": "$4,000"
+     },
+     {
+      "label": "Sueldo $12,000",
+      "value": 6000,
+      "text": "$6,000"
+     },
+     {
+      "label": "Sueldo $20,000",
+      "value": 10000,
+      "text": "$10,000"
+     }
+    ],
+    "img": [
+     "bar-chart",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Un truco fácil: tu aguinaldo mínimo es la mitad de tu sueldo mensual. ¡Así de simple!",
+   "cap": "Truco: aguinaldo mínimo = la mitad de tu sueldo mensual",
+   "scene": {
+    "type": "compare",
+    "title": "TIP: EL TRUCO RÁPIDO",
+    "subtitle": "15 días = medio mes",
+    "a": {
+     "label": "SUELDO",
+     "value": "$12,000"
+    },
+    "b": {
+     "label": "AGUINALDO",
+     "value": "$6,000"
+    },
+    "pill": {
+     "text": "aguinaldo mínimo = sueldo ÷ 2",
+     "color": "yel"
+    },
+    "img": [
+     "light-bulb",
+     "star-struck"
+    ]
+   }
+  },
+  {
+   "say": "Capítulo tres: ¿y si no trabajaste el año completo? Aquí mucha gente se confunde.",
+   "cap": "Capítulo 3: ¿Y si no trabajaste todo el año?",
+   "scene": {
+    "type": "chapter",
+    "num": 3,
+    "title": "AÑO INCOMPLETO",
+    "text": "El aguinaldo proporcional",
+    "img": [
+     "hourglass-not-done",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "Si entraste a trabajar a mitad de año, te toca solo la parte proporcional. La fórmula es: tu aguinaldo completo, entre trescientos sesenta y cinco, por los días que trabajaste.",
+   "cap": "Fórmula: aguinaldo completo ÷ 365 × días trabajados",
+   "scene": {
+    "type": "flow",
+    "title": "LA FÓRMULA",
+    "subtitle": "Aguinaldo proporcional",
+    "left": {
+     "title": "COMPLETO",
+     "sub": "÷ 365"
+    },
+    "right": {
+     "title": "× DÍAS",
+     "sub": "trabajados"
+    },
+    "direction": "out",
+    "note": "Cuenta los días del año que trabajaste",
+    "pill": {
+     "text": "completo ÷ 365 × días",
+     "color": "yel"
+    },
+    "img": [
+     "abacus",
+     "memo"
+    ]
+   }
+  },
+  {
+   "say": "Ejemplo: ganas doce mil al mes y entraste el primero de julio. Trabajaste ciento ochenta y cuatro días.",
+   "cap": "Ej.: entraste el 1 de julio → 184 días trabajados",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "DÍAS TRABAJADOS",
+    "subtitle": "Del 1 de julio al 31 de diciembre",
+    "counter": {
+     "label": "Días",
+     "from": 0,
+     "to": 184,
+     "decimals": 0,
+     "size": 200
+    },
+    "pills": [
+     {
+      "text": "ejemplo ilustrativo",
+      "color": "panel"
+     }
+    ],
+    "img": [
+     "spiral-calendar",
+     "briefcase"
+    ]
+   }
+  },
+  {
+   "say": "Seis mil entre trescientos sesenta y cinco, por ciento ochenta y cuatro, da tres mil veinticuatro pesos con sesenta y seis centavos.",
+   "cap": "$6,000 ÷ 365 × 184 = $3,024.66",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "TU AGUINALDO",
+    "subtitle": "Proporcional por 184 días",
+    "counter": {
+     "label": "Aguinaldo proporcional",
+     "prefix": "$",
+     "from": 0,
+     "to": 3024.66,
+     "decimals": 2,
+     "comma": true
+    },
+    "pills": [
+     {
+      "text": "$6,000 ÷ 365 × 184",
+      "color": "green"
+     }
+    ],
+    "img": [
+     "money-bag",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Revisa tu recibo de nómina o tu depósito. Si la cantidad no cuadra con tus cuentas, pregunta a Recursos Humanos. ¡Preguntar no cuesta nada!",
+   "cap": "Revisa tu recibo de nómina: si no cuadra, pregunta",
+   "scene": {
+    "type": "compare",
+    "title": "TIP: REVISA TU RECIBO",
+    "subtitle": "Compara con tu cálculo",
+    "a": {
+     "label": "TU CÁLCULO",
+     "value": "$3,024"
+    },
+    "b": {
+     "label": "TU RECIBO",
+     "value": "¿?"
+    },
+    "pill": {
+     "text": "si no cuadra, pregunta",
+     "color": "yel"
+    },
+    "img": [
+     "receipt",
+     "magnifying-glass-tilted-right"
+    ]
+   }
+  },
+  {
+   "say": "Capítulo cuatro: ¿cuánto te quita el SAT? Spoiler: una parte de tu aguinaldo no paga impuestos.",
+   "cap": "Capítulo 4: ¿Cuánto te quita el SAT?",
+   "scene": {
+    "type": "chapter",
+    "num": 4,
+    "title": "LOS IMPUESTOS",
+    "text": "Lo que es libre y lo que no",
+    "img": [
+     "classical-building",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Según el SAT, tu aguinaldo está libre de impuesto hasta treinta veces la Unidad de Medida y Actualización. En dos mil veintiséis son tres mil quinientos diecinueve pesos con treinta centavos.",
+   "cap": "Libre de ISR: hasta 30 UMA = $3,519.30 en 2026",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "LA PARTE LIBRE",
+    "subtitle": "30 UMA × $117.31 (UMA diaria 2026)",
+    "counter": {
+     "label": "Exento de impuesto",
+     "prefix": "$",
+     "from": 0,
+     "to": 3519.3,
+     "decimals": 2,
+     "comma": true,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "30 UMA = $3,519.30",
+      "color": "green"
+     }
+    ],
+    "source": "SAT vía Expansión y N+; UMA: INEGI",
+    "img": [
+     "shield",
+     "coin"
+    ]
+   }
+  },
+  {
+   "say": "Si tu aguinaldo es menor a esa cantidad, no pagas nada de impuesto. Si es mayor, solo pagas impuesto por lo que pase de ahí.",
+   "cap": "Solo pagas impuesto por lo que pase de $3,519.30",
+   "scene": {
+    "type": "compare",
+    "badge": 2,
+    "title": "¿PAGAS O NO PAGAS?",
+    "subtitle": "La regla",
+    "a": {
+     "label": "MENOS DE $3,519",
+     "value": "$0"
+    },
+    "b": {
+     "label": "MÁS DE $3,519",
+     "value": "Sí, ISR"
+    },
+    "pill": {
+     "text": "solo el excedente paga impuesto",
+     "color": "yel"
+    },
+    "source": "SAT vía Expansión",
+    "img": [
+     "balance-scale",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Con un aguinaldo de seis mil, tres mil quinientos diecinueve son libres, y solo dos mil cuatrocientos ochenta pesos con setenta centavos pagan impuesto.",
+   "cap": "Ej. $6,000: $3,519.30 libres y $2,480.70 pagan impuesto",
+   "scene": {
+    "type": "hbars",
+    "badge": 3,
+    "title": "EJEMPLO: $6,000",
+    "subtitle": "Ejemplo ilustrativo",
+    "items": [
+     {
+      "label": "Libre de impuesto",
+      "value": 3519.3,
+      "text": "$3,519.30"
+     },
+     {
+      "label": "Paga impuesto (excedente)",
+      "value": -2480.7,
+      "text": "$2,480.70"
+     }
+    ],
+    "source": "SAT vía Expansión",
+    "img": [
+     "money-bag",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "¿Cuánto te van a descontar exactamente? Depende de tu sueldo y de cómo calcule tu empresa. Por eso, el depósito puede ser un poco menor que tu cálculo.",
+   "cap": "El descuento exacto depende de tu sueldo y del cálculo de tu empresa",
+   "scene": {
+    "type": "compare",
+    "title": "OJO CON EL DEPÓSITO",
+    "subtitle": "Puede llegar un poco menos",
+    "a": {
+     "label": "AGUINALDO",
+     "value": "Bruto"
+    },
+    "b": {
+     "label": "DEPÓSITO",
+     "value": "Neto"
+    },
+    "pill": {
+     "text": "la diferencia es el impuesto",
+     "color": "yel"
+    },
+    "img": [
+     "thinking-face",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Y una buena noticia: si te retuvieron de más, puedes recuperarlo en tu declaración anual. ¡Vale la pena revisarlo!",
+   "cap": "¿Te retuvieron de más? Puedes recuperarlo en tu declaración anual",
+   "scene": {
+    "type": "flow",
+    "title": "TIP: DECLARACIÓN ANUAL",
+    "subtitle": "Si te retuvieron de más",
+    "left": {
+     "title": "SAT",
+     "sub": "impuesto de más"
+    },
+    "right": {
+     "title": "TÚ",
+     "sub": "saldo a favor"
+    },
+    "direction": "out",
+    "note": "Revísalo en tu declaración",
+    "pill": {
+     "text": "podrías recuperar dinero",
+     "color": "green"
+    },
+    "source": "Expansión",
+    "img": [
+     "memo",
+     "money-with-wings"
+    ]
+   }
+  },
+  {
+   "say": "Capítulo cinco: ¿y si no te pagan tu aguinaldo? Esto también tienes que saberlo.",
+   "cap": "Capítulo 5: ¿Y si no te pagan?",
+   "scene": {
+    "type": "chapter",
+    "num": 5,
+    "title": "¿NO TE PAGARON?",
+    "text": "Tus derechos y a dónde ir",
+    "img": [
+     "police-car-light",
+     "balance-scale"
+    ]
+   }
+  },
+  {
+   "say": "No pagar el aguinaldo a tiempo es una falta grave. La ley contempla multas para el patrón de cincuenta a cinco mil veces la Unidad de Medida y Actualización.",
+   "cap": "Multa al patrón: de 50 a 5,000 UMA",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "MULTA AL PATRÓN",
+    "subtitle": "Ley Federal del Trabajo, art. 1002",
+    "counter": {
+     "label": "Veces la UMA (máximo)",
+     "from": 50,
+     "to": 5000,
+     "decimals": 0,
+     "comma": true,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "de 50 a 5,000 UMA",
+      "color": "red"
+     }
+    ],
+    "source": "Ley Federal del Trabajo, art. 1002; Récord",
+    "img": [
+     "warning",
+     "balance-scale"
+    ]
+   }
+  },
+  {
+   "say": "Con el valor de la UMA de este año, eso va de unos cinco mil ochocientos sesenta y cinco pesos hasta quinientos ochenta y seis mil quinientos cincuenta pesos.",
+   "cap": "En pesos: de $5,865.50 hasta $586,550",
+   "scene": {
+    "type": "hbars",
+    "badge": 2,
+    "title": "EN PESOS",
+    "subtitle": "Con la UMA 2026 ($117.31)",
+    "items": [
+     {
+      "label": "Multa mínima",
+      "value": -5865.5,
+      "text": "$5,865.50"
+     },
+     {
+      "label": "Multa máxima",
+      "value": -586550,
+      "text": "$586,550"
+     }
+    ],
+    "source": "Ley Federal del Trabajo; INEGI (UMA)",
+    "img": [
+     "money-with-wings",
+     "warning"
+    ]
+   }
+  },
+  {
+   "say": "Si no te pagan, primero habla con tu empresa. Si no se resuelve, acude a la Procuraduría Federal de la Defensa del Trabajo, la Profedet. Su asesoría es gratuita.",
+   "cap": "Si no te pagan: habla con tu empresa y luego acude a la Profedet",
+   "scene": {
+    "type": "flow",
+    "badge": 3,
+    "title": "¿A DÓNDE ACUDIR?",
+    "subtitle": "Asesoría gratuita",
+    "left": {
+     "title": "1. EMPRESA",
+     "sub": "habla primero"
+    },
+    "right": {
+     "title": "2. PROFEDET",
+     "sub": "asesoría gratis"
+    },
+    "direction": "out",
+    "note": "Tel. 800 911 7877",
+    "pill": {
+     "text": "la asesoría es gratuita",
+     "color": "green"
+    },
+    "source": "Profedet vía Récord",
+    "img": [
+     "telephone-receiver",
+     "balance-scale"
+    ]
+   }
+  },
+  {
+   "say": "Guarda tus recibos de nómina, tu contrato y cualquier mensaje con tu empresa. Esos papeles te ayudan a demostrar lo que te deben.",
+   "cap": "Guarda recibos, contrato y mensajes: son tus pruebas",
+   "scene": {
+    "type": "hbars",
+    "title": "TIP: GUARDA TUS PRUEBAS",
+    "subtitle": "Te sirven si tienes que reclamar",
+    "items": [
+     {
+      "label": "Recibos de nómina",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Contrato",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Mensajes y correos",
+      "value": 3,
+      "text": "✔"
+     }
+    ],
+    "img": [
+     "file-folder",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Capítulo seis, el más importante: ¿qué hacer con tu aguinaldo para que no se te vaya en una semana?",
+   "cap": "Capítulo 6: ¿Qué hacer con tu aguinaldo?",
+   "scene": {
+    "type": "chapter",
+    "num": 6,
+    "title": "¿QUÉ HAGO CON ÉL?",
+    "text": "Un plan sencillo",
+    "img": [
+     "light-bulb",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Primero, si tienes deudas caras, como la tarjeta de crédito, abónales. Cada peso que pagas hoy es interés que dejas de pagar mañana.",
+   "cap": "1. Abona a tus deudas más caras primero",
+   "scene": {
+    "type": "compare",
+    "badge": 1,
+    "title": "1. DEUDAS CARAS",
+    "subtitle": "Las de interés más alto primero",
+    "a": {
+     "label": "PAGAR HOY",
+     "value": "Ahorras"
+    },
+    "b": {
+     "label": "ESPERAR",
+     "value": "Intereses"
+    },
+    "pill": {
+     "text": "empieza por la deuda más cara",
+     "color": "red"
+    },
+    "img": [
+     "credit-card",
+     "chart-decreasing"
+    ]
+   }
+  },
+  {
+   "say": "Segundo, separa una parte para tu fondo de emergencia. Es el dinero que te salva si te enfermas, pierdes el trabajo o se descompone algo.",
+   "cap": "2. Separa una parte para tu fondo de emergencia",
+   "scene": {
+    "type": "flow",
+    "badge": 2,
+    "title": "2. FONDO DE EMERGENCIA",
+    "subtitle": "Tu colchón para imprevistos",
+    "left": {
+     "title": "AGUINALDO",
+     "sub": "una parte"
+    },
+    "right": {
+     "title": "FONDO",
+     "sub": "emergencias"
+    },
+    "direction": "out",
+    "note": "Meta común: 3 a 6 meses de gastos",
+    "pill": {
+     "text": "tu tranquilidad vale mucho",
+     "color": "green"
+    },
+    "img": [
+     "shield",
+     "umbrella"
+    ]
+   }
+  },
+  {
+   "say": "Tercero, aparta dinero para la cuesta de enero: predial, inscripciones, uniformes y todo lo que llega con el año nuevo.",
+   "cap": "3. Aparta dinero para la cuesta de enero",
+   "scene": {
+    "type": "hbars",
+    "badge": 3,
+    "title": "3. LA CUESTA DE ENERO",
+    "subtitle": "Gastos que llegan en enero",
+    "items": [
+     {
+      "label": "Predial y tenencia",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Inscripciones y útiles",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Seguros y renovaciones",
+      "value": 3,
+      "text": "✔"
+     }
+    ],
+    "img": [
+     "calendar",
+     "snowflake"
+    ]
+   }
+  },
+  {
+   "say": "Y cuarto: ¡date un gusto! Te lo ganaste. Solo ponle un límite antes de salir de compras.",
+   "cap": "4. Date un gusto, pero con límite",
+   "scene": {
+    "type": "compare",
+    "title": "4. UN GUSTO, CON LÍMITE",
+    "subtitle": "Decide la cantidad antes de comprar",
+    "a": {
+     "label": "SIN LÍMITE",
+     "value": "😬"
+    },
+    "b": {
+     "label": "CON LÍMITE",
+     "value": "😎"
+    },
+    "pill": {
+     "text": "decide cuánto antes de salir",
+     "color": "yel"
+    },
+    "img": [
+     "wrapped-gift",
+     "shopping-bags"
+    ]
+   }
+  },
+  {
+   "say": "Un ejemplo con seis mil pesos: dos mil para deudas, mil quinientos al fondo de emergencia, mil quinientos para enero, y mil para un gusto.",
+   "cap": "Ej. $6,000: $2,000 deudas · $1,500 fondo · $1,500 enero · $1,000 gusto",
+   "scene": {
+    "type": "bars",
+    "title": "EJEMPLO CON $6,000",
+    "subtitle": "Reparto ilustrativo (pesos)",
+    "values": [
+     2000,
+     1500,
+     1500,
+     1000
+    ],
+    "labels": [
+     "Deudas",
+     "Fondo",
+     "Enero",
+     "Gusto"
+    ],
+    "pill": {
+     "text": "ajústalo a tu situación",
+     "color": "yel"
+    },
+    "img": [
+     "bar-chart",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "No es una regla fija: ajústala a tu vida. Lo importante es decidir el plan antes de que llegue el dinero, no después.",
+   "cap": "Lo importante: decide el plan ANTES de que llegue el dinero",
+   "scene": {
+    "type": "compare",
+    "title": "LA CLAVE",
+    "subtitle": "El orden sí importa",
+    "a": {
+     "label": "ANTES",
+     "value": "Plan ✔"
+    },
+    "b": {
+     "label": "DESPUÉS",
+     "value": "Se va ✖"
+    },
+    "pill": {
+     "text": "haz tu plan hoy",
+     "color": "green"
+    },
+    "img": [
+     "memo",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Y cuidado con las ofertas de fin de año y las compras a meses: un descuento no es ahorro si compras algo que no necesitabas.",
+   "cap": "Cuidado: un descuento no es ahorro si no lo necesitabas",
+   "scene": {
+    "type": "compare",
+    "title": "TIP: OJO CON LAS OFERTAS",
+    "subtitle": "Antes de comprar, pregúntate",
+    "a": {
+     "label": "¿LO NECESITO?",
+     "value": "Sí ✔"
+    },
+    "b": {
+     "label": "¿SOLO BARATO?",
+     "value": "No ✖"
+    },
+    "pill": {
+     "text": "espera 24 horas antes de comprar",
+     "color": "yel"
+    },
+    "img": [
+     "shopping-cart",
+     "hourglass-not-done"
+    ]
+   }
+  },
+  {
+   "say": "Resumen rápido: mínimo quince días de salario, antes del veinte de diciembre, y hasta tres mil quinientos diecinueve pesos libres de impuesto.",
+   "cap": "Resumen: 15 días mínimo · antes del 20 dic · $3,519.30 sin impuesto",
+   "scene": {
+    "type": "hbars",
+    "title": "RESUMEN",
+    "subtitle": "Lo que tienes que recordar",
+    "items": [
+     {
+      "label": "Mínimo: 15 días de salario",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Antes del 20 de diciembre",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Libre de ISR hasta $3,519.30",
+      "value": 3,
+      "text": "✔"
+     }
+    ],
+    "img": [
+     "check-mark-button",
+     "trophy"
+    ]
+   }
+  },
+  {
+   "say": "Y si no te pagan, la Profedet te asesora gratis. Y antes de gastar, haz tu plan: deudas, emergencias, enero, y luego tu gusto.",
+   "cap": "Si no te pagan: Profedet. Y antes de gastar: haz tu plan",
+   "scene": {
+    "type": "hbars",
+    "title": "Y NO OLVIDES",
+    "subtitle": "Tu plan para el aguinaldo",
+    "items": [
+     {
+      "label": "No te pagan → Profedet (gratis)",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Deudas y emergencias primero",
+      "value": 3,
+      "text": "✔"
+     },
+     {
+      "label": "Enero y luego tu gusto",
+      "value": 3,
+      "text": "✔"
+     }
+    ],
+    "img": [
+     "light-bulb",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "¿Cuánto te tocó a ti? ¿Ya hiciste tu cálculo? Déjamelo en los comentarios, y comparte este video con alguien que todavía no sabe cuánto le toca.",
+   "cap": "¿Cuánto te tocó? Cuéntame en los comentarios 👇",
+   "scene": {
+    "type": "compare",
+    "title": "CUÉNTAME",
+    "subtitle": "Te leo en los comentarios",
+    "a": {
+     "label": "COMENTA",
+     "value": "💬"
+    },
+    "b": {
+     "label": "COMPARTE",
+     "value": "📲"
+    },
+    "pill": {
+     "text": "ayuda a alguien a cobrar lo justo",
+     "color": "green"
+    },
+    "img": [
+     "speech-balloon",
+     "megaphone"
+    ]
+   }
+  },
+  {
+   "say": "Este video es educativo y no constituye asesoría financiera ni legal. Para tu caso particular, consulta a la Profedet o a un especialista.",
+   "cap": "Contenido educativo, no constituye asesoría financiera ni legal",
+   "scene": {
+    "type": "compare",
+    "title": "AVISO",
+    "subtitle": "Para tu caso, consulta a un especialista",
+    "a": {
+     "label": "EDUCATIVO",
+     "value": "✔"
+    },
+    "b": {
+     "label": "ASESORÍA",
+     "value": "✖"
+    },
+    "pill": {
+     "text": "consulta tu caso con la Profedet",
+     "color": "yel"
+    },
+    "img": [
+     "scroll",
+     "balance-scale"
+    ]
+   }
+  },
+  {
+   "say": "¡Suscríbete a Finanzas Claras para aprender a manejar tu dinero, sin complicaciones! Nos vemos en el próximo video.",
+   "cap": "¡Suscríbete a Finanzas Claras! Nos vemos en el próximo video",
+   "scene": {
+    "type": "outro",
+    "title": "SUSCRÍBETE",
+    "text": "Finanzas Claras: tu dinero, sin complicaciones"
+   }
+  }
+ ]
+}
