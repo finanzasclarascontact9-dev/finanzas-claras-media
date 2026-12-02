@@ -25,6 +25,19 @@ los contadores terminan con *ding* y "golpe" de cámara; MONE brinca en cada cam
   "lines": [ {"say": "texto que lee MONE", "cap": "subtítulo corto (≤ 75 caracteres)", "scene": {...}} ] }
 ```
 
+### Hook, personalidad y fotos (desde el 2 dic 2026)
+- **Hook (OBLIGATORIO, primera línea)**: escena `hook` en vez de saludar. Se ve completa desde el primer cuadro (miniatura del feed).
+  `{"type":"hook","title":"El dólar *BAJÓ*… pero esto *SÍ VA A SUBIR*","tag":"ÚLTIMA HORA","counter":{...},"text":"Las 3 noticias de tu lana hoy","photo":"URL","img":["icono","sticker"]}`
+  - `title` ≤ 10 palabras; entre `*asteriscos*` va lo que se resalta en amarillo. `tag` opcional (por defecto "HOY · 2 DIC"). `counter`, `text`, `photo`, `img` opcionales.
+  - `say` del hook: ≤ 2.5 s (≈ 15 palabras), sin "hola". Debe ser 100 % verdadero y su promesa se cumple dentro del video.
+  - Fórmulas (rotarlas): giro ("bajó… pero esto sube"), pregunta al bolsillo ("¿cobras en dólares? hoy te dan menos"), número impacto, alerta útil ("antes de cambiar dólares, mira esto"), consecuencia para ti, bucle abierto ("la 3 es la que más te pega").
+- **Intro corto** (segunda línea, opcional): escena `intro` después de un hook se vuelve un "sting" de marca (MONEticias + fecha). `say` ≤ 10 palabras: "Soy MONE, y estas son tus tres noticias de hoy."
+- **Expresión de MONE** por línea: `"mood"`: firma, contento, celebrando, sorprendido, preocupado, explicando, pensando (por defecto: hook→sorprendido, tip→explicando, cierre→celebrando).
+- **Reacción** por línea: `"react": {"text":"¡Uff!","icon":"face-screaming-in-fear"}` (≤ 8 caracteres, aparece junto a MONE con *pop*). Úsala en 2–3 líneas, no en todas.
+- **Foto de stock** por escena: `"photo": "URL o ruta del repo"`. Entra nítida al inicio de la escena (sustituye al icono grande), luego se oscurece y hace zoom lento. Fuente gratis: Orshot `orshot_search_stock_media` (Pixabay/Unsplash, uso comercial sin atribución, búsqueda en inglés de 1–3 palabras, `orientation: vertical`) → `orshot_use_stock_media` con el `ref` → URL `https://storage.orshot.com/...`. Si la descarga falla, la escena sale solo con iconos (aviso en el log). La foto debe mostrar literalmente la noticia (billetes, gasolinera, súper, fábrica…); sin logos, marcas ni rostros de personas reales identificables en contexto engañoso.
+- **Variante visual por día**: los colores de cada noticia y el barrido cambian según el día de `date_label` (o `"variant": 0–2`).
+- Tono: como plática ("el dólar se puso en…", "esto pega en tu súper"), una pregunta al público dentro del video y ejemplos concretos.
+
 - `say`: números ESCRITOS CON LETRA para que la voz los lea bien ("diecinueve sesenta y siete", "tres punto once por ciento"). Siglas difíciles en palabras ("impuesto sobre la renta" en vez de ISR). Frases de ≤ 30 palabras.
 - Estructura recomendada (9 líneas): intro · noticia 1 (2 líneas) · consejo práctico · noticia 2 (2 líneas) · noticia 3 (2 líneas) · cierre. Mínimo intro + 3 noticias + cierre.
 - La primera escena es `intro` y la última `outro`. Las escenas con `badge` (1, 2, 3) abren cada noticia.
