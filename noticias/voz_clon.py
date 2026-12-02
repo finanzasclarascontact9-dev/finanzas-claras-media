@@ -27,7 +27,11 @@ def recall(wav,txt):
     seg,_=ASR.transcribe(wav,language='es');got=set(norm(' '.join(x.text for x in seg)))
     exp=[w for w in norm(txt) if w not in NUM and len(w)>2]
     return sum(w in got for w in exp)/max(1,len(exp))
+MAXN=int(os.environ.get('VOZ_LOTE','4'));hechas=0
 for i,l in enumerate(EP['lines']):
+    if os.path.exists(f'{W}/assets/l{i}.wav'):continue   # reanudar: ya generada
+    if hechas>=MAXN:print('LOTE_COMPLETO');sys.exit(3)     # se reinicia el proceso para liberar memoria
+    hechas+=1
     txt=l['say'];words=len(txt.split());exp=words/2.6;best=None
     for k in range(3):
         torch.manual_seed(1234+k);t=time.time()

@@ -3,7 +3,7 @@
 # Gratis: Kokoro (voz), música y efectos por código, iconos 3D Fluent Emoji (MIT), GSAP + Playwright (animación), ffmpeg (mezcla).
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; EP="$(realpath "$1")"; OUT="$(realpath -m "$2")"
-W="$(mktemp -d /tmp/mone_XXXX)"; export KOKORO_DIR="${KOKORO_DIR:-$HOME/kokoro}"
+W="${MONE_WORKDIR:-$(mktemp -d /tmp/mone_XXXX)}"; mkdir -p "$W"; export KOKORO_DIR="${KOKORO_DIR:-$HOME/kokoro}"
 # dependencias (rápido si ya están)
 python3 -c "import kokoro_onnx,soundfile,scipy" 2>/dev/null || pip install --break-system-packages -q kokoro-onnx soundfile scipy
 mkdir -p "$KOKORO_DIR"
@@ -11,7 +11,11 @@ for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s "$KOKORO_DIR/$f" ] || curl -s
 cd "$HERE"; [ -d node_modules/gsap ] && [ -d node_modules/playwright ] && [ -d node_modules/@iconify-json/fluent-emoji ] || npm i --no-save --silent gsap playwright@1.63.0 @iconify-json/fluent-emoji >/dev/null 2>&1
 node -e "require('playwright').chromium.launch().then(b=>b.close())" 2>/dev/null || npx playwright install chromium >/dev/null 2>&1
 if [ -n "${MONE_VOZ_REF:-}" ]; then   # voz clonada del creador (referencia .wav preparada con voz_clon.py --ref)
-  PYV="$(bash "$HERE/setup_voz.sh" | tail -1)"; "$PYV" "$HERE/voz_clon.py" "$EP" "$W" "$(realpath "$MONE_VOZ_REF")"
+  PYV="$(bash "$HERE/setup_voz.sh" | tail -1)"; REF="$(realpath "$MONE_VOZ_REF")"
+  for k in $(seq 1 40); do   # lotes de 4 frases por proceso (evita que se acabe la memoria en videos largos)
+    if "$PYV" "$HERE/voz_clon.py" "$EP" "$W" "$REF"; then break; fi
+    N=$(python3 -c "import json;print(len(json.load(open('$EP'))['lines']))"); [ "$(ls "$W"/assets/l[0-9]*.wav 2>/dev/null | grep -c 'l[0-9]*\.wav$')" -ge "$N" ] && break
+  done
 else python3 tts.py "$EP" "$W"; fi
 python3 build.py "$EP" "$W"
 TOT=$(python3 -c "import json;print(json.load(open('$W/timing.json'))['total'])")

@@ -3,6 +3,7 @@ const {chromium}=require('playwright');const {spawn}=require('child_process');co
 const W=process.argv[2];
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
 await p.goto('file://'+fs.realpathSync(W)+'/index.html');await p.waitForTimeout(800);
+const dim=await p.evaluate(()=>[document.body.offsetWidth,document.body.offsetHeight]);if(dim[0]!==1080||dim[1]!==1920){await p.setViewportSize({width:dim[0],height:dim[1]});await p.waitForTimeout(300);}
 if(process.argv[3]==='stills'){for(const t of process.argv.slice(4).map(Number)){await p.evaluate(t=>renderAt(t),t);await p.screenshot({path:`${W}/still_${t}.jpg`,type:'jpeg',quality:85})}}
 else{const tot=await p.evaluate(()=>TOTAL);const n=Math.ceil(tot*30);
  const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate','30','-c:v','mjpeg','-i','-','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',W+'/video_tmp.mp4'],{stdio:['pipe','inherit','inherit']});
