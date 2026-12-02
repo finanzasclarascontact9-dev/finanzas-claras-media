@@ -1,0 +1,33 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "INTERÉS COMPUESTO  •  TU DINERO GANA SOBRE LO QUE YA GANÓ  •  EMPIEZA PRONTO  •  EJEMPLO ILUSTRATIVO",
+ "lines": [
+  {"say": "¿Sabes qué es el interés compuesto? Es la razón por la que empezar a ahorrar temprano vale tanto.",
+   "cap": "¿Qué es el interés compuesto? 🤔",
+   "scene": {"type": "intro", "title": "INTERÉS COMPUESTO", "size": 92, "text": "Explicado en 1 minuto", "img": ["money-bag","chart-increasing","alarm-clock"]}},
+  {"say": "Imagina que tienes diez mil pesos y ganan diez por ciento al año. Al final del primer año tienes once mil.",
+   "cap": "$10,000 al 10% anual → $11,000 en un año",
+   "scene": {"type": "stat", "badge": 1, "title": "AÑO 1", "subtitle": "Ejemplo ilustrativo",
+             "counter": {"label": "Tu dinero", "prefix": "$", "from": 10000, "to": 11000, "decimals": 0, "comma": true},
+             "pills": [{"text": "+$1,000 de interés", "color": "green"}], "img": ["dollar-banknote","seedling"]}},
+  {"say": "Al segundo año, el diez por ciento ya no se calcula sobre diez mil, sino sobre once mil. Ganas mil cien.",
+   "cap": "Año 2: el interés se calcula sobre $11,000 → ganas $1,100",
+   "scene": {"type": "compare", "badge": 2, "title": "AÑO 2", "subtitle": "El interés también gana interés",
+             "a": {"label": "AÑO 1", "value": "+$1,000"}, "b": {"label": "AÑO 2", "value": "+$1,100"},
+             "pill": {"text": "tu interés crece solo", "color": "yel"}, "img": ["coin","rocket"]}},
+  {"say": "En diez años, esos diez mil pesos se convierten en casi veintiséis mil. Sin interés compuesto, serían solo veinte mil.",
+   "cap": "En 10 años: ~$25,937 con interés compuesto vs $20,000 sin él",
+   "scene": {"type": "bars", "badge": 3, "title": "10 AÑOS", "subtitle": "Saldo al final de cada año (miles de $)",
+             "values": [11, 12.1, 13.3, 14.6, 16.1, 17.7, 19.5, 21.4, 23.6, 25.9], "labels": ["1","2","3","4","5","6","7","8","9","10"],
+             "pill": {"text": "≈ $25,937 al año 10", "color": "green"}, "img": ["chart-increasing","trophy"]}},
+  {"say": "El ingrediente secreto es el tiempo: entre más pronto empieces, más trabaja tu dinero por ti. Y ojo: con las deudas pasa lo mismo, pero en tu contra.",
+   "cap": "El secreto es el tiempo. Ojo: con las deudas funciona en tu contra",
+   "scene": {"type": "compare", "title": "LA CLAVE: EL TIEMPO", "subtitle": "Funciona a tu favor… o en tu contra",
+             "a": {"label": "AHORRO", "value": "A favor"}, "b": {"label": "DEUDAS", "value": "En contra"},
+             "pill": {"text": "empieza pronto, aunque sea poco", "color": "yel"}, "img": ["hourglass-not-done","credit-card"]}},
+  {"say": "Sígueme para aprender finanzas en un minuto.",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}}
+ ]
+}

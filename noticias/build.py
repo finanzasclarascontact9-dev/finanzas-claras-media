@@ -68,7 +68,7 @@ def scene(i,sc):
     if T=='intro':
         im=imgs(sc) or ['dollar-banknote','coin','money-bag','chart-increasing','newspaper']
         rain=''.join(f'<div class="rain" data-d="{RNG.uniform(0,1.6):.2f}" data-r="{RNG.randint(-200,200)}" style="left:{RNG.randint(-40,980)}px">{icon(im[k%len(im)],RNG.choice([110,140,170]))}</div>' for k in range(16))
-        return rain+f'<div class="namecard"><div class="n" style="font-size:112px;letter-spacing:3px">MONE<span style="color:#fff">ticias</span></div><div class="s">Las <span class="yel">{len([l for l in LINES if l["scene"].get("badge")])} noticias</span> de finanzas de hoy</div></div>'
+        return rain+f''+(f'<div class="namecard"><div class="n" style="font-size:112px;letter-spacing:3px">MONE<span style="color:#fff">ticias</span></div><div class="s">Las <span class="yel">{len([l for l in LINES if l["scene"].get("badge")])} noticias</span> de finanzas de hoy</div></div>' if EP.get('section','MONEticias')=='MONEticias' else f'<div class="namecard"><div class="n" style="font-size:{sc.get("size",100)}px;letter-spacing:2px">{e(sc.get("title","MONE"))}</div><div class="s">{e(sc.get("text",""))}</div></div>')
     if T=='outro':
         im=imgs(sc) or ['party-popper','money-bag','star-struck','coin']
         conf=''
@@ -137,10 +137,10 @@ BG=''.join(f'<div class="bgl" id="bg{i}" style="background:radial-gradient(circl
 ACC=json.dumps([THEMES[t][2] for t in TH])
 CAPS=''.join(f'<span id="cap{i}">{e(l["cap"])}</span>' for i,l in enumerate(LINES))
 IMGS=''.join(f'<img id="m_{p}_{k}" src="assets/{p}_{k}.png">' for p in ['firma','contento','celebrando'] for k in range(4))
-TK=e(EP['ticker']);TK=(TK+' &nbsp;•&nbsp; ')*3
+TK=e(EP.get('ticker','FINANZAS CLARAS  •  EDUCACIÓN FINANCIERA EN 1 MINUTO'));TK=(TK+' &nbsp;•&nbsp; ')*3
 CSS=open(os.path.join(HERE,'style.css')).read()
 html=f'''<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><style>{CSS}</style></head><body><div id="root">{BG}<div class="rays" id="rays"></div><div class="grid"></div><div class="prog" id="prog"></div>
-<div class="hdr" id="hdr"><div class="live"><div class="dot" id="ldot"></div>MONEticias</div><div class="brand">FINANZAS CLARAS</div><div class="date">{e(EP["date_label"])}</div></div>
+<div class="hdr" id="hdr"><div class="live"><div class="dot" id="ldot"></div>{e(EP.get("section","MONEticias"))}</div><div class="brand">FINANZAS CLARAS</div><div class="date">{e(EP.get("date_label",""))}</div></div>
 <div class="line" id="hline"></div>{SC}
 <div id="mone"><div id="monej">{IMGS}</div></div><div class="bubble" id="bub">{CAPS}</div>
 <div class="ticker"><div class="tlabel">HOY</div><div id="tk">{TK}</div></div>

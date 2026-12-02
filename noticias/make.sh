@@ -10,7 +10,9 @@ mkdir -p "$KOKORO_DIR"
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s "$KOKORO_DIR/$f" ] || curl -sSL -o "$KOKORO_DIR/$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"; done
 cd "$HERE"; [ -d node_modules/gsap ] && [ -d node_modules/playwright ] && [ -d node_modules/@iconify-json/fluent-emoji ] || npm i --no-save --silent gsap playwright@1.63.0 @iconify-json/fluent-emoji >/dev/null 2>&1
 node -e "require('playwright').chromium.launch().then(b=>b.close())" 2>/dev/null || npx playwright install chromium >/dev/null 2>&1
-python3 tts.py "$EP" "$W"
+if [ -n "${MONE_VOZ_REF:-}" ]; then   # voz clonada del creador (referencia .wav preparada con voz_clon.py --ref)
+  PYV="$(bash "$HERE/setup_voz.sh" | tail -1)"; "$PYV" "$HERE/voz_clon.py" "$EP" "$W" "$(realpath "$MONE_VOZ_REF")"
+else python3 tts.py "$EP" "$W"; fi
 python3 build.py "$EP" "$W"
 TOT=$(python3 -c "import json;print(json.load(open('$W/timing.json'))['total'])")
 (cd "$W" && python3 "$HERE/music.py" "$TOT" >/dev/null)

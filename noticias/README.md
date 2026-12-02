@@ -59,3 +59,16 @@ Sin banderas ni logos (no hay). `theme` opcional por escena: 0–3 o "tip" para 
 - Solo datos verificados en al menos una fuente del día; la fuente va en `source`. Nunca inventar cifras.
 - Sin nombres de bancos ni recomendaciones de productos; no dar consejos de inversión. Aviso legal ya está en pantalla.
 - Solo gráficos dibujados (sin fotos de prensa ni logos).
+
+
+## Voz clonada del creador (Shorts educativos y videos largos; NO para MONEticias)
+Modelo Chatterbox Multilingual (Resemble AI, licencia MIT, uso comercial permitido), local en CPU, gratis.
+Necesita acceso de red a pypi, huggingface.co y *.hf.co. Velocidad aprox. 10× tiempo real (Short de 60 s ≈ 10 min).
+Chatterbox añade una marca de agua inaudible (Perth) que identifica el audio como generado por IA.
+```
+python3 noticias/voz_clon.py --ref muestra.m4a voz/carlos.ref.wav        # prepara 12 s de referencia
+MONE_VOZ_REF=voz/carlos.ref.wav bash noticias/make.sh shorts/tema.json salida.mp4
+```
+La muestra de voz NO se sube al repo (es público): `voz/` está en .gitignore.
+Episodios que no son noticias: `"section": "APRENDE"` (etiqueta de la cabecera), `date_label` libre, `ticker` opcional,
+y la escena `intro` usa `title`, `text`, `size` e `img`. Ejemplo: `shorts/interes_compuesto.json`.
