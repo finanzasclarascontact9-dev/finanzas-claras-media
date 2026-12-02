@@ -31,6 +31,7 @@ los contadores terminan con *ding* y "golpe" de cámara; MONE brinca en cada cam
   - `title` ≤ 10 palabras; entre `*asteriscos*` va lo que se resalta en amarillo. `tag` opcional (por defecto "HOY · 2 DIC"). `counter`, `text`, `photo`, `img` opcionales.
   - `say` del hook: ≤ 2.5 s (≈ 15 palabras), sin "hola". Debe ser 100 % verdadero y su promesa se cumple dentro del video.
   - Fórmulas (rotarlas): giro ("bajó… pero esto sube"), pregunta al bolsillo ("¿cobras en dólares? hoy te dan menos"), número impacto, alerta útil ("antes de cambiar dólares, mira esto"), consecuencia para ti, bucle abierto ("la 3 es la que más te pega").
+- Contadores: `from` debe ser un valor real anterior (p. ej. el cierre previo) o 0, para que la animación no sugiera un dato falso.
 - **Intro corto** (segunda línea, opcional): escena `intro` después de un hook se vuelve un "sting" de marca (MONEticias + fecha). `say` ≤ 10 palabras: "Soy MONE, y estas son tus tres noticias de hoy."
 - **Expresión de MONE** por línea: `"mood"`: firma, contento, celebrando, sorprendido, preocupado, explicando, pensando (por defecto: hook→sorprendido, tip→explicando, cierre→celebrando).
 - **Reacción** por línea: `"react": {"text":"¡Uff!","icon":"face-screaming-in-fear"}` (≤ 8 caracteres, aparece junto a MONE con *pop*). Úsala en 2–3 líneas, no en todas.

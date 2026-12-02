@@ -117,11 +117,12 @@ def scene(i,sc):
         o+=f'<div class="hooktag"><i></i>{e(tag)}</div><div class="hookt" style="font-size:{sc.get("size",104)}px">{words}</div>'
         if sc.get('counter'):
             c=sc['counter'];col=COL.get(c.get('color','yel'))
-            o+=f'<div class="hookn" style="color:{col};font-size:{c.get("size",190)}px">{e(c.get("prefix",""))}{cnt(c)}{e(c.get("suffix",""))}</div>'
+            side='text-align:left;left:60px' if imgs(sc) and i not in PHOTO else ''
+            o+=f'<div class="hookn" style="color:{col};font-size:{c.get("size",190)}px;{side}">{e(c.get("prefix",""))}{cnt(c)}{e(c.get("suffix",""))}</div>'
         if sc.get('text'):o+=f'<div class="hooks">{hl(sc["text"])}</div>'
         im=imgs(sc)
         if im and i not in PHOTO:o+=f'<div class="hookimg">{icon(im[0],330)}</div>'
-        if im and sc.get('counter'):o+=f'<div class="stk" style="top:850px;right:40px">{icon(im[1] if len(im)>1 else im[0],170)}</div>'
+        if im and sc.get('counter') and i in PHOTO:o+=f'<div class="stk" style="top:850px;right:40px">{icon(im[1] if len(im)>1 else im[0],170)}</div>'
         return o
     if T=='intro' and HOOK:
         im=imgs(sc) or ['newspaper','dollar-banknote','coin','chart-increasing']
