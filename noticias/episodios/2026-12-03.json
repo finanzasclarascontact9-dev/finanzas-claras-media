@@ -1,0 +1,263 @@
+{
+ "date_label": "JUE 3 DIC",
+ "ticker": "SALARIO MÍNIMO 2027: +10% A 11% (ESTIMADO)  •  JORNADA: 48 → 46 HORAS DESDE ENERO  •  DÓLAR CIERRA EN $19.53 ▼ 0.54%  •  BONO 10 AÑOS EU: 5.08%  •  FED DECIDE EL 9 DIC",
+ "lines": [
+  {
+   "say": "¿Ganas el mínimo? En enero podría subir hasta once por ciento, y trabajarías menos.",
+   "cap": "¿Ganas el mínimo? En enero podría subir hasta 11%",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "¿Ganas el *mínimo*? En enero podría subir *hasta 11%*",
+    "tag": "HOY · 3 DIC",
+    "text": "Y además trabajarías menos horas",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/956496.jpg",
+    "img": [
+     "construction-worker",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: desde el primero de enero, la jornada máxima baja de cuarenta y ocho a cuarenta y seis horas a la semana. Y también sube el salario mínimo.",
+   "cap": "Desde el 1 de enero, la jornada máxima baja de 48 a 46 horas por semana",
+   "mood": "contento",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "MENOS HORAS EN 2027",
+    "subtitle": "Jornada máxima semanal",
+    "counter": {
+     "label": "horas por semana",
+     "from": 48,
+     "to": 46,
+     "decimals": 0,
+     "suffix": " h",
+     "size": 170
+    },
+    "pills": [
+     {
+      "text": "desde el 1 de enero de 2027",
+      "color": "green"
+     }
+    ],
+    "source": "Reforma laboral vía Infobae",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8375477.jpg",
+    "img": [
+     "alarm-clock",
+     "briefcase",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "Hoy el mínimo es de trescientos quince pesos al día. Con diez por ciento más, serían novecientos cuarenta y cinco pesos extra al mes. Falta el anuncio oficial.",
+   "cap": "Mínimo hoy: $315.04 al día. Con +10%: $346.54 (≈ $945 más al mes)",
+   "scene": {
+    "type": "compare",
+    "title": "SALARIO MÍNIMO DIARIO",
+    "subtitle": "Estimado de Conasami: +10% a 11%",
+    "a": {
+     "label": "HOY",
+     "value": "$315.04"
+    },
+    "b": {
+     "label": "CON +10%",
+     "value": "$346.54"
+    },
+    "pill": {
+     "text": "aún no es oficial",
+     "color": "yel"
+    },
+    "note": "Con +11%: $349.69 al día",
+    "source": "Conasami vía Lo de Hoy e Infobae",
+    "img": [
+     "heavy-dollar-sign",
+     "receipt",
+     "money-with-wings"
+    ]
+   }
+  },
+  {
+   "say": "Ojo aquí: tu aguinaldo debe llegar a más tardar el veinte de diciembre, y son mínimo quince días de salario. ¿A ti ya te lo pagaron?",
+   "cap": "Aguinaldo: antes del 20 de dic y mínimo 15 días de salario. ¿Ya te llegó?",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "stat",
+    "theme": "tip",
+    "title": "TIP: TU AGUINALDO",
+    "subtitle": "Mínimo 15 días de salario",
+    "counter": {
+     "label": "con salario mínimo",
+     "prefix": "$",
+     "from": 0,
+     "to": 4725.6,
+     "decimals": 2,
+     "comma": true,
+     "size": 140
+    },
+    "pills": [
+     {
+      "text": "fecha límite: 20 de diciembre",
+      "color": "yel"
+     }
+    ],
+    "note": "15 días × $315.04 = $4,725.60",
+    "source": "Ley Federal del Trabajo, art. 87",
+    "img": [
+     "wrapped-gift",
+     "christmas-tree",
+     "purse"
+    ]
+   }
+  },
+  {
+   "say": "Dos: el peso hiló cuatro días sin perder. Ayer el dólar cerró en diecinueve pesos con cincuenta y tres centavos, cero punto cincuenta y cuatro por ciento menos.",
+   "cap": "El dólar cerró en $19.53, −0.54%: el peso suma 4 días sin pérdidas",
+   "mood": "contento",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL PESO SIGUE FIRME",
+    "subtitle": "Cierre del 2 de diciembre",
+    "counter": {
+     "label": "1 dólar =",
+     "prefix": "$",
+     "from": 19.64,
+     "to": 19.53,
+     "decimals": 2
+    },
+    "pills": [
+     {
+      "text": "▲ peso +0.54%",
+      "color": "green"
+     },
+     {
+      "text": "4 días sin pérdidas",
+      "color": "panel"
+     }
+    ],
+    "source": "El Financiero",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/10171039.jpg",
+    "img": [
+     "currency-exchange",
+     "airplane",
+     "dollar-banknote"
+    ]
+   }
+  },
+  {
+   "say": "Al cierre, cien dólares valían mil novecientos cincuenta y tres pesos: diez pesos con cincuenta y dos menos que el martes. Si cobras en pesos, buena noticia.",
+   "cap": "Al cierre, 100 dólares = $1,953: $10.52 menos que el martes",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "TUS 100 DÓLARES",
+    "subtitle": "Al precio de cierre",
+    "a": {
+     "label": "MARTES",
+     "value": "$1,963.52"
+    },
+    "b": {
+     "label": "MIÉRCOLES",
+     "value": "$1,953.00"
+    },
+    "pill": {
+     "text": "si cobras en pesos, te conviene",
+     "color": "green"
+    },
+    "source": "El Financiero",
+    "img": [
+     "mobile-phone",
+     "package",
+     "coin"
+    ]
+   }
+  },
+  {
+   "say": "Tres: en Estados Unidos el dinero se encarece. El bono del gobierno a diez años ya paga cinco punto cero ocho por ciento.",
+   "cap": "EU: el bono a 10 años paga 5.08%; hace una semana era 4.8%",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "EU: DINERO MÁS CARO",
+    "subtitle": "Rendimiento del bono a 10 años",
+    "counter": {
+     "label": "bono 10 años",
+     "from": 4.8,
+     "to": 5.08,
+     "decimals": 2,
+     "suffix": "%",
+     "color": "red",
+     "size": 170
+    },
+    "pills": [
+     {
+      "text": "hace una semana: 4.8%",
+      "color": "panel"
+     }
+    ],
+    "source": "El Financiero, CoinDesk",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8207730.jpg",
+    "img": [
+     "chart-increasing",
+     "classical-building",
+     "fire"
+    ]
+   }
+  },
+  {
+   "say": "Y el mercado casi da por hecho que la Reserva Federal sube su tasa el nueve de diciembre. Eso presiona al peso y encarece los préstamos en el mundo.",
+   "cap": "Mercado: más de 90% de probabilidad de alza de la Fed el 9 de dic",
+   "mood": "preocupado",
+   "scene": {
+    "type": "compare",
+    "title": "FED: DECIDE EL 9 DIC",
+    "subtitle": "Tasa de interés en Estados Unidos",
+    "a": {
+     "label": "HOY",
+     "value": "3.75–4%"
+    },
+    "b": {
+     "label": "SI SUBE",
+     "value": "4–4.25%"
+    },
+    "pill": {
+     "text": "probabilidad de alza: +90%",
+     "color": "red"
+    },
+    "source": "CME FedWatch vía DólarHoy; El Imparcial",
+    "img": [
+     "balance-scale",
+     "globe-showing-americas",
+     "warning"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
