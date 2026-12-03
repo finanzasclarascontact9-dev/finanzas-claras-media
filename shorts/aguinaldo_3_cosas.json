@@ -1,0 +1,142 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "ANTES DE GASTAR TU AGUINALDO  •  1. DEUDAS  •  2. EMERGENCIAS  •  3. LÍMITE PARA GUSTOS",
+ "lines": [
+  {
+   "say": "¿Ya casi llega tu aguinaldo? ¡Espera! Antes de gastarlo, revisa estas tres cosas.",
+   "cap": "3 cosas antes de gastar tu aguinaldo 🎁",
+   "scene": {
+    "type": "intro",
+    "title": "TU AGUINALDO",
+    "size": 92,
+    "text": "3 cosas antes de gastarlo",
+    "img": [
+     "wrapped-gift",
+     "money-bag",
+     "christmas-tree"
+    ]
+   }
+  },
+  {
+   "say": "Uno: tus deudas con intereses. ¿Debes en la tarjeta? Abonar más puede hacer que pagues menos intereses.",
+   "cap": "1) Revisa tus deudas con intereses 💳",
+   "scene": {
+    "type": "compare",
+    "badge": 1,
+    "title": "TUS DEUDAS",
+    "subtitle": "Primero, las que cobran intereses",
+    "a": {
+     "label": "ABONAS MÁS",
+     "value": "Menos"
+    },
+    "b": {
+     "label": "PAGAS POCO",
+     "value": "Más"
+    },
+    "pill": {
+     "text": "intereses que terminas pagando",
+     "color": "yel"
+    },
+    "img": [
+     "credit-card",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Dos: aparta algo para emergencias. Una llanta ponchada o una visita al médico no avisan. ¡Que no te agarren en ceros!",
+   "cap": "2) Aparta algo para emergencias 🛟",
+   "scene": {
+    "type": "flow",
+    "badge": 2,
+    "title": "EMERGENCIAS",
+    "subtitle": "Los imprevistos no avisan",
+    "left": {
+     "title": "AGUINALDO",
+     "sub": "una parte"
+    },
+    "right": {
+     "title": "FONDO",
+     "sub": "para imprevistos"
+    },
+    "direction": "out",
+    "pill": {
+     "text": "guárdalo aparte",
+     "color": "green"
+    },
+    "img": [
+     "umbrella-with-rain-drops",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Tres: ponle límite a tus gustos. ¡Claro que puedes disfrutar! Pero decide cuánto, antes de ir a la tienda.",
+   "cap": "3) Fija un límite para tus gustos 🛍️",
+   "scene": {
+    "type": "compare",
+    "badge": 3,
+    "title": "TUS GUSTOS",
+    "subtitle": "Decide el monto antes de comprar",
+    "a": {
+     "label": "CON LÍMITE",
+     "value": "Disfrutas"
+    },
+    "b": {
+     "label": "SIN LÍMITE",
+     "value": "Se va"
+    },
+    "pill": {
+     "text": "escríbelo y respétalo",
+     "color": "yel"
+    },
+    "img": [
+     "shopping-bags",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Por ejemplo, con seis mil pesos: tres mil a deudas, dos mil a emergencias y mil para gustos. ¡Tú ajustas las cantidades!",
+   "cap": "Ejemplo: $3,000 deudas · $2,000 fondo · $1,000 gustos",
+   "scene": {
+    "type": "hbars",
+    "title": "EJEMPLO: $6,000",
+    "subtitle": "Ejemplo ilustrativo",
+    "items": [
+     {
+      "label": "Deudas",
+      "value": 3000,
+      "text": "$3,000"
+     },
+     {
+      "label": "Emergencias",
+      "value": 2000,
+      "text": "$2,000"
+     },
+     {
+      "label": "Gustos",
+      "value": 1000,
+      "text": "$1,000"
+     }
+    ],
+    "img": [
+     "memo",
+     "coin"
+    ]
+   }
+  },
+  {
+   "say": "¿Cuál de las tres vas a hacer primero? ¡Guarda este video y sígueme para más finanzas claras!",
+   "cap": "Guarda este video y sígueme 📌",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "Finanzas claras, en 1 minuto"
+   }
+  }
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
