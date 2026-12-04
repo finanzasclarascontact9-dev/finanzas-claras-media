@@ -1,0 +1,30 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "TU AGUINALDO  •  MÍNIMO 15 DÍAS DE SALARIO  •  ANTES DEL 20 DE DICIEMBRE  •  PROPORCIONAL",
+ "lines": [
+  {"say": "¿Sabes cuánto aguinaldo te toca? ¡Míralo en treinta segundos!",
+   "cap": "Tu aguinaldo en 30 segundos ⏱️",
+   "scene": {"type": "intro", "title": "TU AGUINALDO", "size": 92, "text": "En 30 segundos", "img": ["money-bag", "alarm-clock", "christmas-tree"]}},
+  {"say": "En México, la ley marca mínimo quince días de salario, si trabajaste todo el año.",
+   "cap": "Mínimo 15 días de salario por un año trabajado",
+   "scene": {"type": "stat", "badge": 1, "title": "LO MÍNIMO", "subtitle": "Ley Federal del Trabajo, art. 87",
+     "counter": {"label": "Días de salario", "prefix": "", "from": 0, "to": 15, "decimals": 0},
+     "pills": [{"text": "por un año completo", "color": "green"}], "img": ["balance-scale", "calendar"]}},
+  {"say": "Y te lo deben pagar antes del veinte de diciembre. ¡Apúntalo!",
+   "cap": "Fecha límite: antes del 20 de diciembre 📅",
+   "scene": {"type": "stat", "badge": 2, "title": "LA FECHA", "subtitle": "Se paga antes del día",
+     "counter": {"label": "Diciembre", "prefix": "", "from": 0, "to": 20, "decimals": 0},
+     "pills": [{"text": "márcalo en tu calendario", "color": "yel"}], "img": ["calendar", "alarm-clock"]}},
+  {"say": "Por ejemplo, si ganas cuatrocientos pesos al día, serían mínimo seis mil. ¿Solo medio año? Te toca la parte proporcional: ¡unos tres mil!",
+   "cap": "$400 al día: año completo $6,000 · medio año ≈ $3,000",
+   "scene": {"type": "compare", "badge": 3, "title": "EJEMPLO", "subtitle": "Ejemplo ilustrativo: $400 al día",
+     "a": {"label": "AÑO COMPLETO", "value": "$6,000"}, "b": {"label": "MEDIO AÑO", "value": "$3,000"},
+     "pill": {"text": "cifras antes de impuestos", "color": "yel"}, "img": ["dollar-banknote", "memo"]}},
+  {"say": "¡Guarda este video y sígueme para más finanzas claras!",
+   "cap": "Guarda este video y sígueme 📌",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}}
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
