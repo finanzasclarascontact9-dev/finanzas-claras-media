@@ -1,0 +1,266 @@
+{
+ "date_label": "VIE 4 DIC",
+ "ticker": "DEUDA VENCIDA DE CONSUMO: RÉCORD DE $69,510 MILLONES (OCT)  •  DÓLAR ABRE EN $19.85 ▲ 0.87%  •  ECONOMÍA INFORMAL +4.8% ANUAL  •  17.2 MILLONES DE PUESTOS INFORMALES  •  DÓLAR GLOBAL EN MÁXIMO DE 21 MESES",
+ "lines": [
+  {
+   "say": "Las deudas de consumo sin pagar a tiempo llegaron a récord: casi setenta mil millones.",
+   "cap": "Deudas de consumo sin pagar a tiempo: récord de casi 70 mil millones",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "Deudas sin pagar: *RÉCORD* de casi *70 mil millones*",
+    "tag": "HOY · 4 DIC",
+    "text": "Y el dólar volvió a subir",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/256305.jpg",
+    "img": [
+     "receipt",
+     "police-car-light"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: las deudas vencidas de créditos al consumo crecieron casi treinta y tres por ciento en un año. Récord en la serie del Banco de México.",
+   "cap": "Cartera vencida de consumo: $69,510 millones en octubre, +32.96% en un año",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "DEUDAS VENCIDAS: RÉCORD",
+    "subtitle": "Crédito al consumo, octubre 2026",
+    "counter": {
+     "label": "crecimiento en un año",
+     "from": 0,
+     "to": 32.96,
+     "decimals": 2,
+     "suffix": "%",
+     "color": "red",
+     "size": 160
+    },
+    "pills": [
+     {
+      "text": "$69,510 millones vencidos",
+      "color": "red"
+     }
+    ],
+    "source": "Banxico vía FintechExpert y La Jornada",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/15721.jpg",
+    "img": [
+     "credit-card",
+     "chart-increasing",
+     "warning"
+    ]
+   }
+  },
+  {
+   "say": "En ese año, los precios subieron solo tres punto setenta y cinco por ciento. Ojo: parte del salto es por bancos nuevos en la cuenta.",
+   "cap": "Precios: +3.75% en el año. Parte del salto: bancos nuevos en la cifra",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "DEUDA VS. PRECIOS",
+    "subtitle": "Octubre 2025 → octubre 2026",
+    "a": {
+     "label": "INFLACIÓN",
+     "value": "3.75%"
+    },
+    "b": {
+     "label": "DEUDA VENCIDA",
+     "value": "+32.96%"
+    },
+    "pill": {
+     "text": "parte del alza: bancos nuevos",
+     "color": "yel"
+    },
+    "source": "FintechExpert con datos de Banxico",
+    "img": [
+     "balance-scale",
+     "shopping-cart",
+     "bank"
+    ]
+   }
+  },
+  {
+   "say": "Si te llega aguinaldo, usa una parte para bajar tus deudas más caras. Pagar solo el mínimo alarga los intereses. ¿Ya tienes plan?",
+   "cap": "Tip: usa parte del aguinaldo para bajar tus deudas caras. ¿Ya tienes plan?",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: TU AGUINALDO",
+    "subtitle": "Primero, las deudas más caras",
+    "a": {
+     "label": "SOLO EL MÍNIMO",
+     "value": "+ intereses"
+    },
+    "b": {
+     "label": "ABONAS MÁS",
+     "value": "− intereses"
+    },
+    "pill": {
+     "text": "aguinaldo: a más tardar el 20 de dic",
+     "color": "green"
+    },
+    "source": "Ley Federal del Trabajo, art. 87",
+    "img": [
+     "wrapped-gift",
+     "calendar",
+     "purse"
+    ]
+   }
+  },
+  {
+   "say": "Dos: la economía informal, negocios sin registro y empleos sin seguro social, creció cuatro punto ocho por ciento anual, según el INEGI.",
+   "cap": "Economía informal: +4.8% anual en el 2.º trimestre de 2026 (INEGI)",
+   "mood": "pensando",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "LA INFORMALIDAD CRECE",
+    "subtitle": "Valor de la economía informal, 2.º trim.",
+    "counter": {
+     "label": "crecimiento anual real",
+     "from": 0,
+     "to": 4.8,
+     "decimals": 1,
+     "suffix": "%",
+     "size": 170
+    },
+    "pills": [
+     {
+      "text": "Hidalgo: +11.6%",
+      "color": "panel"
+     },
+     {
+      "text": "Morelos: −1.6%, única baja",
+      "color": "panel"
+     }
+    ],
+    "source": "INEGI vía PYME Noticias",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/6380757.jpg",
+    "img": [
+     "shopping-bags",
+     "ear-of-corn",
+     "handshake"
+    ]
+   }
+  },
+  {
+   "say": "Ya son diecisiete punto dos millones de puestos informales. ¿Tú trabajas por tu cuenta? Piensa también en tu retiro.",
+   "cap": "17.2 millones de puestos informales, +2.3%. ¿Tú trabajas por tu cuenta?",
+   "mood": "explicando",
+   "scene": {
+    "type": "stat",
+    "title": "EMPLEOS INFORMALES",
+    "subtitle": "Puestos de trabajo remunerados",
+    "counter": {
+     "label": "puestos informales",
+     "from": 0,
+     "to": 17.2,
+     "decimals": 1,
+     "suffix": " millones",
+     "size": 120
+    },
+    "pills": [
+     {
+      "text": "+2.3% en un año",
+      "color": "yel"
+     }
+    ],
+    "source": "INEGI (MEITEF, 3 dic) vía PYME Noticias",
+    "img": [
+     "hammer-and-wrench",
+     "taco",
+     "clipboard"
+    ]
+   }
+  },
+  {
+   "say": "Tres: el dólar volvió a subir. Abrió en diecinueve ochenta y cinco, cero punto ochenta y siete por ciento arriba del cierre anterior.",
+   "cap": "El dólar abrió en $19.85, +0.87% sobre el cierre previo de $19.68",
+   "mood": "preocupado",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "EL DÓLAR SE PONE CARO",
+    "subtitle": "Apertura de hoy, 6:16 a.m. CDMX",
+    "counter": {
+     "label": "1 dólar =",
+     "prefix": "$",
+     "from": 19.68,
+     "to": 19.85,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "▲ dólar +0.87%",
+      "color": "red"
+     },
+     {
+      "text": "cierre previo: $19.68",
+      "color": "panel"
+     }
+    ],
+    "source": "Dow Jones vía Infobae y El Imparcial",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/6176780.jpg",
+    "img": [
+     "currency-exchange",
+     "dollar-banknote",
+     "globe-showing-americas"
+    ]
+   }
+  },
+  {
+   "say": "¿Compras en dólares? Cien dólares ya cuestan mil novecientos ochenta y cinco pesos, diecisiete más. Y en el mundo, el dólar está en su máximo de veintiún meses.",
+   "cap": "100 dólares = $1,985: $17 más. El dólar global, en su máximo de 21 meses",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "TUS 100 DÓLARES",
+    "subtitle": "Al tipo de cambio de mercado",
+    "a": {
+     "label": "CIERRE PREVIO",
+     "value": "$1,968"
+    },
+    "b": {
+     "label": "HOY",
+     "value": "$1,985"
+    },
+    "pill": {
+     "text": "dólar global: máximo en 21 meses",
+     "color": "red"
+    },
+    "source": "Dow Jones; Reuters vía El Imparcial",
+    "img": [
+     "airplane",
+     "mobile-phone",
+     "coin"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
