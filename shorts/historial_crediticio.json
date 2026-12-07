@@ -1,0 +1,27 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "HISTORIAL CREDITICIO  •  PAGA A TIEMPO  •  PIDE SOLO LO QUE PUEDAS PAGAR  •  REVISA TU REPORTE",
+ "lines": [
+  {"say": "¿Sabes qué es tu historial crediticio? ¡Es la carta de presentación de tu dinero!",
+   "cap": "¿Qué es tu historial crediticio? 🤔",
+   "scene": {"type": "intro", "title": "TU HISTORIAL", "size": 92, "text": "Explicado en 1 minuto", "img": ["scroll", "credit-card", "magnifying-glass-tilted-right"]}},
+  {"say": "Es el registro de cómo has pagado tus créditos: tarjetas, préstamos y hasta algunos servicios. ¡Y no es una lista negra!",
+   "cap": "Es el registro de cómo pagas tus créditos. No es una lista negra",
+   "scene": {"type": "compare", "badge": 1, "title": "QUÉ ES", "subtitle": "El registro de tus pagos", "a": {"label": "ES", "value": "Registro"}, "b": {"label": "NO ES", "value": "Lista negra"}, "pill": {"text": "guarda lo bueno y lo malo", "color": "yel"}, "img": ["memo", "credit-card"]}},
+  {"say": "¿Para qué sirve? Antes de prestarte, suelen revisarlo. Pagar a tiempo suma a tu favor, ¡y atrasarte puede cerrarte puertas!",
+   "cap": "Pagar a tiempo suma; atrasarte puede cerrarte puertas",
+   "scene": {"type": "compare", "badge": 2, "title": "PARA QUÉ SIRVE", "subtitle": "Lo revisan antes de prestarte", "a": {"label": "A TIEMPO", "value": "Suma"}, "b": {"label": "ATRASOS", "value": "Resta"}, "pill": {"text": "cada pago cuenta", "color": "green"}, "img": ["magnifying-glass-tilted-right", "check-mark-button"]}},
+  {"say": "Y ojo: en México puedes pedir tu reporte de crédito especial gratis, una vez cada doce meses. ¡Revisa que todo sea tuyo!",
+   "cap": "En México: tu reporte de crédito especial es gratis cada 12 meses",
+   "scene": {"type": "stat", "badge": 3, "title": "REVÍSALO GRATIS", "subtitle": "En las sociedades de información crediticia", "counter": {"label": "Reporte gratis cada 12 meses", "prefix": "", "from": 0, "to": 1, "decimals": 0}, "pills": [{"text": "revisa que no haya errores", "color": "green"}], "img": ["calendar", "scroll"]}},
+  {"say": "El consejo: paga puntual, usa solo una parte de tu límite y pide crédito únicamente si puedes pagarlo.",
+   "cap": "Paga puntual, no uses todo tu límite y pide solo lo que puedas pagar",
+   "scene": {"type": "compare", "title": "CUÍDALO", "subtitle": "Hábitos que ayudan", "a": {"label": "PAGA", "value": "Puntual"}, "b": {"label": "USA", "value": "Con medida"}, "pill": {"text": "pide solo lo que puedas pagar", "color": "yel"}, "img": ["light-bulb", "alarm-clock"]}},
+  {"say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}}
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
