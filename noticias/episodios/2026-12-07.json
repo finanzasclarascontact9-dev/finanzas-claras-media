@@ -1,0 +1,280 @@
+{
+ "date_label": "LUN 7 DIC",
+ "ticker": "SALARIO MÍNIMO 2027: +10.5%, A $348.12 DIARIOS  •  FRONTERA NORTE: +5%, A $462.91  •  DÓLAR EN $19.79 ▲ 0.18%  •  FED DECIDE EL MIÉRCOLES: 92.9% VE ALZA  •  AGUINALDO: A MÁS TARDAR EL SÁB 19",
+ "lines": [
+  {
+   "say": "¿Ganas el mínimo? En enero te sube diez punto cinco por ciento.",
+   "cap": "¿Ganas el salario mínimo? En enero sube 10.5%",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "¿Ganas el mínimo? En enero sube *10.5%*",
+    "tag": "HOY · 7 DIC",
+    "text": "Y el dólar, cerca de los 20",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/10183371.jpg",
+    "img": [
+     "construction-worker",
+     "megaphone"
+    ],
+    "counter": {
+     "label": "aumento al salario mínimo",
+     "from": 0,
+     "to": 10.5,
+     "decimals": 1,
+     "suffix": "%",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: ¡ya es oficial! El salario mínimo sube diez punto cinco por ciento en dos mil veintisiete: pasa de trescientos quince a trescientos cuarenta y ocho pesos al día.",
+   "cap": "¡Oficial! Salario mínimo 2027: +10.5%, de $315.04 a $348.12 al día",
+   "mood": "celebrando",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "SALARIO MÍNIMO 2027",
+    "subtitle": "Anunciado hoy · desde el 1 de enero",
+    "counter": {
+     "label": "salario mínimo diario 2027",
+     "prefix": "$",
+     "from": 315.04,
+     "to": 348.12,
+     "decimals": 2,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "▲ +10.5% zona general",
+      "color": "green"
+     },
+     {
+      "text": "2026: $315.04 al día",
+      "color": "panel"
+     }
+    ],
+    "source": "López-Dóriga Digital; El Heraldo de México",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/7091494.jpg",
+    "img": [
+     "classical-building",
+     "money-bag",
+     "scroll"
+    ]
+   },
+   "react": {
+    "text": "¡Bien!",
+    "icon": "rocket"
+   }
+  },
+  {
+   "say": "Son treinta y tres pesos más al día. En la frontera norte sube cinco por ciento: a cuatrocientos sesenta y dos pesos con noventa y un centavos. ¿A ti te toca?",
+   "cap": "+$33.08 al día. Frontera norte: +5%, a $462.91. ¿A ti te toca?",
+   "mood": "contento",
+   "scene": {
+    "type": "compare",
+    "title": "ASÍ QUEDA EN 2027",
+    "subtitle": "Salario mínimo diario desde el 1 de enero",
+    "a": {
+     "label": "ZONA GENERAL",
+     "value": "$348.12"
+    },
+    "b": {
+     "label": "FRONTERA NORTE",
+     "value": "$462.91"
+    },
+    "pill": {
+     "text": "+$33.08 al día en zona general",
+     "color": "green"
+    },
+    "source": "López-Dóriga Digital; El Heraldo de México; cálculo propio",
+    "img": [
+     "chart-increasing",
+     "thinking-face"
+    ]
+   }
+  },
+  {
+   "say": "Ojo: el veinte de diciembre cae en domingo, y tu aguinaldo debe llegar antes del veinte. O sea, a más tardar el sábado diecinueve. ¿Ya te lo pagaron?",
+   "cap": "Tip: el aguinaldo se paga antes del 20: a más tardar el sáb 19. ¿Ya te llegó?",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: TU AGUINALDO",
+    "subtitle": "El 20 de diciembre cae en domingo",
+    "a": {
+     "label": "LA LEY DICE",
+     "value": "antes del 20"
+    },
+    "b": {
+     "label": "ESTE AÑO",
+     "value": "sáb 19 dic"
+    },
+    "pill": {
+     "text": "mínimo: 15 días de salario",
+     "color": "yel"
+    },
+    "source": "Ley Federal del Trabajo, art. 87, vía N+",
+    "img": [
+     "wrapped-gift",
+     "calendar",
+     "alarm-clock"
+    ]
+   }
+  },
+  {
+   "say": "Dos: el dólar arrancó la semana en diecinueve setenta y nueve. Muy cerquita de los veinte pesos.",
+   "cap": "El dólar abrió la semana en $19.79, +0.18%: muy cerca de los $20",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL DÓLAR, CERCA DE 20",
+    "subtitle": "Hoy, primeras operaciones",
+    "counter": {
+     "label": "1 dólar =",
+     "prefix": "$",
+     "from": 16.85,
+     "to": 19.79,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "▲ +0.18% hoy",
+      "color": "red"
+     },
+     {
+      "text": "en septiembre tocó $16.85",
+      "color": "panel"
+     }
+    ],
+    "source": "Investing vía Tribuna; Grupo Animal",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/823296.jpg",
+    "img": [
+     "currency-exchange",
+     "airplane",
+     "chart-decreasing"
+    ]
+   }
+  },
+  {
+   "say": "¿Vas a viajar? En septiembre, cien dólares costaban mil seiscientos ochenta y cinco pesos. Hoy, mil novecientos setenta y nueve: doscientos noventa y cuatro más.",
+   "cap": "100 dólares: $1,685 en septiembre → $1,979 hoy. ¡$294 más!",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "TUS 100 DÓLARES",
+    "subtitle": "Al tipo de cambio de mercado",
+    "a": {
+     "label": "SEPTIEMBRE",
+     "value": "$1,685"
+    },
+    "b": {
+     "label": "HOY",
+     "value": "$1,979"
+    },
+    "pill": {
+     "text": "+$294 por cada 100 dólares",
+     "color": "red"
+    },
+    "source": "Investing vía Tribuna; Grupo Animal",
+    "img": [
+     "mobile-phone",
+     "shopping-bags",
+     "luggage"
+    ]
+   }
+  },
+  {
+   "say": "Tres, y atento: el miércoles la Reserva Federal de Estados Unidos decide sus tasas, y el mercado ve casi noventa y tres por ciento de probabilidad de que las suba.",
+   "cap": "El miércoles decide la Fed: 92.9% de probabilidad de que suba tasas",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "LA FED DECIDE EL MIÉRCOLES",
+    "subtitle": "Probabilidad de alza de 0.25 puntos",
+    "counter": {
+     "label": "probabilidad según el mercado",
+     "from": 0,
+     "to": 92.9,
+     "decimals": 1,
+     "suffix": "%",
+     "size": 160
+    },
+    "pills": [
+     {
+      "text": "tasa actual: 3.75% a 4.00%",
+      "color": "panel"
+     },
+     {
+      "text": "decisión: miércoles 9 de dic",
+      "color": "yel"
+     }
+    ],
+    "source": "CME FedWatch vía Al Jazeera",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8774164.jpg",
+    "img": [
+     "globe-showing-americas",
+     "bank",
+     "police-car-light"
+    ]
+   }
+  },
+  {
+   "say": "¿Por qué te importa? Tasas más altas allá jalan dinero hacia Estados Unidos, y eso puede presionar más al peso.",
+   "cap": "Tasas más altas en EE.UU. jalan dinero y presionan al peso",
+   "mood": "pensando",
+   "scene": {
+    "type": "flow",
+    "title": "¿POR QUÉ TE IMPORTA?",
+    "subtitle": "Tasas más altas allá = más presión al peso",
+    "left": {
+     "title": "MÉXICO",
+     "sub": "pesos"
+    },
+    "right": {
+     "title": "EE.UU.",
+     "sub": "tasas más altas"
+    },
+    "direction": "out",
+    "note": "Empleo EE.UU. en nov: −6,000 (se esperaban +90,000)",
+    "pill": {
+     "text": "el dinero sale → el peso sufre",
+     "color": "red"
+    },
+    "source": "Al Jazeera; Publimetro",
+    "img": [
+     "money-with-wings",
+     "briefcase",
+     "factory"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
