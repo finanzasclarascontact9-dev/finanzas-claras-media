@@ -1,0 +1,139 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "REGALOS SIN DEUDA  •  PONLE TOPE  •  HAZ TU LISTA  •  PAGA CON DINERO QUE YA TIENES",
+ "lines": [
+  {
+   "say": "¿Cómo dar regalos esta Navidad sin empezar el año endeudado? ¡Te lo explico!",
+   "cap": "¿Regalos sin deuda? 🎁",
+   "scene": {
+    "type": "intro",
+    "title": "REGALOS SIN DEUDA",
+    "size": 92,
+    "text": "3 pasos sencillos",
+    "img": [
+     "wrapped-gift",
+     "christmas-tree",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Uno: antes de ver tiendas, ponle un tope a todos tus regalos. Por ejemplo, dos mil pesos. ¡Ni un peso más!",
+   "cap": "1) Ponle un tope total a tus regalos",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "TU TOPE",
+    "subtitle": "Ejemplo ilustrativo",
+    "counter": {
+     "label": "Total para regalos",
+     "prefix": "$",
+     "from": 0,
+     "to": 2000,
+     "decimals": 0,
+     "comma": true
+    },
+    "pills": [
+     {
+      "text": "decídelo antes de comprar",
+      "color": "green"
+     }
+    ],
+    "img": [
+     "money-bag",
+     "memo"
+    ]
+   }
+  },
+  {
+   "say": "Dos: haz tu lista. Si son cinco personas, dos mil entre cinco son cuatrocientos pesos por regalo. ¡Así de claro!",
+   "cap": "2) $2,000 ÷ 5 personas = $400 por regalo",
+   "scene": {
+    "type": "compare",
+    "badge": 2,
+    "title": "TU LISTA",
+    "subtitle": "Ejemplo ilustrativo: 5 personas",
+    "a": {
+     "label": "TOPE TOTAL",
+     "value": "$2,000"
+    },
+    "b": {
+     "label": "POR PERSONA",
+     "value": "$400"
+    },
+    "pill": {
+     "text": "anota nombre y monto",
+     "color": "yel"
+    },
+    "img": [
+     "memo",
+     "wrapped-gift"
+    ]
+   }
+  },
+  {
+   "say": "Tres: paga con dinero que ya tienes. Si usas tarjeta, compra solo lo que puedas pagar completo en tu fecha de pago.",
+   "cap": "3) Compra solo lo que puedas pagar completo 💳",
+   "scene": {
+    "type": "compare",
+    "badge": 3,
+    "title": "CÓMO PAGAR",
+    "subtitle": "Si usas tarjeta, revisa tu fecha de pago",
+    "a": {
+     "label": "PAGAS TODO",
+     "value": "Tranquilo"
+    },
+    "b": {
+     "label": "PAGAS POCO",
+     "value": "Intereses"
+    },
+    "pill": {
+     "text": "usa dinero que ya tienes",
+     "color": "green"
+    },
+    "img": [
+     "credit-card",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "¿No te alcanza para todos? Propón un intercambio o prepara algo casero. ¡El cariño no se mide en pesos!",
+   "cap": "Idea: intercambio o un regalo hecho en casa 🍪",
+   "scene": {
+    "type": "flow",
+    "title": "TIP",
+    "subtitle": "Menos gasto, mismo cariño",
+    "left": {
+     "title": "5 REGALOS",
+     "sub": "uno a cada quien"
+    },
+    "right": {
+     "title": "INTERCAMBIO",
+     "sub": "un solo regalo"
+    },
+    "direction": "out",
+    "pill": {
+     "text": "o algo hecho en casa",
+     "color": "yel"
+    },
+    "img": [
+     "cookie",
+     "red-heart"
+    ]
+   }
+  },
+  {
+   "say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "Finanzas claras, en 1 minuto"
+   }
+  }
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
