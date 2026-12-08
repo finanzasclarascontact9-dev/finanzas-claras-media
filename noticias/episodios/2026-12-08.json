@@ -1,0 +1,267 @@
+{
+ "date_label": "MAR 8 DIC",
+ "ticker": "CONFIANZA DEL CONSUMIDOR: 43.5 ▼ 1.1 EN NOV  •  BUEN FIN: $241,500 MDP ▲ 10.2%  •  DÓLAR FIX $19.82  •  VENTANILLA: VENTA $19.92  •  MIÉ 9: INFLACIÓN DE NOV 6:00 H Y FED 13:00 H",
+ "lines": [
+  {
+   "say": "Gastamos récord en el Buen Fin… pero ahorrar se ve cada vez más difícil.",
+   "cap": "Récord en el Buen Fin… pero ahorrar se ve cada vez más difícil",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "Récord en el *Buen Fin*… pero ahorrar, *más difícil*",
+    "tag": "HOY · 8 DIC",
+    "text": "Buen Fin: $241,500 millones, +10.2%",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8363664.jpg",
+    "img": [
+     "shopping-bags",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: la confianza del consumidor bajó a cuarenta y tres punto cinco puntos en noviembre. Es su tercer mes seguido a la baja.",
+   "cap": "Confianza del consumidor: 43.5 puntos en nov, tercer mes a la baja",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "CONFIANZA A LA BAJA",
+    "subtitle": "Confianza del consumidor · noviembre",
+    "counter": {
+     "label": "puntos (octubre: 44.6)",
+     "from": 44.6,
+     "to": 43.5,
+     "decimals": 1,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "▼ −1.1 puntos vs octubre",
+      "color": "red"
+     },
+     {
+      "text": "3 meses seguidos a la baja",
+      "color": "panel"
+     }
+    ],
+    "source": "INEGI vía Monex; UnoTV; Expansión",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/913162.jpg",
+    "img": [
+     "thinking-face",
+     "chart-decreasing",
+     "house"
+    ]
+   }
+  },
+  {
+   "say": "Y aquí está el giro: en el Buen Fin las ventas subieron diez por ciento, pero lo que más cayó fue la posibilidad de ahorrar. ¿Tú pudiste ahorrar algo este año?",
+   "cap": "Buen Fin: ventas +10.2%. Poder ahorrar: −4.5 puntos. ¿Tú ahorraste?",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "GASTAMOS MÁS, AHORRAMOS MENOS",
+    "subtitle": "Noviembre de 2026",
+    "a": {
+     "label": "VENTAS BUEN FIN",
+     "value": "+10.2%"
+    },
+    "b": {
+     "label": "PODER AHORRAR",
+     "value": "−4.5 pts"
+    },
+    "pill": {
+     "text": "Buen Fin: $241,500 millones",
+     "color": "yel"
+    },
+    "source": "Secretaría de Economía e INEGI vía Expansión y UnoTV",
+    "img": [
+     "credit-card",
+     "money-with-wings"
+    ]
+   }
+  },
+  {
+   "say": "Ojo, un truco: cuando te llegue el aguinaldo, aparta primero tu ahorro. El diez por ciento de cinco mil son quinientos pesos.",
+   "cap": "Tip: del aguinaldo, aparta primero el ahorro. 10% de $5,000 = $500",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: PRIMERO AHORRA",
+    "subtitle": "Aparta antes de gastar",
+    "a": {
+     "label": "AGUINALDO",
+     "value": "$5,000"
+    },
+    "b": {
+     "label": "AHORRO 10%",
+     "value": "$500"
+    },
+    "pill": {
+     "text": "ejemplo: 10% de $5,000",
+     "color": "yel"
+    },
+    "source": "Ejemplo educativo",
+    "img": [
+     "wrapped-gift",
+     "coin",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Dos: el dólar oficial quedó hoy en diecinueve ochenta y dos, y el peso perdió casi uno por ciento en una semana.",
+   "cap": "Dólar oficial hoy: $19.82. El peso pierde 0.74% en 7 días",
+   "mood": "preocupado",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL DÓLAR, EN $19.82",
+    "subtitle": "Tipo de cambio oficial (FIX) de hoy",
+    "counter": {
+     "label": "1 dólar =",
+     "prefix": "$",
+     "from": 0,
+     "to": 19.82,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "▼ peso −0.74% en 7 días",
+      "color": "red"
+     },
+     {
+      "text": "FIX: $19.8195",
+      "color": "panel"
+     }
+    ],
+    "source": "Banxico vía UnoTV; El Imparcial",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/2589658.jpg",
+    "img": [
+     "currency-exchange",
+     "luggage",
+     "airplane"
+    ]
+   }
+  },
+  {
+   "say": "¿Vas a comprar dólares? En ventanilla, el promedio de venta es diecinueve noventa y dos: quinientos dólares, nueve mil novecientos sesenta pesos.",
+   "cap": "En ventanilla: venta promedio $19.92. 500 dólares = $9,960",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "title": "OFICIAL VS VENTANILLA",
+    "subtitle": "Precio de 1 dólar hoy",
+    "a": {
+     "label": "OFICIAL (FIX)",
+     "value": "$19.82"
+    },
+    "b": {
+     "label": "VENTANILLA",
+     "value": "$19.92"
+    },
+    "pill": {
+     "text": "500 dólares = $9,960",
+     "color": "red"
+    },
+    "source": "Banxico; promedio de ventanilla vía El Imparcial",
+    "img": [
+     "magnifying-glass-tilted-right",
+     "dollar-banknote"
+    ]
+   }
+  },
+  {
+   "say": "Tres, y apúntalo: mañana es día doble. A las seis de la mañana sale la inflación de noviembre, y a la una de la tarde la Reserva Federal de Estados Unidos decide sus tasas.",
+   "cap": "Mañana, día doble: inflación de noviembre (6:00) y la Fed (13:00)",
+   "mood": "sorprendido",
+   "react": {
+    "text": "¡Atento!",
+    "icon": "alarm-clock"
+   },
+   "scene": {
+    "type": "compare",
+    "badge": 3,
+    "title": "MAÑANA, DÍA DOBLE",
+    "subtitle": "Miércoles 9 de diciembre · hora del centro",
+    "a": {
+     "label": "6:00 · INFLACIÓN",
+     "value": "noviembre"
+    },
+    "b": {
+     "label": "13:00 · LA FED",
+     "value": "tasas"
+    },
+    "pill": {
+     "text": "se espera alza de 0.25 en EE.UU.",
+     "color": "yel"
+    },
+    "source": "Agenda INEGI y Fed vía Maya Comunicación; El Imparcial",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/5187694.jpg",
+    "img": [
+     "calendar",
+     "classical-building",
+     "shopping-cart"
+    ]
+   }
+  },
+  {
+   "say": "En la primera quincena de noviembre la inflación fue de tres punto noventa y seis por ciento, y esperan cerca de tres punto nueve. Si sale alta, lo sientes en el súper.",
+   "cap": "Inflación 1a quincena nov: 3.96%. Esperan ~3.9%. La meta es 3%",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "INFLACIÓN: LO QUE VIENE",
+    "subtitle": "Inflación anual en México",
+    "items": [
+     {
+      "label": "1a quincena de nov",
+      "value": 3.96,
+      "text": "3.96%"
+     },
+     {
+      "label": "Esperada noviembre",
+      "value": 3.9,
+      "text": "~3.9%"
+     },
+     {
+      "label": "Meta de Banxico",
+      "value": 3.0,
+      "text": "3%"
+     }
+    ],
+    "source": "INEGI; estimaciones de analistas vía Maya Comunicación",
+    "img": [
+     "tomato",
+     "receipt",
+     "fire"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
