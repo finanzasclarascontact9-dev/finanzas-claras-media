@@ -1,0 +1,141 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "CIERRE DEL RETO  •  REVISA TUS GASTOS  •  ELIGE UN HÁBITO  •  SEPARA TU AHORRO",
+ "lines": [
+  {
+   "say": "¿Terminaste el reto de siete días para ordenar tu dinero? ¡Vamos a cerrarlo bien!",
+   "cap": "¿Cómo te fue en el reto de 7 días? 🏁",
+   "scene": {
+    "type": "intro",
+    "title": "CIERRE DEL RETO",
+    "size": 92,
+    "text": "3 pasos para no soltarlo",
+    "img": [
+     "chequered-flag",
+     "calendar",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Uno: revisa lo que anotaste. ¿Qué gasto te sorprendió más? Márcalo y decide si de verdad vale la pena.",
+   "cap": "1) Revisa tus gastos: ¿cuál te sorprendió?",
+   "scene": {
+    "type": "compare",
+    "badge": 1,
+    "title": "TUS APUNTES",
+    "subtitle": "Separa tus gastos en dos grupos",
+    "a": {
+     "label": "SÍ LO VALE",
+     "value": "Se queda"
+    },
+    "b": {
+     "label": "NO LO VALE",
+     "value": "Se va"
+    },
+    "pill": {
+     "text": "decide gasto por gasto",
+     "color": "yel"
+    },
+    "img": [
+     "memo",
+     "magnifying-glass-tilted-right"
+    ]
+   }
+  },
+  {
+   "say": "Dos: revisa tus suscripciones. Si cancelas una de ciento cincuenta pesos al mes, ¡son mil ochocientos pesos al año!",
+   "cap": "2) Una suscripción de $150 al mes = $1,800 al año",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "SUSCRIPCIONES",
+    "subtitle": "Ejemplo ilustrativo: $150 × 12 meses",
+    "counter": {
+     "label": "Al año",
+     "prefix": "$",
+     "from": 0,
+     "to": 1800,
+     "decimals": 0,
+     "comma": true
+    },
+    "pills": [
+     {
+      "text": "cancela la que no usas",
+      "color": "green"
+     }
+    ],
+    "img": [
+     "mobile-phone",
+     "money-with-wings"
+    ]
+   }
+  },
+  {
+   "say": "Tres: elige un ahorro que sí puedas cumplir. Cien pesos por semana son cinco mil doscientos en un año. ¡Nada mal!",
+   "cap": "3) $100 por semana = $5,200 en un año 💰",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "TU AHORRO",
+    "subtitle": "Ejemplo ilustrativo: $100 × 52 semanas",
+    "counter": {
+     "label": "En un año",
+     "prefix": "$",
+     "from": 0,
+     "to": 5200,
+     "decimals": 0,
+     "comma": true
+    },
+    "pills": [
+     {
+      "text": "sin contar rendimientos",
+      "color": "yel"
+     }
+    ],
+    "img": [
+     "coin",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Un consejo: pon una cita contigo cada semana. Diez minutos para revisar tu dinero bastan para empezar.",
+   "cap": "Tip: 10 minutos cada semana para revisar ⏰",
+   "scene": {
+    "type": "flow",
+    "title": "TIP",
+    "subtitle": "Que el reto se vuelva hábito",
+    "left": {
+     "title": "7 DÍAS",
+     "sub": "el reto"
+    },
+    "right": {
+     "title": "CADA SEMANA",
+     "sub": "10 minutos"
+    },
+    "direction": "out",
+    "pill": {
+     "text": "ponlo en tu calendario",
+     "color": "green"
+    },
+    "img": [
+     "alarm-clock",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "Finanzas claras, en 1 minuto"
+   }
+  }
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
