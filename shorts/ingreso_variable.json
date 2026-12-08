@@ -1,0 +1,27 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "INGRESO VARIABLE  •  PRESUPUESTA CON TU MES BAJO  •  SUELDO FIJO PARA TI  •  GUARDA EL EXCEDENTE",
+ "lines": [
+  {"say": "¿Ganas distinto cada mes? ¡Así puedes organizar tu dinero sin sustos!",
+   "cap": "¿Ganas distinto cada mes? 🤔",
+   "scene": {"type": "intro", "title": "INGRESO VARIABLE", "size": 92, "text": "Cómo manejarlo", "img": ["money-bag", "calendar", "thinking-face"]}},
+  {"say": "Primero, revisa tus últimos meses y toma como base uno de los más bajos. Por ejemplo, ¡ocho mil pesos!",
+   "cap": "Toma como base uno de tus meses más bajos",
+   "scene": {"type": "compare", "badge": 1, "title": "TU BASE", "subtitle": "Ejemplo ilustrativo", "a": {"label": "MES ALTO", "value": "$14,000"}, "b": {"label": "MES BAJO", "value": "$8,000"}, "pill": {"text": "planea con el mes bajo", "color": "yel"}, "img": ["calendar", "magnifying-glass-tilted-right"]}},
+  {"say": "Segundo, con esa base cubre lo esencial: renta, comida, transporte y pagos de deudas. ¡Eso va primero!",
+   "cap": "Con la base cubre primero lo esencial",
+   "scene": {"type": "stat", "badge": 2, "title": "LO ESENCIAL", "subtitle": "Ejemplo ilustrativo", "counter": {"label": "Presupuesto base al mes", "prefix": "$", "from": 0, "to": 8000, "decimals": 0}, "pills": [{"text": "renta, comida, transporte y deudas", "color": "green"}], "img": ["house", "shopping-cart"]}},
+  {"say": "Tercero, si un mes ganas catorce mil, no gastes todo. ¡Guarda los seis mil extra para los meses flojos!",
+   "cap": "Mes bueno: guarda el excedente para los meses flojos",
+   "scene": {"type": "compare", "badge": 3, "title": "EL EXTRA", "subtitle": "Ejemplo ilustrativo: ganas $14,000", "a": {"label": "BASE", "value": "$8,000"}, "b": {"label": "GUARDA", "value": "$6,000"}, "pill": {"text": "tu colchón para meses flojos", "color": "green"}, "img": ["money-bag", "bank"]}},
+  {"say": "El consejo: págate un sueldo fijo desde ese colchón y separa tus impuestos, si te toca pagarlos.",
+   "cap": "Págate un sueldo fijo y separa impuestos si te toca",
+   "scene": {"type": "compare", "title": "EL TRUCO", "subtitle": "Orden aunque tu ingreso cambie", "a": {"label": "PÁGATE", "value": "Fijo"}, "b": {"label": "SEPARA", "value": "Impuestos"}, "pill": {"text": "revisa tu plan cada mes", "color": "yel"}, "img": ["light-bulb", "memo"]}},
+  {"say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}}
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
