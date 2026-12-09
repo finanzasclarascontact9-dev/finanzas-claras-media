@@ -1,0 +1,276 @@
+{
+ "date_label": "MIÉ 9 DIC",
+ "ticker": "INFLACIÓN NOV: 3.88% ▲  •  JITOMATE +41.4% EN EL MES  •  LUZ +20.7%  •  DÓLAR DOF $19.92  •  VENTANILLA: VENTA $20.02  •  HOY 13:00 H: LA FED DECIDE TASAS",
+ "lines": [
+  {
+   "say": "El jitomate subió cuarenta y uno por ciento en un solo mes.",
+   "cap": "El jitomate subió 41% en un solo mes… y no fue lo único",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "El jitomate subió *41%* en *un mes*",
+    "tag": "HOY · 9 DIC",
+    "text": "Y no fue lo único que subió en noviembre",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/6503458.jpg",
+    "img": [
+     "tomato",
+     "chart-increasing"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: la inflación de noviembre subió a tres punto ochenta y ocho por ciento. Es la más alta desde mayo.",
+   "cap": "Inflación de noviembre: 3.88%, la más alta desde mayo",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "LA INFLACIÓN SUBE",
+    "subtitle": "Inflación anual · noviembre",
+    "counter": {
+     "label": "anual (octubre: 3.75%)",
+     "suffix": "%",
+     "from": 3.75,
+     "to": 3.88,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "▲ la más alta desde mayo",
+      "color": "red"
+     },
+     {
+      "text": "Subyacente: 3.65% ▼",
+      "color": "green"
+     }
+    ],
+    "source": "INEGI vía Maya Comunicación; La Razón",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/5229752.jpg",
+    "img": [
+     "high-voltage",
+     "receipt",
+     "shopping-cart"
+    ]
+   }
+  },
+  {
+   "say": "Lo que más subió: tomate verde, casi cincuenta y nueve por ciento; jitomate, cuarenta y uno; y la luz, casi veintiuno, por el fin del subsidio de verano. ¿Ya viste tu recibo?",
+   "cap": "Tomate verde +58.7%, jitomate +41.4%, luz +20.7%. ¿Ya lo viste?",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "LO QUE MÁS SUBIÓ",
+    "subtitle": "Alza de precio en noviembre vs octubre",
+    "items": [
+     {
+      "label": "Tomate verde",
+      "value": 58.66,
+      "text": "+58.7%"
+     },
+     {
+      "label": "Jitomate",
+      "value": 41.39,
+      "text": "+41.4%"
+     },
+     {
+      "label": "Luz (fin de subsidio)",
+      "value": 20.74,
+      "text": "+20.7%"
+     }
+    ],
+    "source": "INEGI vía Maya Comunicación",
+    "img": [
+     "hot-pepper",
+     "light-bulb",
+     "electric-plug"
+    ]
+   }
+  },
+  {
+   "say": "Ojo: cien pesos de jitomate en octubre hoy son unos ciento cuarenta y uno. Pero la cebolla bajó veintitrés por ciento: aprovéchala.",
+   "cap": "Tip: $100 de jitomate ahora ≈ $141. La cebolla bajó 23%: aprovéchala",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: COMPRA LO QUE BAJÓ",
+    "subtitle": "Cambio de precio en noviembre",
+    "a": {
+     "label": "JITOMATE",
+     "value": "+41.4%"
+    },
+    "b": {
+     "label": "CEBOLLA",
+     "value": "−23.0%"
+    },
+    "pill": {
+     "text": "$100 de jitomate → $141.39",
+     "color": "yel"
+    },
+    "source": "INEGI vía Maya Comunicación",
+    "img": [
+     "onion",
+     "basket",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Dos: el dólar no da tregua. El tipo de cambio oficial subió a diecinueve noventa y dos, y hoy llegó a tocar su nivel más alto del año.",
+   "cap": "Dólar oficial: $19.92. Hoy tocó su nivel más alto de 2026",
+   "mood": "preocupado",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL DÓLAR, EN $19.92",
+    "subtitle": "Tipo de cambio oficial (DOF) de hoy",
+    "counter": {
+     "label": "1 dólar = (antes: $19.82)",
+     "prefix": "$",
+     "from": 19.82,
+     "to": 19.92,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "Máximo de 2026: $19.96",
+      "color": "red"
+     },
+     {
+      "text": "DOF: $19.9158",
+      "color": "panel"
+     }
+    ],
+    "source": "Banxico vía UnoTV; El Imparcial",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8450635.jpg",
+    "img": [
+     "currency-exchange",
+     "dollar-banknote",
+     "chart-increasing"
+    ]
+   }
+  },
+  {
+   "say": "¿Vas a comprar dólares? En ventanilla ya pasan de veinte pesos: quinientos dólares, diez mil diez pesos. Si cobras en dólares, te rinden más.",
+   "cap": "Ventanilla: venta promedio $20.02. 500 dólares = $10,010",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "title": "OFICIAL VS VENTANILLA",
+    "subtitle": "Precio de 1 dólar hoy",
+    "a": {
+     "label": "OFICIAL (DOF)",
+     "value": "$19.92"
+    },
+    "b": {
+     "label": "VENTANILLA",
+     "value": "$20.02"
+    },
+    "pill": {
+     "text": "500 dólares = $10,010",
+     "color": "red"
+    },
+    "source": "Promedio de ventanilla vía El Imparcial",
+    "img": [
+     "airplane",
+     "luggage"
+    ]
+   }
+  },
+  {
+   "say": "Tres, la que puede mover todo: hoy a la una de la tarde la Reserva Federal decide sus tasas, y el mercado espera que las suba.",
+   "cap": "Hoy 13:00: la Fed decide tasas. El mercado espera un alza",
+   "mood": "sorprendido",
+   "react": {
+    "text": "¡Atento!",
+    "icon": "alarm-clock"
+   },
+   "scene": {
+    "type": "compare",
+    "badge": 3,
+    "title": "HOY DECIDE LA FED",
+    "subtitle": "Tasa de Estados Unidos · 13:00 h del centro",
+    "a": {
+     "label": "AHORA",
+     "value": "3.75–4%"
+    },
+    "b": {
+     "label": "SE ESPERA",
+     "value": "4–4.25%"
+    },
+    "pill": {
+     "text": "probabilidad de alza: 94.6%",
+     "color": "yel"
+    },
+    "source": "El Imparcial; Demócrata",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8774164.jpg",
+    "img": [
+     "classical-building",
+     "calendar",
+     "mobile-phone"
+    ]
+   }
+  },
+  {
+   "say": "¿Y a ti qué? Si allá suben, el peso puede sufrir. Banxico decide el diecisiete de diciembre, con su tasa en seis punto veinticinco por ciento.",
+   "cap": "Si la Fed sube, el peso puede sufrir. Banxico decide el 17 de dic",
+   "mood": "pensando",
+   "scene": {
+    "type": "flow",
+    "title": "¿Y A TI QUÉ?",
+    "subtitle": "Tasas más altas allá atraen dinero",
+    "left": {
+     "title": "MÉXICO",
+     "sub": "Tasa Banxico",
+     "counter": {
+      "from": 0,
+      "to": 6.25,
+      "decimals": 2,
+      "suffix": "%"
+     }
+    },
+    "right": {
+     "title": "EE.UU.",
+     "sub": "tasas más altas"
+    },
+    "direction": "out",
+    "note": "Banxico decide el 17 de diciembre",
+    "pill": {
+     "text": "presión para el peso",
+     "color": "red"
+    },
+    "source": "Maya Comunicación; El Imparcial",
+    "img": [
+     "money-with-wings",
+     "globe-showing-americas"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
