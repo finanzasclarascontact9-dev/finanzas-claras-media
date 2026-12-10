@@ -1,0 +1,144 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "LA CUESTA DE ENERO  •  HAZ TUS CUENTAS  •  APARTA DESDE HOY  •  NO SUMES DEUDAS",
+ "lines": [
+  {
+   "say": "¿Enero siempre se te hace eterno? ¡Así te preparas para la cuesta de enero desde hoy!",
+   "cap": "¿Cómo librar la cuesta de enero? 🧗",
+   "scene": {
+    "type": "intro",
+    "title": "CUESTA DE ENERO",
+    "size": 92,
+    "text": "3 pasos para prepararte",
+    "img": [
+     "calendar",
+     "mountain",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Uno: haz tus cuentas. Pagos de tarjeta, inscripciones, predial. Por ejemplo, tres mil pesos extra. ¿Ya sabes cuánto es el tuyo?",
+   "cap": "1) Suma los gastos extra que llegan en enero",
+   "scene": {
+    "type": "hbars",
+    "badge": 1,
+    "title": "GASTOS DE ENERO",
+    "subtitle": "Ejemplo ilustrativo: $3,000 en total",
+    "items": [
+     {
+      "label": "Pagos de tarjeta",
+      "value": 1500,
+      "text": "$1,500"
+     },
+     {
+      "label": "Inscripciones y útiles",
+      "value": 1000,
+      "text": "$1,000"
+     },
+     {
+      "label": "Predial y otros",
+      "value": 500,
+      "text": "$500"
+     }
+    ],
+    "img": [
+     "memo",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Dos: aparta ese dinero desde ahora. Tres mil entre dos quincenas son mil quinientos pesos por quincena. ¡Y listo!",
+   "cap": "2) $3,000 ÷ 2 quincenas = $1,500 por quincena",
+   "scene": {
+    "type": "compare",
+    "badge": 2,
+    "title": "APARTA DESDE HOY",
+    "subtitle": "Ejemplo ilustrativo: 2 quincenas de diciembre",
+    "a": {
+     "label": "META ENERO",
+     "value": "$3,000"
+    },
+    "b": {
+     "label": "POR QUINCENA",
+     "value": "$1,500"
+    },
+    "pill": {
+     "text": "guárdalo aparte",
+     "color": "green"
+    },
+    "img": [
+     "money-bag",
+     "coin"
+    ]
+   }
+  },
+  {
+   "say": "Tres: no sumes deudas nuevas en diciembre. Cada compra a meses es un pago más que te va a llegar en enero.",
+   "cap": "3) Evita nuevas compras a meses en diciembre 💳",
+   "scene": {
+    "type": "flow",
+    "badge": 3,
+    "title": "NO SUMES DEUDAS",
+    "subtitle": "Lo que compras hoy, lo pagas en enero",
+    "left": {
+     "title": "DICIEMBRE",
+     "sub": "compras a meses"
+    },
+    "right": {
+     "title": "ENERO",
+     "sub": "más pagos"
+    },
+    "direction": "out",
+    "pill": {
+     "text": "compra solo lo que puedas pagar",
+     "color": "yel"
+    },
+    "img": [
+     "credit-card",
+     "warning"
+    ]
+   }
+  },
+  {
+   "say": "Tip: anota en tu calendario las fechas de pago de enero. ¡Así nada te agarra por sorpresa!",
+   "cap": "Tip: anota tus fechas de pago de enero 📅",
+   "scene": {
+    "type": "stat",
+    "title": "TIP",
+    "subtitle": "Anota cada fecha de pago",
+    "counter": {
+     "label": "Pagos de enero en tu calendario",
+     "prefix": "",
+     "from": 0,
+     "to": 3,
+     "decimals": 0,
+     "comma": false
+    },
+    "pills": [
+     {
+      "text": "sin sorpresas",
+      "color": "green"
+     }
+    ],
+    "img": [
+     "spiral-calendar",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "Finanzas claras, en 1 minuto"
+   }
+  }
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
