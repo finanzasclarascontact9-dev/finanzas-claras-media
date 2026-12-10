@@ -1,0 +1,287 @@
+{
+ "date_label": "JUE 10 DIC",
+ "ticker": "DÓLAR OFICIAL HOY: $19.76 ▼  •  CIERRE MIÉ: $19.77, PESO +0.53%  •  LA FED SUBE A 4.00–4.25%  •  BANXICO: 6.25%, DECIDE EL 17 DIC  •  AGUINALDO: A MÁS TARDAR EL SÁB 19",
+ "lines": [
+  {
+   "say": "El peso se levantó… pero Estados Unidos subió tasas, y eso te pega.",
+   "cap": "El peso se levantó… pero EE.UU. subió tasas, y eso te pega",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "El peso *SE LEVANTÓ*… pero EE.UU. *SUBIÓ TASAS*",
+    "tag": "HOY · 10 DIC",
+    "counter": {
+     "label": "dólar oficial (ayer: $19.92)",
+     "prefix": "$",
+     "from": 19.92,
+     "to": 19.76,
+     "decimals": 2,
+     "color": "green"
+    },
+    "text": "Las 3 noticias de tu lana hoy",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/963193.jpg",
+    "img": [
+     "coin",
+     "police-car-light"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: el peso por fin respiró. El dólar cerró ayer en diecinueve setenta y siete, y cortó cuatro días seguidos de alzas.",
+   "cap": "El dólar cerró en $19.77: el peso ganó 0.53% y cortó 4 días de caídas",
+   "mood": "contento",
+   "react": {
+    "text": "¡Bien!",
+    "icon": "rocket"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "EL PESO RESPIRA",
+    "subtitle": "Cierre del dólar · miércoles 9 dic",
+    "counter": {
+     "label": "1 dólar = (martes: $19.88)",
+     "prefix": "$",
+     "from": 19.88,
+     "to": 19.77,
+     "decimals": 2,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "Peso +0.53% ▲",
+      "color": "green"
+     },
+     {
+      "text": "Oficial hoy (DOF): $19.76",
+      "color": "panel"
+     }
+    ],
+    "source": "Banxico vía La Jornada; DOF vía UnoTV",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/1160262.jpg",
+    "img": [
+     "currency-exchange",
+     "flexed-biceps",
+     "chart-decreasing"
+    ]
+   }
+  },
+  {
+   "say": "Pero ojo: el martes tocó diecinueve noventa y seis, y desde septiembre subió casi dieciséis por ciento. Si cobras en pesos, es solo un respiro.",
+   "cap": "Ojo: el martes tocó $19.96. Desde septiembre subió casi 16%",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "UN RESPIRO, NO UN CAMBIO",
+    "subtitle": "Pesos por dólar",
+    "items": [
+     {
+      "label": "16 de septiembre",
+      "value": 17.24,
+      "text": "$17.24"
+     },
+     {
+      "label": "Martes 8 dic (máximo)",
+      "value": 19.96,
+      "text": "$19.96"
+     },
+     {
+      "label": "Cierre miércoles 9 dic",
+      "value": 19.77,
+      "text": "$19.77"
+     }
+    ],
+    "source": "Banxico vía El Financiero",
+    "img": [
+     "bar-chart",
+     "thinking-face"
+    ]
+   }
+  },
+  {
+   "say": "¿Vas a comprar dólares para las fiestas? Compara: el oficial está en diecinueve setenta y seis, pero en ventanilla venden desde veinte con cinco centavos.",
+   "cap": "Tip: oficial $19.76, ventanilla desde $20.05. ¡Compara antes de comprar!",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: COMPARA ANTES",
+    "subtitle": "Precio de 1 dólar hoy",
+    "a": {
+     "label": "OFICIAL (DOF)",
+     "value": "$19.76"
+    },
+    "b": {
+     "label": "VENTANILLA",
+     "value": "desde $20.05"
+    },
+    "pill": {
+     "text": "500 dólares: $145.50 más caros",
+     "color": "yel"
+    },
+    "source": "DOF; venta en ventanilla vía Quinto Poder",
+    "img": [
+     "magnifying-glass-tilted-right",
+     "dollar-banknote",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Dos: la Reserva Federal subió su tasa un cuarto de punto, a entre cuatro y cuatro punto veinticinco por ciento. Su segunda alza del año.",
+   "cap": "La Fed subió su tasa a 4.00–4.25%: su segunda alza del año",
+   "mood": "sorprendido",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "compare",
+    "badge": 2,
+    "title": "LA FED SUBE TASAS",
+    "subtitle": "Tasa de Estados Unidos",
+    "a": {
+     "label": "ANTES",
+     "value": "3.75–4%"
+    },
+    "b": {
+     "label": "AHORA",
+     "value": "4–4.25%"
+    },
+    "pill": {
+     "text": "prevé 2 alzas más en 2027",
+     "color": "red"
+    },
+    "source": "El Financiero; La Jornada",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/5172772.jpg",
+    "img": [
+     "classical-building",
+     "chart-increasing",
+     "megaphone"
+    ]
+   }
+  },
+  {
+   "say": "¿Y a ti qué? Con México en seis punto veinticinco, la diferencia quedó en solo dos puntos, la más chica desde dos mil ocho. Eso puede presionar al peso.",
+   "cap": "La diferencia con México quedó en 2 puntos: la menor desde 2008",
+   "mood": "preocupado",
+   "scene": {
+    "type": "flow",
+    "title": "¿Y A TI QUÉ?",
+    "subtitle": "Menos diferencia, menos atractivo el peso",
+    "left": {
+     "title": "MÉXICO",
+     "sub": "Tasa Banxico",
+     "counter": {
+      "from": 0,
+      "to": 6.25,
+      "decimals": 2,
+      "suffix": "%"
+     }
+    },
+    "right": {
+     "title": "EE.UU.",
+     "sub": "4–4.25%"
+    },
+    "direction": "out",
+    "note": "Diferencia: 2 puntos, la menor desde 2008",
+    "pill": {
+     "text": "Banxico decide el 17 de dic",
+     "color": "yel"
+    },
+    "source": "El Financiero; La Jornada",
+    "img": [
+     "money-with-wings",
+     "globe-showing-americas"
+    ]
+   }
+  },
+  {
+   "say": "Tres, y esta es para ti: el aguinaldo se paga antes del veinte de diciembre, y este año el veinte cae en domingo. El último día es el sábado diecinueve.",
+   "cap": "Aguinaldo: el 20 cae en domingo, así que el límite es el sábado 19",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Anota!",
+    "icon": "spiral-calendar"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "AGUINALDO: SÁBADO 19",
+    "subtitle": "Fecha límite de pago 2026",
+    "counter": {
+     "label": "días para la fecha límite",
+     "from": 0,
+     "to": 9,
+     "decimals": 0,
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "El 20 cae en domingo",
+      "color": "red"
+     },
+     {
+      "text": "Mínimo: 15 días de salario",
+      "color": "green"
+     }
+    ],
+    "source": "Ley Federal del Trabajo vía N+ y Azteca Jalisco",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8363669.jpg",
+    "img": [
+     "wrapped-gift",
+     "alarm-clock",
+     "christmas-tree"
+    ]
+   }
+  },
+  {
+   "say": "Con trescientos pesos diarios, te tocan al menos cuatro mil quinientos. Si no te pagan, la multa al patrón llega a quinientos ochenta y seis mil. ¿A ti ya te pagaron?",
+   "cap": "Con $300 diarios: mínimo $4,500. ¿A ti ya te pagaron el aguinaldo?",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "HAZ TUS CUENTAS",
+    "subtitle": "Aguinaldo mínimo: 15 días de salario",
+    "a": {
+     "label": "SALARIO DIARIO",
+     "value": "$300"
+    },
+    "b": {
+     "label": "AGUINALDO MÍN.",
+     "value": "$4,500"
+    },
+    "pill": {
+     "text": "Multa al patrón: hasta $586,550",
+     "color": "red"
+    },
+    "source": "LFT arts. 87 y 1002; Expansión (UMA 2026)",
+    "img": [
+     "money-bag",
+     "briefcase",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
