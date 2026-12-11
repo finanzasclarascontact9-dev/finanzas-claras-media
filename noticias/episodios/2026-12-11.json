@@ -1,0 +1,283 @@
+{
+ "date_label": "VIE 11 DIC",
+ "ticker": "DÓLAR CERRÓ EN $20.01: PESO −1.22%  •  HOY ABRE EN $19.91  •  DOW JONES −3.13%  •  BMV −2.28%: 69,440 PUNTOS  •  DÓLAR GLOBAL: 7 SEMANAS AL ALZA",
+ "lines": [
+  {
+   "say": "El dólar rompió los veinte pesos… y la tercera noticia te dice por qué.",
+   "cap": "El dólar rompió los $20… y la tercera noticia te dice por qué",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "El dólar *ROMPIÓ LOS $20*… y la 3 dice *POR QUÉ*",
+    "tag": "HOY · 11 DIC",
+    "counter": {
+     "label": "cierre del dólar (miércoles: $19.77)",
+     "prefix": "$",
+     "from": 19.77,
+     "to": 20.01,
+     "decimals": 2,
+     "color": "red"
+    },
+    "text": "Las 3 noticias de tu lana hoy",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/4644779.jpg",
+    "img": [
+     "dollar-banknote",
+     "police-car-light"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: el dólar se puso caro. Ayer cerró en veinte pesos con un centavo, el peor nivel del peso desde abril de dos mil veinticinco.",
+   "cap": "El dólar cerró en $20.01: el peor nivel del peso desde abril de 2025",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "EL DÓLAR ROMPE LOS $20",
+    "subtitle": "Cierre del jueves 10 de diciembre",
+    "counter": {
+     "label": "1 dólar = (miércoles: $19.77)",
+     "prefix": "$",
+     "from": 19.77,
+     "to": 20.01,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "Peso −1.22% ▼",
+      "color": "red"
+     },
+     {
+      "text": "Peor nivel desde abril 2025",
+      "color": "panel"
+     }
+    ],
+    "source": "La Jornada (datos de Banxico); Investing.com",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/823299.jpg",
+    "img": [
+     "currency-exchange",
+     "chart-increasing",
+     "airplane"
+    ]
+   }
+  },
+  {
+   "say": "Hoy amaneció en diecinueve noventa y uno, un respiro. Pero ojo: en un solo día, quinientos dólares te salieron ciento veinte pesos más caros.",
+   "cap": "Hoy abrió en $19.91. Pero 500 dólares costaron $120 más en un día",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "SUBIDA EN UN SOLO DÍA",
+    "subtitle": "Pesos por dólar",
+    "items": [
+     {
+      "label": "Cierre miércoles 9",
+      "value": 19.77,
+      "text": "$19.77"
+     },
+     {
+      "label": "Cierre jueves 10",
+      "value": 20.01,
+      "text": "$20.01"
+     },
+     {
+      "label": "Apertura hoy",
+      "value": 19.91,
+      "text": "$19.91"
+     }
+    ],
+    "source": "La Jornada; Infobae (apertura 11 dic)",
+    "img": [
+     "bar-chart",
+     "thinking-face"
+    ]
+   }
+  },
+  {
+   "say": "¿Te mandan dólares? Un envío promedio es de cuatrocientos veintiséis, y según dónde lo cambies, hoy hay casi doscientos sesenta pesos de diferencia.",
+   "cap": "¿Recibes dólares? Según dónde cambies, hoy hay hasta $260 de diferencia",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: COMPARA AL CAMBIAR",
+    "subtitle": "Lo que te pagan por 1 dólar hoy",
+    "a": {
+     "label": "TE PAGAN DESDE",
+     "value": "$18.55"
+    },
+    "b": {
+     "label": "HASTA",
+     "value": "$19.16"
+    },
+    "pill": {
+     "text": "426 dólares: ~$260 de diferencia",
+     "color": "yel"
+    },
+    "source": "Ventanilla vía El Imparcial; envío promedio: Banxico vía El Independiente",
+    "img": [
+     "mobile-phone",
+     "magnifying-glass-tilted-right",
+     "house"
+    ]
+   }
+  },
+  {
+   "say": "Dos: Wall Street se desplomó. El Dow Jones cayó tres punto trece por ciento, por las tasas altas y las dudas sobre la inteligencia artificial.",
+   "cap": "Wall Street se desplomó: el Dow Jones cayó 3.13% en un día",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hbars",
+    "badge": 2,
+    "title": "WALL STREET SE DESPLOMA",
+    "subtitle": "Caída del jueves 10 de diciembre",
+    "items": [
+     {
+      "label": "Dow Jones",
+      "value": 3.13,
+      "text": "−3.13%"
+     },
+     {
+      "label": "Nasdaq",
+      "value": 3.03,
+      "text": "−3.03%"
+     },
+     {
+      "label": "S&P 500",
+      "value": 2.91,
+      "text": "−2.91%"
+     }
+    ],
+    "source": "AP vía Yahoo Finanzas",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/20319.jpg",
+    "img": [
+     "chart-decreasing",
+     "robot",
+     "office-building"
+    ]
+   }
+  },
+  {
+   "say": "Y la Bolsa Mexicana cayó dos punto veintiocho por ciento: perdió los setenta mil puntos. ¿Tienes Afore? Un día malo no define tu retiro.",
+   "cap": "La Bolsa Mexicana cayó 2.28% y perdió los 70 mil puntos",
+   "mood": "explicando",
+   "scene": {
+    "type": "stat",
+    "title": "LA BMV TAMBIÉN CAE",
+    "subtitle": "Índice S&P/BMV IPC · cierre 10 dic",
+    "counter": {
+     "label": "puntos (cierre previo: 71,062)",
+     "from": 71062,
+     "to": 69441,
+     "decimals": 0,
+     "comma": true,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "−2.28% en un día ▼",
+      "color": "red"
+     },
+     {
+      "text": "Debajo de los 70 mil",
+      "color": "panel"
+     }
+    ],
+    "source": "Investing.com",
+    "img": [
+     "classical-building",
+     "hourglass-not-done"
+    ]
+   }
+  },
+  {
+   "say": "Tres, la que explica todo: el dólar va por su séptima semana seguida al alza en el mundo, su mejor racha desde inicios de dos mil veinticuatro.",
+   "cap": "El dólar va por su 7.ª semana seguida al alza: su mejor racha desde 2024",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "EL DÓLAR SUBE EN TODO",
+    "subtitle": "Dólar contra las principales monedas",
+    "counter": {
+     "label": "semanas seguidas al alza",
+     "from": 0,
+     "to": 7,
+     "decimals": 0,
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Sube cerca de 7% en 2026",
+      "color": "green"
+     },
+     {
+      "text": "Racha más larga desde 2024",
+      "color": "panel"
+     }
+    ],
+    "source": "Reuters vía El Imparcial",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/441990.jpg",
+    "img": [
+     "ship",
+     "flexed-biceps",
+     "heavy-dollar-sign"
+    ]
+   }
+  },
+  {
+   "say": "¿Por qué? La inflación en Estados Unidos quedó en tres punto siete por ciento, y el mercado ve ochenta por ciento de probabilidad de otra alza en enero.",
+   "cap": "Inflación de EE.UU.: 3.7%. El mercado ve 80% de chance de otra alza",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "¿POR QUÉ SUBE?",
+    "subtitle": "Inflación anual de Estados Unidos",
+    "a": {
+     "label": "INFLACIÓN NOV",
+     "value": "3.7%"
+    },
+    "b": {
+     "label": "META DE LA FED",
+     "value": "2%"
+    },
+    "pill": {
+     "text": "80% ve otra alza en enero",
+     "color": "red"
+    },
+    "note": "Tasas más altas allá = dólar más fuerte",
+    "source": "La Jornada; El Tiempo Latino",
+    "img": [
+     "fire",
+     "shopping-cart",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
