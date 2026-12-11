@@ -1,0 +1,27 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "SALIR DE DEUDAS  •  BOLA DE NIEVE: LA MÁS CHICA  •  AVALANCHA: LA TASA MÁS ALTA  •  PAGA SIEMPRE LOS MÍNIMOS",
+ "lines": [
+  {"say": "¿Tienes varias deudas y no sabes cuál pagar primero? ¡Hay dos métodos famosos!",
+   "cap": "¿Varias deudas? Dos métodos para salir 🤔",
+   "scene": {"type": "intro", "title": "SALIR DE DEUDAS", "size": 92, "text": "Bola de nieve vs avalancha", "img": ["snowman", "snow-capped-mountain", "credit-card"]}},
+  {"say": "Primero, la bola de nieve: pagas el mínimo en todas y lo extra va a la deuda más pequeña. ¡Por ejemplo, la de dos mil pesos!",
+   "cap": "Bola de nieve: lo extra va a la deuda más pequeña",
+   "scene": {"type": "hbars", "badge": 1, "title": "BOLA DE NIEVE", "subtitle": "Ejemplo ilustrativo: por saldo", "items": [{"label": "Deuda A", "value": 2000, "text": "$2,000 ← primero"}, {"label": "Deuda B", "value": 5000, "text": "$5,000"}, {"label": "Deuda C", "value": 10000, "text": "$10,000"}], "img": ["snowman", "credit-card"]}},
+  {"say": "Segundo, la avalancha: lo extra va a la deuda con la tasa de interés más alta. ¡Así pagas menos intereses en total!",
+   "cap": "Avalancha: lo extra va a la tasa más alta",
+   "scene": {"type": "hbars", "badge": 2, "title": "AVALANCHA", "subtitle": "Ejemplo ilustrativo: tasa anual", "items": [{"label": "Deuda B", "value": 60, "text": "60% ← primero"}, {"label": "Deuda C", "value": 40, "text": "40%"}, {"label": "Deuda A", "value": 30, "text": "30%"}], "img": ["snow-capped-mountain", "chart-decreasing"]}},
+  {"say": "Tercero, ¿cuál conviene? La avalancha suele ahorrarte más dinero, y la bola de nieve te da victorias rápidas. ¡El mejor es el que sí cumples!",
+   "cap": "Avalancha ahorra más; bola de nieve motiva más",
+   "scene": {"type": "compare", "badge": 3, "title": "¿CUÁL ELEGIR?", "subtitle": "Los dos funcionan si eres constante", "a": {"label": "AVALANCHA", "value": "Ahorro"}, "b": {"label": "BOLA DE NIEVE", "value": "Motivación"}, "pill": {"text": "el mejor: el que sí cumples", "color": "yel"}, "img": ["balance-scale", "thinking-face"]}},
+  {"say": "El consejo: haz una lista con el saldo y la tasa de cada deuda, nunca dejes de pagar los mínimos, ¡y evita deudas nuevas!",
+   "cap": "Anota saldo y tasa, paga mínimos y evita deudas nuevas",
+   "scene": {"type": "compare", "title": "EL TRUCO", "subtitle": "Tu plan para salir de deudas", "a": {"label": "ANOTA", "value": "Saldo y tasa"}, "b": {"label": "PAGA", "value": "Mínimos"}, "pill": {"text": "y no abras deudas nuevas", "color": "green"}, "img": ["light-bulb", "memo"]}},
+  {"say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}}
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
