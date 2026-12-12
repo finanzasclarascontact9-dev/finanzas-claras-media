@@ -1,0 +1,286 @@
+{
+ "date_label": "SÁB 12 DIC",
+ "ticker": "AGUINALDO: LÍMITE EL SÁBADO 19 DE DICIEMBRE  •  PETRÓLEO WTI −5.75%: US$77.20  •  BRENT −6%: US$84.77  •  DÓLAR CIERRA EN $19.85 ▼ 0.84%  •  BANXICO DECIDE TASAS LA PRÓXIMA SEMANA",
+ "lines": [
+  {
+   "say": "¿Aún sin aguinaldo? Te queda una semana… y el dólar aflojó.",
+   "cap": "¿Aún sin aguinaldo? Te queda una semana… y el dólar aflojó",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "¿Sin *AGUINALDO*? Te queda *UNA SEMANA*",
+    "tag": "HOY · 12 DIC",
+    "counter": {
+     "label": "días para la fecha límite: sábado 19",
+     "from": 0,
+     "to": 7,
+     "decimals": 0,
+     "color": "yel"
+    },
+    "text": "Las 3 noticias de tu lana hoy",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/5766521.jpg",
+    "img": [
+     "wrapped-gift",
+     "alarm-clock"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: cuenta regresiva del aguinaldo. Por ley te lo tienen que pagar a más tardar el sábado diecinueve, porque el veinte cae en domingo.",
+   "cap": "Aguinaldo: te lo deben pagar a más tardar el sábado 19 de diciembre",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "AGUINALDO: ÚLTIMA SEMANA",
+    "subtitle": "El 20 de diciembre cae en domingo",
+    "counter": {
+     "label": "días que quedan (hoy sábado 12)",
+     "from": 0,
+     "to": 7,
+     "decimals": 0,
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Límite: sábado 19 dic",
+      "color": "red"
+     },
+     {
+      "text": "Mínimo: 15 días de salario",
+      "color": "panel"
+     }
+    ],
+    "source": "Info7 (actualizada 12 dic); Ley Federal del Trabajo",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/1822531.jpg",
+    "img": [
+     "calendar",
+     "briefcase",
+     "factory"
+    ]
+   }
+  },
+  {
+   "say": "¿A ti ya te pagaron? Si no, no te quedes callado: tienes un año para reclamarlo, y la Procuraduría de la Defensa del Trabajo te asesora gratis.",
+   "cap": "¿Ya te pagaron? Si no, tienes 1 año para reclamar y la asesoría es gratis",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "¿NO TE PAGARON?",
+    "subtitle": "Lo que dice la ley",
+    "a": {
+     "label": "PARA RECLAMAR",
+     "value": "1 AÑO"
+    },
+    "b": {
+     "label": "ASESORÍA PROFEDET",
+     "value": "GRATIS"
+    },
+    "pill": {
+     "text": "Multas: 50 a 5,000 UMA",
+     "color": "red"
+    },
+    "source": "Info7; Ley Federal del Trabajo, arts. 516 y 1002",
+    "img": [
+     "balance-scale",
+     "telephone-receiver",
+     "memo"
+    ]
+   }
+  },
+  {
+   "say": "Haz la cuenta: son mínimo quince días de sueldo. Si ganas diez mil pesos al mes, te tocan al menos cinco mil. Ojo aquí: aparta una parte para la cuesta de enero.",
+   "cap": "Si ganas $10,000 al mes, te tocan al menos $5,000. Aparta para enero",
+   "mood": "explicando",
+   "scene": {
+    "type": "stat",
+    "theme": "tip",
+    "title": "TIP: CALCULA TU AGUINALDO",
+    "subtitle": "Ejemplo: sueldo de $10,000 al mes",
+    "counter": {
+     "label": "aguinaldo mínimo (15 días)",
+     "prefix": "$",
+     "from": 0,
+     "to": 5000,
+     "decimals": 0,
+     "comma": true,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "15 días = medio mes",
+      "color": "panel"
+     },
+     {
+      "text": "Aparta para enero",
+      "color": "yel"
+     }
+    ],
+    "source": "Cálculo con la Ley Federal del Trabajo (art. 87)",
+    "img": [
+     "abacus",
+     "coin",
+     "spiral-calendar"
+    ]
+   }
+  },
+  {
+   "say": "Dos: el petróleo se desplomó. El de Texas cayó cinco punto setenta y cinco por ciento en un solo día y cerró en setenta y siete dólares el barril.",
+   "cap": "El petróleo se desplomó: el WTI cayó 5.75% y cerró en 77.20 dólares",
+   "mood": "sorprendido",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "SE DESPLOMA EL PETRÓLEO",
+    "subtitle": "WTI · cierre del viernes 11 de diciembre",
+    "counter": {
+     "label": "caída en un solo día",
+     "prefix": "−",
+     "suffix": "%",
+     "from": 0,
+     "to": 5.75,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "Cierra en US$77.20 ▼",
+      "color": "red"
+     },
+     {
+      "text": "En la semana: −7.2%",
+      "color": "panel"
+     }
+    ],
+    "source": "Diario Neuquino; Cryptonomist; El Tiempo Latino",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/3807679.jpg",
+    "img": [
+     "oil-drum",
+     "chart-decreasing",
+     "globe-showing-europe-africa"
+    ]
+   }
+  },
+  {
+   "say": "¿Por qué? Bajó el miedo a la guerra en Medio Oriente. Para ti, menos presión en los combustibles; para México, que vende crudo, entra menos dinero.",
+   "cap": "Bajó el miedo a la guerra: menos presión en combustibles, menos ingreso",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "PETRÓLEO MÁS BARATO",
+    "subtitle": "Dólares por barril · cierre viernes",
+    "items": [
+     {
+      "label": "Brent (−6%)",
+      "value": 84.77,
+      "text": "$84.77"
+     },
+     {
+      "label": "WTI de Texas (−5.75%)",
+      "value": 77.2,
+      "text": "$77.20"
+     }
+    ],
+    "source": "Diario Neuquino; Cryptonomist (12 dic)",
+    "img": [
+     "fuel-pump",
+     "dove",
+     "ship"
+    ]
+   }
+  },
+  {
+   "say": "Tres: el dólar por fin aflojó. Cerró el viernes en diecinueve ochenta y cinco, desde veinte con dos centavos. El peso ganó cero punto ochenta y cuatro por ciento.",
+   "cap": "El dólar aflojó: cerró en $19.85 desde $20.02. El peso ganó 0.84%",
+   "mood": "celebrando",
+   "react": {
+    "text": "¡Bien!",
+    "icon": "rocket"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "EL DÓLAR AFLOJA",
+    "subtitle": "Cierre del viernes 11 de diciembre",
+    "counter": {
+     "label": "1 dólar = (jueves: $20.02)",
+     "prefix": "$",
+     "from": 20.02,
+     "to": 19.85,
+     "decimals": 2,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "Peso +0.84% ▲",
+      "color": "green"
+     },
+     {
+      "text": "Semana: dólar +0.38%",
+      "color": "panel"
+     }
+    ],
+    "source": "Infobae (datos de Dow Jones)",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/10171039.jpg",
+    "img": [
+     "currency-exchange",
+     "airplane-departure",
+     "luggage"
+    ]
+   }
+  },
+  {
+   "say": "En pesos: quinientos dólares ahora cuestan ochenta y cinco pesos menos que el jueves. Si cobras en pesos, buena noticia. Ojo: la próxima semana decide Banxico.",
+   "cap": "500 dólares cuestan $85 menos que el jueves. Próxima semana: Banxico",
+   "mood": "contento",
+   "scene": {
+    "type": "compare",
+    "title": "500 DÓLARES EN PESOS",
+    "subtitle": "Al tipo de cambio de cierre",
+    "a": {
+     "label": "JUEVES 10",
+     "value": "$10,010"
+    },
+    "b": {
+     "label": "VIERNES 11",
+     "value": "$9,925"
+    },
+    "pill": {
+     "text": "$85 menos",
+     "color": "green"
+    },
+    "note": "La próxima semana Banxico decide tasas",
+    "source": "Cálculo con datos de Infobae; El Mañana (Banxico)",
+    "img": [
+     "money-bag",
+     "classical-building",
+     "hourglass-not-done"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
