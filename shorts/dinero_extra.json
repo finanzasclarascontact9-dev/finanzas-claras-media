@@ -1,0 +1,27 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "DINERO EXTRA  •  PRIMERO LAS DEUDAS CARAS  •  FONDO DE EMERGENCIA  •  UN GUSTO CON LÍMITE",
+ "lines": [
+  {"say": "¿Te cayó dinero extra? ¡Antes de gastarlo, haz un plan!",
+   "cap": "¿Dinero extra? Haz un plan antes de gastarlo 💰",
+   "scene": {"type": "intro", "title": "DINERO EXTRA", "size": 92, "text": "¿Qué hacer con él?", "img": ["money-bag", "thinking-face", "light-bulb"]}},
+  {"say": "Uno: paga tus deudas caras. Si debes en la tarjeta, abonar más de lo normal te ahorra intereses. ¡Empieza por ahí!",
+   "cap": "1) Abona a tus deudas con intereses altos",
+   "scene": {"type": "compare", "badge": 1, "title": "DEUDAS CARAS", "subtitle": "Ejemplo ilustrativo: abonas $2,000", "a": {"label": "DEBES", "value": "$3,000"}, "b": {"label": "TE QUEDA", "value": "$1,000"}, "pill": {"text": "menos deuda, menos intereses", "color": "green"}, "img": ["credit-card", "chart-decreasing"]}},
+  {"say": "Dos: guarda para emergencias. Por ejemplo, de cinco mil pesos, aparta mil quinientos. ¡Un imprevisto puede llegar mañana!",
+   "cap": "2) Aparta algo para emergencias",
+   "scene": {"type": "hbars", "badge": 2, "title": "REPARTE $5,000", "subtitle": "Ejemplo ilustrativo", "items": [{"label": "Deudas", "value": 2000, "text": "$2,000"}, {"label": "Emergencias", "value": 1500, "text": "$1,500"}, {"label": "Metas y gustos", "value": 1500, "text": "$1,500"}], "img": ["money-bag", "warning"]}},
+  {"say": "Tres: lo que queda, para una meta y un gusto. ¿Te lo mereces? ¡Claro! Pero ponle un límite.",
+   "cap": "3) Una meta y un gusto, con límite",
+   "scene": {"type": "compare", "badge": 3, "title": "META Y GUSTO", "subtitle": "Ejemplo ilustrativo: $1,500", "a": {"label": "TU META", "value": "$1,000"}, "b": {"label": "TU GUSTO", "value": "$500"}, "pill": {"text": "disfruta sin culpa", "color": "yel"}, "img": ["bullseye", "wrapped-gift"]}},
+  {"say": "El consejo: decide los montos antes de que llegue el dinero. ¡Así no se te va sin darte cuenta!",
+   "cap": "Tip: decide los montos antes de recibirlo",
+   "scene": {"type": "compare", "title": "EL TRUCO", "subtitle": "Planea antes de cobrar", "a": {"label": "PRIMERO", "value": "Plan"}, "b": {"label": "DESPUÉS", "value": "Gasto"}, "pill": {"text": "ajústalo a tu situación", "color": "green"}, "img": ["memo", "calendar"]}},
+  {"say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}}
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
