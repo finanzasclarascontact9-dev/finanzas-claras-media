@@ -1,0 +1,39 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "COMPRAR A MESES  •  REVISA EL TOTAL  •  SUMA TUS PAGOS  •  PAGA A TIEMPO",
+ "lines": [
+  {
+   "say": "¿Vas a comprar a meses? ¡Espera! Antes de firmar, revisa estas tres cosas.",
+   "cap": "¿Comprar a meses? Revisa esto primero 💳",
+   "scene": {"type": "intro", "title": "COMPRAR A MESES", "size": 92, "text": "3 cosas que revisar", "img": ["credit-card", "shopping-bags", "magnifying-glass-tilted-right"]}
+  },
+  {
+   "say": "Uno: mira el total. Si de contado cuesta seis mil, y son doce pagos de quinientos ochenta, ¡pagas casi mil pesos más!",
+   "cap": "1) Compara el total a meses con el de contado",
+   "scene": {"type": "compare", "badge": 1, "title": "MIRA EL TOTAL", "subtitle": "Ejemplo ilustrativo: 12 pagos de $580", "a": {"label": "DE CONTADO", "value": "$6,000"}, "b": {"label": "A MESES", "value": "$6,960"}, "pill": {"text": "$960 más", "color": "red"}, "img": ["receipt", "money-with-wings"]}
+  },
+  {
+   "say": "Dos: suma lo que ya debes. Si ya pagas mil doscientos al mes y agregas quinientos, son mil setecientos. ¿Te alcanza?",
+   "cap": "2) Suma el nuevo pago a los que ya tienes",
+   "scene": {"type": "hbars", "badge": 2, "title": "SUMA TUS PAGOS", "subtitle": "Ejemplo ilustrativo: pagos al mes", "items": [{"label": "Lo que ya pagas", "value": 1200, "text": "$1,200"}, {"label": "Nueva compra", "value": 500, "text": "$500"}, {"label": "Total al mes", "value": 1700, "text": "$1,700"}], "img": ["memo", "money-bag"]}
+  },
+  {
+   "say": "Tres: paga completo y a tiempo. Aunque digan sin intereses, si te atrasas, ¡te pueden cobrar intereses y comisiones!",
+   "cap": "3) Si te atrasas, pueden cobrarte intereses y comisiones",
+   "scene": {"type": "flow", "badge": 3, "title": "PAGA A TIEMPO", "subtitle": "Revisa las condiciones antes de comprar", "left": {"title": "ATRASO", "sub": "o pago incompleto"}, "right": {"title": "COSTO", "sub": "intereses y comisiones"}, "direction": "out", "pill": {"text": "anota tu fecha de pago", "color": "yel"}, "img": ["alarm-clock", "warning"]}
+  },
+  {
+   "say": "Tip: antes de comprar, pregúntate: ¿esto me va a durar más que los pagos? Si no, ¡piénsalo dos veces!",
+   "cap": "Tip: ¿te va a durar más que los pagos? 🤔",
+   "scene": {"type": "stat", "title": "TIP", "subtitle": "¿Dura más que los pagos?", "counter": {"label": "Meses que vas a estar pagando", "prefix": "", "from": 0, "to": 12, "decimals": 0, "comma": false}, "pills": [{"text": "piénsalo con calma", "color": "green"}], "img": ["thinking-face", "calendar"]}
+  },
+  {
+   "say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}
+  }
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
