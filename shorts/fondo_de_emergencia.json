@@ -1,0 +1,27 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "FONDO DE EMERGENCIA  •  SEGURO  •  DISPONIBLE  •  SEPARADO DE TU GASTO DIARIO",
+ "lines": [
+  {"say": "¿Dónde guardas tu fondo de emergencia? ¡Ojo, el lugar importa mucho!",
+   "cap": "¿Dónde tener tu fondo de emergencia? 🛟",
+   "scene": {"type": "intro", "title": "TU FONDO", "size": 92, "text": "¿Dónde guardarlo?", "img": ["money-bag", "thinking-face", "light-bulb"]}},
+  {"say": "Uno: que esté seguro. Busca una cuenta en una institución regulada, con seguro de depósito. ¡Debajo del colchón corre riesgo!",
+   "cap": "1) Seguro: institución regulada y con seguro de depósito",
+   "scene": {"type": "compare", "badge": 1, "title": "SEGURO", "subtitle": "Revisa que esté regulada", "a": {"label": "EN CASA", "value": "Riesgo"}, "b": {"label": "EN CUENTA", "value": "Seguro"}, "pill": {"text": "revisa la cobertura", "color": "green"}, "img": ["warning", "check-mark-button"]}},
+  {"say": "Dos: que esté disponible. Si surge una urgencia, ¿puedes sacarlo hoy mismo, sin castigos? ¡Eso es clave!",
+   "cap": "2) Disponible: puedes sacarlo pronto y sin castigos",
+   "scene": {"type": "compare", "badge": 2, "title": "DISPONIBLE", "subtitle": "Para una urgencia", "a": {"label": "A PLAZO", "value": "Esperas"}, "b": {"label": "A LA VISTA", "value": "Hoy"}, "pill": {"text": "revisa condiciones", "color": "yel"}, "img": ["alarm-clock", "calendar"]}},
+  {"say": "Tres: que esté separado de tu gasto diario. ¡Así no te lo gastas sin darte cuenta!",
+   "cap": "3) Separado del dinero de cada día",
+   "scene": {"type": "compare", "badge": 3, "title": "SEPARADO", "subtitle": "Dos cuentas, dos usos", "a": {"label": "CUENTA 1", "value": "Gastos"}, "b": {"label": "CUENTA 2", "value": "Fondo"}, "pill": {"text": "solo para emergencias", "color": "green"}, "img": ["money-bag", "bullseye"]}},
+  {"say": "¿Cuánto juntar? Una guía común: de tres a seis meses de tus gastos básicos. Empieza poco a poco, ¡pero empieza!",
+   "cap": "Meta común: 3 a 6 meses de gastos básicos",
+   "scene": {"type": "hbars", "title": "TU META", "subtitle": "Ejemplo ilustrativo: gastos de $8,000 al mes", "items": [{"label": "1 mes", "value": 8000, "text": "$8,000"}, {"label": "3 meses", "value": 24000, "text": "$24,000"}, {"label": "6 meses", "value": 48000, "text": "$48,000"}], "img": ["money-bag", "memo"]}},
+  {"say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "Finanzas claras, en 1 minuto"}}
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
