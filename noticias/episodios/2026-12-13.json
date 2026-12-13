@@ -1,0 +1,275 @@
+{
+ "date_label": "DOM 13 DIC",
+ "ticker": "JITOMATE +41.39% EN NOVIEMBRE  •  HASTA $109.50 EL KILO EN CDMX  •  EUA: SECCIÓN 301 CONTRA FÁBRICAS DE MÉXICO  •  BANXICO DECIDE EL JUEVES 17 (TASA 6.25%)  •  DÓLAR CIERRA EN $19.83",
+ "lines": [
+  {
+   "say": "¡Cuarenta y uno por ciento! Eso subió el jitomate en un mes… y no es lo único.",
+   "cap": "¡41%! Eso subió el jitomate en un mes… y no es lo único",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "El jitomate *SUBIÓ 41%* en *UN MES*",
+    "tag": "HOY · 13 DIC",
+    "text": "Las 3 noticias de tu lana hoy",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/1887240.jpg",
+    "img": [
+     "tomato",
+     "chart-increasing"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: el jitomate se puso carísimo. Subió cuarenta y uno por ciento en noviembre, y en la capital llegó hasta ciento nueve cincuenta el kilo.",
+   "cap": "El jitomate subió 41.39% en noviembre; en CDMX, hasta $109.50 el kilo",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "JITOMATE POR LAS NUBES",
+    "subtitle": "Precio más alto en CDMX según Profeco",
+    "counter": {
+     "label": "por kilo (máximo registrado)",
+     "prefix": "$",
+     "from": 0,
+     "to": 109.5,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "Noviembre: +41.39%",
+      "color": "red"
+     },
+     {
+      "text": "Inflación anual: 3.88%",
+      "color": "panel"
+     }
+    ],
+    "source": "Inegi vía Expansión (9 dic); N+ con datos de Profeco (11 dic)",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/4556565.jpg",
+    "img": [
+     "shopping-cart",
+     "tomato",
+     "money-with-wings"
+    ]
+   }
+  },
+  {
+   "say": "¿Por qué? Lluvias, heladas y fletes caros. Y ojo: el tomate verde subió todavía más, y la luz casi veintiuno por ciento donde acabó el subsidio de verano.",
+   "cap": "Lluvias, heladas y fletes caros. Tomate verde +58.66%; luz +20.74%",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "LO QUE MÁS SUBIÓ",
+    "subtitle": "Variación de noviembre contra octubre",
+    "items": [
+     {
+      "label": "Tomate verde",
+      "value": 58.66,
+      "text": "+58.66%"
+     },
+     {
+      "label": "Jitomate",
+      "value": 41.39,
+      "text": "+41.39%"
+     },
+     {
+      "label": "Luz (fin del subsidio de verano)",
+      "value": 20.74,
+      "text": "+20.74%"
+     }
+    ],
+    "source": "Inegi vía Expansión (9 dic); Uno TV (8 dic)",
+    "img": [
+     "cloud-with-snow",
+     "high-voltage",
+     "delivery-truck"
+    ]
+   }
+  },
+  {
+   "say": "Tip: compara. En la Central de Abasto el kilo promedió cuarenta y siete cincuenta; en otros lados, hasta ciento nueve cincuenta. ¿Tú a cuánto lo compraste?",
+   "cap": "Compara: $47.50 en Central de Abasto vs $109.50. ¿Tú a cuánto lo compraste?",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: COMPARA ANTES DE COMPRAR",
+    "subtitle": "Kilo de jitomate en CDMX",
+    "a": {
+     "label": "CENTRAL DE ABASTO",
+     "value": "$47.50"
+    },
+    "b": {
+     "label": "MÁXIMO PROFECO",
+     "value": "$109.50"
+    },
+    "pill": {
+     "text": "Diferencia: $62 por kilo",
+     "color": "yel"
+    },
+    "note": "Central de Abasto: precio promedio",
+    "source": "N+ con datos de FICEDA y Profeco (11 dic)",
+    "img": [
+     "magnifying-glass-tilted-right",
+     "receipt",
+     "basket"
+    ]
+   }
+  },
+  {
+   "say": "Dos: Estados Unidos concluyó que las fábricas de México producen de más, lo llamó irrazonable y evalúa sanciones.",
+   "cap": "EUA concluyó que México produce de más en sus fábricas; evalúa sanciones",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "flow",
+    "badge": 2,
+    "title": "EUA APUNTA A FÁBRICAS DE MX",
+    "subtitle": "Investigación por la Sección 301",
+    "left": {
+     "title": "MÉXICO",
+     "sub": "fábricas que exportan"
+    },
+    "right": {
+     "title": "EUA",
+     "sub": "evalúa sanciones"
+    },
+    "direction": "out",
+    "pill": {
+     "text": "Aún sin medidas concretas",
+     "color": "yel"
+    },
+    "note": "La investigación empezó el 11 de marzo",
+    "source": "N+ (12 dic); Expansión (11 mar)",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/563802.jpg",
+    "img": [
+     "factory",
+     "balance-scale",
+     "ship"
+    ]
+   }
+  },
+  {
+   "say": "¿Y a ti qué? Aún no hay aranceles. Pero si llegan, podrían pegarle a fábricas que exportan y a sus empleos.",
+   "cap": "Aún no hay aranceles. Si llegan, podrían pegar a fábricas y empleos",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "¿QUÉ SIGUE?",
+    "subtitle": "Lo que dijo Estados Unidos",
+    "a": {
+     "label": "DICTAMEN",
+     "value": "IRRAZONABLE"
+    },
+    "b": {
+     "label": "SANCIONES",
+     "value": "AÚN NO"
+    },
+    "pill": {
+     "text": "Se propondrán más adelante",
+     "color": "panel"
+    },
+    "source": "N+ (12 dic), con información de la USTR",
+    "img": [
+     "briefcase",
+     "hourglass-not-done",
+     "package"
+    ]
+   }
+  },
+  {
+   "say": "Tres: el jueves diecisiete el Banco de México decide su tasa, hoy en seis punto veinticinco por ciento. Hay quien prevé que la deje igual.",
+   "cap": "Jueves 17: Banxico decide su tasa (hoy 6.25%); prevén que la deje igual",
+   "mood": "explicando",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "SEMANA DE BANXICO",
+    "subtitle": "Decisión: jueves 17 de diciembre",
+    "counter": {
+     "label": "tasa de interés actual",
+     "from": 0,
+     "to": 6.25,
+     "decimals": 2,
+     "suffix": "%",
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Previsión: sin cambio",
+      "color": "panel"
+     },
+     {
+      "text": "Último recorte: 5 nov",
+      "color": "green"
+     }
+    ],
+    "source": "Expansión (11 dic); N+ (Banxico, 5 nov)",
+    "photo": "https://storage.orshot.com/stock/pixabay/photo/8450635.jpg",
+    "img": [
+     "classical-building",
+     "calendar",
+     "bank"
+    ]
+   }
+  },
+  {
+   "say": "Y llega con el peso fuerte: el dólar cerró en diecinueve ochenta y tres. Cien dólares, mil novecientos ochenta y tres pesos. Si cobras en pesos, buena noticia.",
+   "cap": "El dólar cerró en $19.83: 100 dólares = $1,983. Si cobras en pesos, bien",
+   "mood": "celebrando",
+   "scene": {
+    "type": "stat",
+    "title": "EL PESO, FUERTE",
+    "subtitle": "Cierre del viernes 11 de diciembre",
+    "counter": {
+     "label": "1 dólar = (jueves: $20.02)",
+     "prefix": "$",
+     "from": 20.02,
+     "to": 19.83,
+     "decimals": 2,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "Peso +0.94% el viernes",
+      "color": "green"
+     },
+     {
+      "text": "100 dólares = $1,983",
+      "color": "panel"
+     }
+    ],
+    "source": "Expansión (11 dic)",
+    "img": [
+     "dollar-banknote",
+     "chart-decreasing",
+     "airplane"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
