@@ -1,0 +1,138 @@
+{
+ "section": "APRENDE",
+ "date_label": "FINANZAS 101",
+ "ticker": "PROPÓSITOS 2027  •  AHORRA CADA MES  •  BAJA TUS DEUDAS CARAS  •  REVISA TUS GASTOS",
+ "lines": [
+  {
+   "say": "¿Quieres que dos mil veintisiete sea tu año con el dinero? ¡Empieza con estos tres propósitos!",
+   "cap": "¿Listo para 2027? 3 propósitos para tu dinero 🎯",
+   "scene": {
+    "type": "intro",
+    "title": "PROPÓSITOS 2027",
+    "size": 92,
+    "text": "3 metas para tu dinero",
+    "img": [
+     "bullseye",
+     "calendar",
+     "money-bag"
+    ]
+   }
+  },
+  {
+   "say": "Uno: ahorra cada mes. Por ejemplo, si apartas quinientos pesos al mes, ¡en un año juntas seis mil!",
+   "cap": "1) Ahorra cada mes: $500 × 12 = $6,000",
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "AHORRA CADA MES",
+    "subtitle": "Ejemplo ilustrativo: $500 al mes",
+    "counter": {
+     "label": "En 12 meses",
+     "prefix": "$",
+     "from": 0,
+     "to": 6000,
+     "decimals": 0,
+     "comma": true
+    },
+    "pills": [
+     {
+      "text": "sin contar rendimientos",
+      "color": "green"
+     }
+    ],
+    "img": [
+     "money-bag",
+     "seedling"
+    ]
+   }
+  },
+  {
+   "say": "Dos: baja tus deudas caras. Si solo pagas el mínimo de la tarjeta, puedes tardar muchísimo. ¡Abona más cuando puedas!",
+   "cap": "2) Baja tus deudas caras: paga más que el mínimo",
+   "scene": {
+    "type": "compare",
+    "badge": 2,
+    "title": "DEUDAS CARAS",
+    "subtitle": "Paga más que el mínimo",
+    "a": {
+     "label": "SOLO MÍNIMO",
+     "value": "Lento"
+    },
+    "b": {
+     "label": "ABONAS MÁS",
+     "value": "Rápido"
+    },
+    "pill": {
+     "text": "menos tiempo, menos intereses",
+     "color": "green"
+    },
+    "img": [
+     "credit-card",
+     "chart-decreasing"
+    ]
+   }
+  },
+  {
+   "say": "Tres: revisa tus gastos cada semana. ¿Diez minutos es mucho? ¡Claro que no! Así detectas fugas a tiempo.",
+   "cap": "3) Revisa tus gastos 10 minutos cada semana",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "REVISA TUS GASTOS",
+    "subtitle": "10 minutos cada semana",
+    "counter": {
+     "label": "Revisiones al año",
+     "from": 0,
+     "to": 52,
+     "decimals": 0
+    },
+    "pills": [
+     {
+      "text": "una cita contigo",
+      "color": "yel"
+     }
+    ],
+    "img": [
+     "magnifying-glass-tilted-right",
+     "memo"
+    ]
+   }
+  },
+  {
+   "say": "El consejo: ponle número y fecha a tu meta. No digas quiero ahorrar, di: ¡seis mil pesos para diciembre!",
+   "cap": "Tip: ponle cantidad y fecha a tu meta",
+   "scene": {
+    "type": "compare",
+    "title": "CANTIDAD Y FECHA",
+    "subtitle": "Ejemplo ilustrativo",
+    "a": {
+     "label": "DESEO",
+     "value": "Ahorrar"
+    },
+    "b": {
+     "label": "META",
+     "value": "$6,000"
+    },
+    "pill": {
+     "text": "para diciembre de 2027",
+     "color": "yel"
+    },
+    "img": [
+     "trophy",
+     "alarm-clock"
+    ]
+   }
+  },
+  {
+   "say": "¡Sígueme para aprender finanzas en un minuto!",
+   "cap": "Sígueme para aprender finanzas en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "Finanzas claras, en 1 minuto"
+   }
+  }
+ ],
+ "voice_exaggeration": 0.8,
+ "voice_cfg": 0.35
+}
