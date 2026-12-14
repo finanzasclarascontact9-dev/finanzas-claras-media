@@ -1,0 +1,276 @@
+{
+ "date_label": "LUN 14 DIC",
+ "ticker": "CANASTA ALIMENTARIA URBANA: $2,623.54 POR PERSONA (+6.5% ANUAL)  •  INFLACIÓN GENERAL: 3.9%  •  JITOMATE +77.9% EN UN AÑO  •  DÓLAR ABRE EN $19.95  •  AGUINALDO: SE PAGA ANTES DEL 20 DE DICIEMBRE",
+ "lines": [
+  {
+   "say": "La inflación dice tres punto nueve por ciento… pero tu comida subió seis y medio.",
+   "cap": "La inflación dice 3.9%… pero tu comida subió 6.5%",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "Inflación: 3.9%… *tu comida: +6.5%*",
+    "tag": "HOY · 14 DIC",
+    "text": "Las 3 noticias de tu lana hoy",
+    "img": [
+     "shopping-cart",
+     "chart-increasing"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: comer ya pesa más. Solo la comida básica de una persona en la ciudad cuesta dos mil seiscientos veintitrés pesos al mes, seis y medio por ciento más que hace un año.",
+   "cap": "Comida básica en la ciudad: $2,623.54 por persona al mes (+6.5% en un año)",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "LA COMIDA SUBE MÁS",
+    "subtitle": "Canasta alimentaria por persona, noviembre",
+    "counter": {
+     "label": "al mes en la ciudad",
+     "prefix": "$",
+     "from": 0,
+     "to": 2623.54,
+     "decimals": 2,
+     "comma": true,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "Ciudad: +6.5% en un año",
+      "color": "red"
+     },
+     {
+      "text": "Campo: $1,980.56 (+6.8%)",
+      "color": "panel"
+     }
+    ],
+    "source": "Inegi vía N+ (13 dic)",
+    "img": [
+     "basket",
+     "ear-of-corn",
+     "money-with-wings"
+    ]
+   }
+  },
+  {
+   "say": "¿Quién la empujó? El jitomate, setenta y siete punto nueve por ciento más caro que hace un año. En el campo, la cebolla subió treinta y seis.",
+   "cap": "Jitomate +77.9% en un año; cebolla +36.2% en zonas rurales",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "LO QUE MÁS SUBIÓ",
+    "subtitle": "Variación anual a noviembre",
+    "items": [
+     {
+      "label": "Jitomate",
+      "value": 77.9,
+      "text": "+77.9%"
+     },
+     {
+      "label": "Cebolla (zonas rurales)",
+      "value": 36.2,
+      "text": "+36.2%"
+     },
+     {
+      "label": "Comer fuera de casa",
+      "value": 5.7,
+      "text": "+5.7%"
+     }
+    ],
+    "source": "Inegi vía N+ (13 dic)",
+    "img": [
+     "tomato",
+     "onion",
+     "fork-and-knife-with-plate"
+    ]
+   }
+  },
+  {
+   "say": "Ojo aquí: para una familia de cuatro en la ciudad, eso ya son diez mil cuatrocientos noventa y cuatro pesos al mes, solo de comida. Haz tu lista y cambia lo que más subió.",
+   "cap": "Familia de 4 en la ciudad: $10,494.16 al mes solo de comida. Haz tu lista",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: HAZ CUENTAS EN CASA",
+    "subtitle": "Canasta alimentaria urbana, al mes",
+    "a": {
+     "label": "1 PERSONA",
+     "value": "$2,623.54"
+    },
+    "b": {
+     "label": "FAMILIA DE 4",
+     "value": "$10,494.16"
+    },
+    "pill": {
+     "text": "Cambia lo que más subió",
+     "color": "yel"
+    },
+    "note": "Cálculo: $2,623.54 x 4 personas",
+    "source": "Inegi vía N+ (13 dic)",
+    "img": [
+     "memo",
+     "house",
+     "abacus"
+    ]
+   }
+  },
+  {
+   "say": "Dos: el dólar amaneció en diecinueve noventa y cinco, doce centavos más caro que el cierre del viernes.",
+   "cap": "El dólar abrió en $19.95, 12 centavos arriba del cierre del viernes",
+   "mood": "preocupado",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL DÓLAR AMANECE ARRIBA",
+    "subtitle": "Apertura de hoy, 6:16 am (CDMX)",
+    "counter": {
+     "label": "1 dólar = (viernes: $19.83)",
+     "prefix": "$",
+     "from": 19.83,
+     "to": 19.95,
+     "decimals": 2,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "+0.58% vs. el viernes",
+      "color": "red"
+     },
+     {
+      "text": "Sigue abajo de $20",
+      "color": "green"
+     }
+    ],
+    "source": "Infobae con datos de Dow Jones (14 dic)",
+    "img": [
+     "currency-exchange",
+     "airplane",
+     "chart-increasing"
+    ]
+   }
+  },
+  {
+   "say": "¿Vas a viajar o a comprar en dólares? Cien dólares hoy son mil novecientos noventa y cinco pesos, doce más que el viernes. Si cobras en dólares, te tocan más pesos.",
+   "cap": "100 dólares hoy = $1,995 (viernes: $1,983). Si cobras en dólares, ganas",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "title": "¿CUÁNTO SON 100 DÓLARES?",
+    "subtitle": "Con el precio de apertura",
+    "a": {
+     "label": "VIERNES",
+     "value": "$1,983"
+    },
+    "b": {
+     "label": "HOY",
+     "value": "$1,995"
+    },
+    "pill": {
+     "text": "Diferencia: $12",
+     "color": "yel"
+    },
+    "source": "Infobae con datos de Dow Jones (14 dic)",
+    "img": [
+     "dollar-banknote",
+     "luggage",
+     "credit-card"
+    ]
+   }
+  },
+  {
+   "say": "Tres: se acaba el plazo del aguinaldo. La ley pide pagarlo antes del veinte de diciembre, y muchas empresas lo depositan a más tardar el viernes dieciocho.",
+   "cap": "Aguinaldo: debe pagarse antes del 20 de diciembre; muchas pagan el vie 18",
+   "mood": "contento",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "CUENTA REGRESIVA: AGUINALDO",
+    "subtitle": "Lo que marca la Ley Federal del Trabajo",
+    "counter": {
+     "label": "días de salario, como mínimo",
+     "from": 0,
+     "to": 15,
+     "decimals": 0,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "Límite: antes del 20 dic",
+      "color": "yel"
+     },
+     {
+      "text": "Muchas pagan el vie 18",
+      "color": "panel"
+     }
+    ],
+    "source": "N+ (12 dic); Expansión (9 nov)",
+    "img": [
+     "wrapped-gift",
+     "calendar",
+     "briefcase"
+    ]
+   }
+  },
+  {
+   "say": "Si ganas cuatrocientos pesos al día, te tocan mínimo seis mil. ¿A ti ya te lo pagaron? Si no llega, tienes un año para reclamarlo.",
+   "cap": "Si ganas $400 al día: mínimo $6,000. ¿Ya te pagaron? Tienes 1 año",
+   "mood": "celebrando",
+   "react": {
+    "text": "¿Ya?",
+    "icon": "money-bag"
+   },
+   "scene": {
+    "type": "stat",
+    "title": "¿CUÁNTO TE TOCA?",
+    "subtitle": "Ejemplo: salario de $400 al día",
+    "counter": {
+     "label": "aguinaldo mínimo (15 días)",
+     "prefix": "$",
+     "from": 0,
+     "to": 6000,
+     "decimals": 0,
+     "comma": true,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "¿No llegó? Tienes 1 año",
+      "color": "yel"
+     },
+     {
+      "text": "Asesoría gratis: Profedet",
+      "color": "panel"
+     }
+    ],
+    "source": "N+ con información de Profedet (12 dic)",
+    "img": [
+     "money-bag",
+     "balance-scale",
+     "check-mark-button"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
