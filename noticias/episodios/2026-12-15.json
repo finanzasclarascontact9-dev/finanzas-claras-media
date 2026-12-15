@@ -1,0 +1,270 @@
+{
+ "date_label": "MAR 15 DIC",
+ "ticker": "DÓLAR ABRE EN $19.80  •  FIX DE HOY: $19.8735  •  VENTANILLA: COMPRA $19.58, VENTA $20.03  •  MAGNA PROMEDIO: $23.70 EL LITRO  •  BANXICO DECIDE EL JUEVES 17 (TASA 6.25%)",
+ "lines": [
+  {
+   "say": "Antes de cambiar dólares, mira esto: hay más de cuarenta y cuatro pesos de diferencia.",
+   "cap": "Antes de cambiar dólares, mira esto: hay más de $44 de diferencia",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "Antes de cambiar dólares, *MIRA ESTO*",
+    "tag": "HOY · 15 DIC",
+    "text": "Las 3 noticias de tu lana hoy",
+    "img": [
+     "currency-exchange",
+     "eyes"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: el dólar amaneció tranquilo, en diecinueve ochenta, casi igual que el cierre de ayer. El peso sigue abajo de los veinte.",
+   "cap": "El dólar abrió en $19.80, casi igual que ayer ($19.81). Sigue abajo de $20",
+   "mood": "contento",
+   "react": {
+    "text": "¡Calma!",
+    "icon": "relieved-face"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "DÓLAR TRANQUILO",
+    "subtitle": "Apertura de hoy, 6:16 am (CDMX)",
+    "counter": {
+     "label": "1 dólar = (cierre lunes: $19.81)",
+     "prefix": "$",
+     "from": 19.81,
+     "to": 19.8,
+     "decimals": 2,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "-0.06% vs. el lunes",
+      "color": "green"
+     },
+     {
+      "text": "FIX de hoy: $19.8735",
+      "color": "panel"
+     }
+    ],
+    "source": "Infobae con datos de Dow Jones; N+ (15 dic)",
+    "img": [
+     "dollar-banknote",
+     "balance-scale",
+     "chart-decreasing"
+    ]
+   }
+  },
+  {
+   "say": "Pero en ventanilla es otra historia: el banco te compra el dólar en diecinueve cincuenta y ocho, y te lo vende en veinte con tres centavos.",
+   "cap": "En ventanilla: te compran el dólar en $19.58 y te lo venden en $20.03",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "PRECIO EN VENTANILLA",
+    "subtitle": "Promedio de bancos, hoy",
+    "a": {
+     "label": "TE LO COMPRAN",
+     "value": "$19.58"
+    },
+    "b": {
+     "label": "TE LO VENDEN",
+     "value": "$20.03"
+    },
+    "pill": {
+     "text": "Diferencia: 45 centavos",
+     "color": "yel"
+    },
+    "source": "N+ (15 dic)",
+    "img": [
+     "bank",
+     "handshake",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Ojo aquí: con cien dólares, eso son más de cuarenta y cuatro pesos entre lo que pagas y lo que te dan. Compara antes de cambiar. ¿Tú dónde cambias tus dólares?",
+   "cap": "Con 100 dólares: $2,002.56 vs $1,958.10. Compara. ¿Tú dónde cambias?",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: COMPARA ANTES",
+    "subtitle": "Cambiar 100 dólares en ventanilla",
+    "a": {
+     "label": "SI COMPRAS",
+     "value": "$2,002.56"
+    },
+    "b": {
+     "label": "SI VENDES",
+     "value": "$1,958.10"
+    },
+    "pill": {
+     "text": "Diferencia: $44.46",
+     "color": "yel"
+    },
+    "note": "Con el promedio de bancos de hoy",
+    "source": "Cálculo con datos de N+ (15 dic)",
+    "img": [
+     "magnifying-glass-tilted-right",
+     "abacus",
+     "mobile-phone"
+    ]
+   }
+  },
+  {
+   "say": "Dos: la gasolina. Hoy el litro de Magna promedia veintitrés setenta en el país; la Premium, veintiocho sesenta, y el diésel, veintiséis noventa y nueve.",
+   "cap": "Promedio nacional: Magna $23.70, Premium $28.60 y diésel $26.99 el litro",
+   "mood": "explicando",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "LA GASOLINA HOY",
+    "subtitle": "Precio promedio nacional por litro",
+    "counter": {
+     "label": "litro de Magna",
+     "prefix": "$",
+     "from": 0,
+     "to": 23.7,
+     "decimals": 2,
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Premium: $28.60",
+      "color": "panel"
+     },
+     {
+      "text": "Diésel: $26.99",
+      "color": "panel"
+     }
+    ],
+    "source": "Infobae con datos de CNE y Profeco (15 dic)",
+    "img": [
+     "fuel-pump",
+     "oil-drum",
+     "delivery-truck"
+    ]
+   }
+  },
+  {
+   "say": "Si llenas un tanque de cuarenta litros con Magna, son novecientos cuarenta y ocho pesos. Y sigue abajo de los veinticuatro pesos del acuerdo de precios.",
+   "cap": "Tanque de 40 litros de Magna: $948.08. Sigue abajo del tope de $24",
+   "mood": "contento",
+   "scene": {
+    "type": "stat",
+    "title": "¿CUÁNTO TE CUESTA LLENAR?",
+    "subtitle": "Tanque de 40 litros de Magna",
+    "counter": {
+     "label": "con el promedio de hoy",
+     "prefix": "$",
+     "from": 0,
+     "to": 948.08,
+     "decimals": 2,
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Acuerdo: Magna abajo de $24",
+      "color": "green"
+     },
+     {
+      "text": "40 x $23.702",
+      "color": "panel"
+     }
+    ],
+    "source": "Infobae con datos de CNE y Profeco (15 dic)",
+    "img": [
+     "automobile",
+     "motorway",
+     "money-with-wings"
+    ]
+   }
+  },
+  {
+   "say": "Tres: cuenta regresiva. Este jueves diecisiete el Banco de México toma su última decisión de tasas del año. Hoy está en seis punto veinticinco por ciento.",
+   "cap": "Jueves 17: última decisión de Banxico del año. Tasa actual: 6.25%",
+   "mood": "pensando",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "BANXICO: ÚLTIMA DEL AÑO",
+    "subtitle": "Decisión de tasa: jueves 17 de diciembre",
+    "counter": {
+     "label": "tasa de interés actual",
+     "from": 0,
+     "to": 6.25,
+     "decimals": 2,
+     "suffix": "%",
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Faltan 2 días",
+      "color": "yel"
+     },
+     {
+      "text": "Última decisión de 2026",
+      "color": "panel"
+     }
+    ],
+    "source": "Amexi (14 dic)",
+    "img": [
+     "classical-building",
+     "hourglass-not-done",
+     "calendar"
+    ]
+   }
+  },
+  {
+   "say": "¿Y a ti qué? Esa tasa mueve lo que pagas en créditos y lo que gana tu ahorro. Y el viernes el Inegi publica cómo le fue a la economía en noviembre.",
+   "cap": "La tasa mueve tus créditos y tu ahorro. Viernes: Inegi mide noviembre",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "title": "SEMANA CLAVE",
+    "subtitle": "Lo que viene para tu bolsillo",
+    "a": {
+     "label": "JUEVES 17",
+     "value": "BANXICO"
+    },
+    "b": {
+     "label": "VIERNES 18",
+     "value": "INEGI"
+    },
+    "pill": {
+     "text": "Tasas y actividad económica",
+     "color": "panel"
+    },
+    "source": "Amexi, agenda económica (14 dic)",
+    "img": [
+     "credit-card",
+     "money-bag",
+     "bar-chart"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
