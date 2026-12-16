@@ -1,0 +1,139 @@
+{
+ "date_label": "MIÉ 16 DIC",
+ "ticker": "HOY ARRANCAN LAS POSADAS  •  POSADA PARA 10: $11,650 (+16.5% VS 2025)  •  DÓLAR ABRE EN $19.89  •  ÍNDICE DÓLAR: 106.38, MÁXIMO DESDE MARZO 2025  •  BANXICO DECIDE MAÑANA A LAS 13:00 (TASA 6.25%)",
+ "lines": [
+  {
+   "say": "¿Vas a hacer posada? Este año te sale dieciséis y medio por ciento más cara.",
+   "cap": "¿Vas a hacer posada? Este año te sale 16.5% más cara",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "¿Vas a hacer posada? *Sale 16.5% más cara*",
+    "tag": "HOY · 16 DIC",
+    "text": "Las 3 noticias de tu lana hoy",
+    "img": ["piata", "chart-increasing"]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {"type": "intro"}
+  },
+  {
+   "say": "Uno: hoy arrancan las posadas, y vienen caras. Una posada en casa para diez personas cuesta unos once mil seiscientos cincuenta pesos.",
+   "cap": "Hoy arrancan las posadas: una para 10 personas cuesta unos $11,650",
+   "mood": "preocupado",
+   "react": {"text": "¡Uff!", "icon": "face-screaming-in-fear"},
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "POSADAS MÁS CARAS",
+    "subtitle": "Posada en casa para 10 personas",
+    "counter": {"label": "costo aproximado", "prefix": "$", "from": 0, "to": 11650, "decimals": 0, "comma": true, "color": "red"},
+    "pills": [{"text": "+16.5% vs. 2025", "color": "red"}, {"text": "Del 16 al 24 de diciembre", "color": "panel"}],
+    "source": "Sondeo de Anpec vía Tribuna Noticias (15 dic)",
+    "img": ["piata", "candy", "sparkler"]
+   }
+  },
+  {
+   "say": "¿Qué pesa más? La cena, cuatro mil cien pesos; las bebidas, tres mil quinientos; y las botanas, mil quinientos.",
+   "cap": "Lo que más pesa: cena $4,100, bebidas $3,500 y botanas $1,500",
+   "mood": "pensando",
+   "scene": {
+    "type": "hbars",
+    "title": "¿EN QUÉ SE VA?",
+    "subtitle": "Posada para 10 personas",
+    "items": [
+     {"label": "Cena", "value": 4100, "text": "$4,100"},
+     {"label": "Bebidas", "value": 3500, "text": "$3,500"},
+     {"label": "Botanas", "value": 1500, "text": "$1,500"}
+    ],
+    "source": "Sondeo de Anpec vía Tribuna Noticias (15 dic)",
+    "img": ["fork-and-knife-with-plate", "cup-with-straw", "popcorn"]
+   }
+  },
+  {
+   "say": "Ojo aquí: entre diez, tocan mil ciento sesenta y cinco pesos por persona. Si cada quien lleva algo, la cuenta pesa menos. ¿Tú ya tienes tu posada?",
+   "cap": "Entre 10: $1,165 por persona. Que cada quien lleve algo. ¿Ya tienes posada?",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: COOPERACHA",
+    "subtitle": "Posada para 10 personas",
+    "a": {"label": "SI PAGAS TODO", "value": "$11,650"},
+    "b": {"label": "POR PERSONA", "value": "$1,165"},
+    "pill": {"text": "Cada quien lleva algo", "color": "yel"},
+    "note": "Cálculo: $11,650 entre 10 personas",
+    "source": "Cálculo con datos de Anpec (15 dic)",
+    "img": ["people-hugging", "handshake", "memo"]
+   }
+  },
+  {
+   "say": "Dos: el dólar amaneció en diecinueve ochenta y nueve. Ayer el peso perdió terreno y se acercó otra vez a los veinte.",
+   "cap": "El dólar abrió en $19.89; ayer el peso perdió terreno y se acercó a $20",
+   "mood": "preocupado",
+   "react": {"text": "¡Ojo!", "icon": "eyes"},
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL DÓLAR, CERCA DE $20",
+    "subtitle": "Apertura de hoy",
+    "counter": {"label": "1 dólar = (cierre martes: $19.90)", "prefix": "$", "from": 19.90, "to": 19.89, "decimals": 2, "color": "yel"},
+    "pills": [{"text": "Martes: peso -0.55%", "color": "red"}, {"text": "Ventanilla: venta $20.02", "color": "panel"}],
+    "source": "El Imparcial con datos de Dow Jones; N+ (16 dic)",
+    "img": ["dollar-banknote", "airplane", "credit-card"]
+   }
+  },
+  {
+   "say": "¿Por qué? El dólar está fuerte en todo el mundo: su índice llegó a ciento seis punto treinta y ocho, lo más alto desde marzo del año pasado.",
+   "cap": "El dólar está fuerte en el mundo: su índice llegó a 106.38",
+   "mood": "pensando",
+   "scene": {
+    "type": "stat",
+    "title": "DÓLAR FUERTE EN EL MUNDO",
+    "subtitle": "Índice del dólar contra otras monedas",
+    "counter": {"label": "puntos, máximo desde marzo de 2025", "from": 0, "to": 106.38, "decimals": 2, "color": "green"},
+    "pills": [{"text": "Mercado espera alzas de la Fed", "color": "panel"}],
+    "source": "El Imparcial (16 dic)",
+    "img": ["globe-showing-americas", "flexed-biceps", "chart-increasing"]
+   }
+  },
+  {
+   "say": "Tres: mañana a la una de la tarde, el Banco de México da su última decisión de tasas del año. Hoy está en seis punto veinticinco por ciento.",
+   "cap": "Mañana a la 1 pm: última decisión de Banxico del año. Tasa: 6.25%",
+   "mood": "pensando",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "BANXICO DECIDE MAÑANA",
+    "subtitle": "Jueves 17 de diciembre, 1:00 pm",
+    "counter": {"label": "tasa de interés actual", "from": 0, "to": 6.25, "decimals": 2, "suffix": "%", "color": "yel"},
+    "pills": [{"text": "Última decisión de 2026", "color": "panel"}, {"text": "Sin cambios desde el 5 nov", "color": "panel"}],
+    "source": "Maya Comunicación (14 dic)",
+    "img": ["classical-building", "alarm-clock", "calendar"]
+   }
+  },
+  {
+   "say": "Los analistas esperan que la deje igual. Esa tasa mueve lo que pagas en tus créditos y lo que gana tu ahorro. Mañana te cuento qué decidió.",
+   "cap": "Analistas esperan que la deje igual. Mueve tus créditos y tu ahorro",
+   "mood": "explicando",
+   "react": {"text": "¡Mañana!", "icon": "calendar"},
+   "scene": {
+    "type": "compare",
+    "title": "¿QUÉ SE ESPERA?",
+    "subtitle": "Tasa de Banxico",
+    "a": {"label": "HOY", "value": "6.25%"},
+    "b": {"label": "ESPERAN", "value": "6.25%"},
+    "pill": {"text": "Mañana te cuento qué decidió", "color": "yel"},
+    "source": "Encuesta de analistas vía Maya Comunicación (14 dic)",
+    "img": ["money-bag", "house", "thinking-face"]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {"type": "outro", "title": "SÍGUEME", "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"}
+  }
+ ]
+}
