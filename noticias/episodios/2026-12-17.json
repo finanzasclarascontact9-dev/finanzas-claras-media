@@ -1,0 +1,240 @@
+{
+ "date_label": "JUE 17 DIC",
+ "ticker": "FIX DE HOY: $19.9660  •  VENTANILLA: VENTA $20.12, COMPRA $19.67  •  PESO -0.49% EL MIÉRCOLES  •  CONSUMO DE NOVIEMBRE: 0.0% MENSUAL, +2.1% ANUAL  •  BANXICO DECIDE HOY (TASA 6.25%)",
+ "lines": [
+  {
+   "say": "Si hoy vas por dólares a la ventanilla, ya te cuestan más de veinte pesos.",
+   "cap": "Si hoy vas por dólares a la ventanilla, ya cuestan más de $20",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "En ventanilla, el dólar ya *pasó los $20*",
+    "tag": "HOY · 17 DIC",
+    "text": "Las 3 noticias de tu lana hoy",
+    "img": [
+     "dollar-banknote",
+     "chart-increasing"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: el peso cayó casi medio por ciento ayer. El tipo de cambio oficial de hoy quedó en diecinueve noventa y siete.",
+   "cap": "El peso cayó 0.49% ayer. Tipo de cambio oficial de hoy: $19.9660",
+   "mood": "preocupado",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "EL PESO SE CAE",
+    "subtitle": "Tipo de cambio FIX para hoy (DOF)",
+    "counter": {
+     "label": "1 dólar =",
+     "prefix": "$",
+     "from": 0,
+     "to": 19.966,
+     "decimals": 4,
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "Miércoles: peso -0.49%",
+      "color": "red"
+     },
+     {
+      "text": "Ayer cerca de $20",
+      "color": "panel"
+     }
+    ],
+    "source": "N+ con datos de Banxico (17 dic)",
+    "img": [
+     "currency-exchange",
+     "chart-decreasing",
+     "airplane"
+    ]
+   }
+  },
+  {
+   "say": "En ventanilla te lo venden en veinte doce. Cien dólares ya son dos mil once pesos con cincuenta y nueve centavos. ¿Tú cobras o pagas en dólares?",
+   "cap": "En ventanilla: venta $20.12. 100 dólares = $2,011.59. ¿Cobras en dólares?",
+   "mood": "pensando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "compare",
+    "title": "PRECIO EN VENTANILLA",
+    "subtitle": "Promedio de bancos, hoy",
+    "a": {
+     "label": "TE LO COMPRAN",
+     "value": "$19.67"
+    },
+    "b": {
+     "label": "TE LO VENDEN",
+     "value": "$20.12"
+    },
+    "pill": {
+     "text": "100 dólares = $2,011.59",
+     "color": "yel"
+    },
+    "source": "N+ (17 dic)",
+    "img": [
+     "bank",
+     "credit-card",
+     "luggage"
+    ]
+   }
+  },
+  {
+   "say": "Dos: los hogares dejaron de gastar más. En noviembre, el consumo no creció nada contra octubre, aunque sí dos punto uno por ciento contra hace un año.",
+   "cap": "Consumo de noviembre: 0.0% vs octubre; +2.1% vs hace un año",
+   "mood": "pensando",
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL GASTO SE FRENA",
+    "subtitle": "Consumo de los hogares, noviembre",
+    "counter": {
+     "label": "contra hace un año",
+     "prefix": "+",
+     "suffix": "%",
+     "from": 0,
+     "to": 2.1,
+     "decimals": 1,
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Contra octubre: 0.0%",
+      "color": "red"
+     },
+     {
+      "text": "Octubre: +1.3% anual",
+      "color": "panel"
+     }
+    ],
+    "source": "Inegi, consumo privado oportuno, vía Mexican Times (16 dic)",
+    "img": [
+     "shopping-bags",
+     "shopping-cart",
+     "house"
+    ]
+   }
+  },
+  {
+   "say": "Tip: estos días llega el aguinaldo. Antes de gastarlo, aparta lo de enero: predial, colegiaturas o la deuda de la tarjeta. Luego, los regalos.",
+   "cap": "Tip: llega el aguinaldo. Aparta primero lo de enero; luego los regalos",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: ORDENA TU AGUINALDO",
+    "subtitle": "Antes de gastar",
+    "a": {
+     "label": "PRIMERO",
+     "value": "ENERO"
+    },
+    "b": {
+     "label": "DESPUÉS",
+     "value": "REGALOS"
+    },
+    "pill": {
+     "text": "Evita la cuesta de enero",
+     "color": "yel"
+    },
+    "source": "Consejo educativo MONEticias",
+    "img": [
+     "calendar",
+     "wrapped-gift",
+     "memo"
+    ]
+   }
+  },
+  {
+   "say": "Tres: hoy, a la una de la tarde, el Banco de México anuncia su última decisión de tasas del año. Está en seis punto veinticinco por ciento.",
+   "cap": "Hoy a la 1 pm: última decisión de Banxico del año. Tasa: 6.25%",
+   "mood": "pensando",
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "HOY DECIDE BANXICO",
+    "subtitle": "Jueves 17 de diciembre, 1:00 pm",
+    "counter": {
+     "label": "tasa de interés actual",
+     "from": 0,
+     "to": 6.25,
+     "decimals": 2,
+     "suffix": "%",
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Última decisión de 2026",
+      "color": "panel"
+     },
+     {
+      "text": "Vigente desde el 6 nov",
+      "color": "panel"
+     }
+    ],
+    "source": "Mexican Times (16 dic); Maya Comunicación",
+    "img": [
+     "classical-building",
+     "alarm-clock",
+     "balance-scale"
+    ]
+   }
+  },
+  {
+   "say": "Esa tasa mueve lo que pagas en tus créditos y lo que gana tu ahorro. Y con el peso débil, todos van a ver qué dice. Mañana te cuento.",
+   "cap": "La tasa mueve tus créditos y tu ahorro. Mañana te cuento qué decidió",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Mañana!",
+    "icon": "calendar"
+   },
+   "scene": {
+    "type": "compare",
+    "title": "¿POR QUÉ TE IMPORTA?",
+    "subtitle": "Lo que mueve la tasa",
+    "a": {
+     "label": "TUS CRÉDITOS",
+     "value": "INTERÉS"
+    },
+    "b": {
+     "label": "TU AHORRO",
+     "value": "RENDIMIENTO"
+    },
+    "pill": {
+     "text": "Anuncio: hoy, 1:00 pm",
+     "color": "yel"
+    },
+    "source": "Mexican Times (16 dic)",
+    "img": [
+     "money-bag",
+     "thinking-face",
+     "handshake"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
