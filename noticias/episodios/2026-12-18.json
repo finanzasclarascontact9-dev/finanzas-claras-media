@@ -1,0 +1,267 @@
+{
+ "date_label": "VIE 18 DIC",
+ "ticker": "BANXICO MANTIENE SU TASA EN 6.25% (VOTACIÓN 4 A 1)  •  INFLACIÓN: 3.88%  •  DÓLAR OFICIAL DE HOY: $19.9257 (AYER $19.9660)  •  INFORMALIDAD: 25.4% DEL PIB Y 54.9% DE LOS TRABAJADORES",
+ "lines": [
+  {
+   "say": "Banxico no movió la tasa… pero uno de sus cinco miembros quería subirla.",
+   "cap": "Banxico no movió la tasa… pero uno de sus 5 miembros quería subirla",
+   "mood": "sorprendido",
+   "scene": {
+    "type": "hook",
+    "title": "Banxico no la movió… *pero uno quería SUBIRLA*",
+    "tag": "HOY · 18 DIC",
+    "text": "Las 3 noticias de tu lana hoy",
+    "img": [
+     "classical-building",
+     "chart-increasing"
+    ]
+   }
+  },
+  {
+   "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+   "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+   "scene": {
+    "type": "intro"
+   }
+  },
+  {
+   "say": "Uno: el Banco de México dejó su tasa en seis punto veinticinco por ciento. Votaron cuatro contra uno, y ese uno quería subirla a seis y medio.",
+   "cap": "Banxico dejó su tasa en 6.25%. Votación 4 a 1: uno quería subirla a 6.50%",
+   "mood": "explicando",
+   "react": {
+    "text": "¡Ojo!",
+    "icon": "eyes"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 1,
+    "title": "BANXICO SE QUEDA QUIETO",
+    "subtitle": "Última decisión de 2026 (17 de diciembre)",
+    "counter": {
+     "label": "tasa de interés (sin cambio)",
+     "from": 0,
+     "to": 6.25,
+     "decimals": 2,
+     "suffix": "%",
+     "color": "yel"
+    },
+    "pills": [
+     {
+      "text": "Votación: 4 a 1",
+      "color": "panel"
+     },
+     {
+      "text": "El voto en contra: subir a 6.50%",
+      "color": "red"
+     }
+    ],
+    "source": "Expansión (17 dic)",
+    "img": [
+     "balance-scale",
+     "bank",
+     "hourglass-not-done"
+    ]
+   }
+  },
+  {
+   "say": "¿Por qué? La inflación sigue en tres punto ochenta y ocho por ciento, arriba de la meta del tres. Y avisó que dejará la tasa así por un tiempo prolongado.",
+   "cap": "Inflación en 3.88%, arriba de la meta de 3%. Tasa así por tiempo prolongado",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "¿POR QUÉ NO BAJÓ?",
+    "subtitle": "Inflación anual de noviembre vs meta",
+    "a": {
+     "label": "INFLACIÓN",
+     "value": "3.88%"
+    },
+    "b": {
+     "label": "META",
+     "value": "3%"
+    },
+    "pill": {
+     "text": "Así, por un tiempo prolongado",
+     "color": "yel"
+    },
+    "source": "Expansión con información de Banxico (17 dic)",
+    "img": [
+     "shopping-cart",
+     "thermometer",
+     "megaphone"
+    ]
+   }
+  },
+  {
+   "say": "Ojo aquí: este año la tasa bajó tres cuartos de punto, pero ya se pausó. Si tienes deudas con interés variable, no cuentes con que se abaraten pronto.",
+   "cap": "En 2026 la tasa bajó 0.75 puntos, pero se pausó. Ojo con tus deudas",
+   "mood": "explicando",
+   "scene": {
+    "type": "compare",
+    "theme": "tip",
+    "title": "TIP: OJO CON TUS DEUDAS",
+    "subtitle": "La tasa de Banxico en 2026",
+    "a": {
+     "label": "BAJÓ EN EL AÑO",
+     "value": "0.75 pts"
+    },
+    "b": {
+     "label": "AHORA",
+     "value": "PAUSA"
+    },
+    "pill": {
+     "text": "Revisa el interés de tu deuda",
+     "color": "yel"
+    },
+    "source": "Expansión (17 dic)",
+    "img": [
+     "credit-card",
+     "magnifying-glass-tilted-right",
+     "receipt"
+    ]
+   }
+  },
+  {
+   "say": "Dos: el peso respiró después de la decisión. El dólar oficial de hoy quedó en diecinueve noventa y dos, cuatro centavos menos que ayer.",
+   "cap": "El peso respiró: dólar oficial de hoy $19.9257 (ayer $19.9660)",
+   "mood": "contento",
+   "react": {
+    "text": "¡Bien!",
+    "icon": "rocket"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 2,
+    "title": "EL PESO RESPIRA",
+    "subtitle": "Tipo de cambio de Banxico para hoy",
+    "counter": {
+     "label": "1 dólar = (ayer: $19.9660)",
+     "prefix": "$",
+     "from": 19.966,
+     "to": 19.9257,
+     "decimals": 4,
+     "color": "green"
+    },
+    "pills": [
+     {
+      "text": "4 centavos menos que ayer",
+      "color": "green"
+     },
+     {
+      "text": "Sigue abajo de $20",
+      "color": "panel"
+     }
+    ],
+    "source": "Uno TV con datos de Banxico (18 dic); N+ (17 dic)",
+    "img": [
+     "dollar-banknote",
+     "chart-decreasing",
+     "airplane"
+    ]
+   }
+  },
+  {
+   "say": "Cien dólares hoy son mil novecientos noventa y dos pesos con cincuenta y siete centavos; ayer eran mil novecientos noventa y seis sesenta. Si cobras en pesos, bien.",
+   "cap": "100 dólares: hoy $1,992.57; ayer $1,996.60. Si cobras en pesos, bien",
+   "mood": "celebrando",
+   "scene": {
+    "type": "compare",
+    "title": "¿CUÁNTO SON 100 DÓLARES?",
+    "subtitle": "Con el tipo de cambio oficial",
+    "a": {
+     "label": "AYER",
+     "value": "$1,996.60"
+    },
+    "b": {
+     "label": "HOY",
+     "value": "$1,992.57"
+    },
+    "pill": {
+     "text": "Diferencia: $4.03",
+     "color": "green"
+    },
+    "source": "Cálculo con datos de Banxico vía Uno TV y N+",
+    "img": [
+     "currency-exchange",
+     "luggage",
+     "mobile-phone"
+    ]
+   }
+  },
+  {
+   "say": "Tres: de cada cien pesos que produce México, veinticinco salen de la economía informal. Y ahí trabaja más de la mitad de la gente.",
+   "cap": "De cada $100 del PIB, $25 son informales; ahí trabaja 54.9% de la gente",
+   "mood": "sorprendido",
+   "react": {
+    "text": "¡Uff!",
+    "icon": "face-screaming-in-fear"
+   },
+   "scene": {
+    "type": "stat",
+    "badge": 3,
+    "title": "MÉXICO INFORMAL",
+    "subtitle": "Medición de la economía informal 2025",
+    "counter": {
+     "label": "del PIB es informal",
+     "from": 0,
+     "to": 25.4,
+     "decimals": 1,
+     "suffix": "%",
+     "color": "red"
+    },
+    "pills": [
+     {
+      "text": "54.9% de los trabajadores",
+      "color": "red"
+     },
+     {
+      "text": "Formales: 45.1%",
+      "color": "panel"
+     }
+    ],
+    "source": "Inegi vía Infobae (18 dic)",
+    "img": [
+     "construction-worker",
+     "taco",
+     "office-building"
+    ]
+   }
+  },
+  {
+   "say": "Y creció más rápido: la economía informal subió dos punto ocho por ciento en el año, y la formal, cero. ¿Tú trabajas con prestaciones o por tu cuenta?",
+   "cap": "Informal +2.8% en 2025; formal 0.0%. ¿Tienes prestaciones?",
+   "mood": "pensando",
+   "scene": {
+    "type": "compare",
+    "title": "¿QUIÉN CRECIÓ EN 2025?",
+    "subtitle": "Crecimiento real en el año",
+    "a": {
+     "label": "INFORMAL",
+     "value": "+2.8%"
+    },
+    "b": {
+     "label": "FORMAL",
+     "value": "0.0%"
+    },
+    "pill": {
+     "text": "Datos preliminares del Inegi",
+     "color": "panel"
+    },
+    "source": "Inegi vía MVS Noticias (17 dic)",
+    "img": [
+     "briefcase",
+     "shopping-bags",
+     "thinking-face"
+    ]
+   }
+  },
+  {
+   "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+   "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+   "scene": {
+    "type": "outro",
+    "title": "SÍGUEME",
+    "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+   }
+  }
+ ]
+}
