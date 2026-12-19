@@ -1,0 +1,281 @@
+{
+  "date_label": "SÁB 19 DIC",
+  "ticker": "DÓLAR CIERRA EL VIERNES EN $20.14 (+1.05%)  •  EN LA SEMANA: +1.55%  •  HOY VENCE EL PLAZO DEL AGUINALDO  •  MULTA: 50 A 5,000 UMA POR TRABAJADOR  •  ECONOMÍA EN NOVIEMBRE: +2.8% ANUAL (INEGI)",
+  "lines": [
+    {
+      "say": "Veinte pesos con catorce: así cerró el dólar el viernes, aunque Banxico no movió nada.",
+      "cap": "$20.14: así cerró el dólar el viernes, aunque Banxico no movió nada",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "El dólar cerró *arriba de $20*",
+        "tag": "HOY · 19 DIC",
+        "counter": {
+          "label": "cierre del viernes (jueves: $19.93)",
+          "prefix": "$",
+          "from": 19.93,
+          "to": 20.14,
+          "decimals": 2,
+          "color": "red"
+        },
+        "text": "Las 3 noticias de tu lana hoy",
+        "img": [
+          "dollar-banknote",
+          "chart-increasing"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: ayer te dije que el peso respiraba… pero en la tarde se cayó. El dólar cerró en veinte catorce, uno punto cero cinco por ciento más caro.",
+      "cap": "El peso se cayó en la tarde: el dólar cerró en $20.14 (+1.05%)",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "EL DÓLAR PASA LOS $20",
+        "subtitle": "Cierre del viernes 18 de diciembre",
+        "counter": {
+          "label": "1 dólar = (jueves: $19.93)",
+          "prefix": "$",
+          "from": 19.93,
+          "to": 20.14,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Viernes: +1.05%",
+            "color": "red"
+          },
+          {
+            "text": "Semana: +1.55%",
+            "color": "red"
+          }
+        ],
+        "source": "Infobae con datos de Dow Jones (18 dic)",
+        "img": [
+          "currency-exchange",
+          "chart-decreasing",
+          "globe-showing-americas"
+        ]
+      }
+    },
+    {
+      "say": "En una semana el dólar subió uno punto cinco cinco por ciento. Si cobras en pesos y pagas cosas en dólares, esto te pega.",
+      "cap": "En la semana, el dólar subió 1.55%. Si pagas en dólares, te pega",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "JUEVES VS. VIERNES",
+        "subtitle": "Cierre del dólar",
+        "a": {
+          "label": "JUEVES",
+          "value": "$19.93"
+        },
+        "b": {
+          "label": "VIERNES",
+          "value": "$20.14"
+        },
+        "pill": {
+          "text": "21 centavos más en un día",
+          "color": "red"
+        },
+        "source": "Infobae con datos de Dow Jones (18 dic)",
+        "img": [
+          "credit-card",
+          "mobile-phone",
+          "package"
+        ]
+      }
+    },
+    {
+      "say": "Tip: si vas a viajar o comprar en dólares estas vacaciones, haz tu presupuesto con el dólar arriba de veinte. Cien dólares ya son dos mil catorce pesos. ¿Tú vas a viajar?",
+      "cap": "Tip: presupuesta con el dólar arriba de $20. 100 dólares = $2,014. ¿Viajas?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: PRESUPUESTO EN DÓLARES",
+        "subtitle": "Con el cierre del viernes",
+        "counter": {
+          "label": "100 dólares =",
+          "prefix": "$",
+          "from": 0,
+          "to": 2014,
+          "decimals": 0,
+          "comma": true,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "El jueves eran $1,993",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de Infobae (18 dic)",
+        "img": [
+          "airplane",
+          "luggage",
+          "memo"
+        ]
+      }
+    },
+    {
+      "say": "Dos: hoy vence el plazo para pagarte el aguinaldo. Si tu patrón no cumple, la multa va de cinco mil ochocientos sesenta y cinco hasta quinientos ochenta y seis mil pesos por trabajador.",
+      "cap": "Hoy vence el aguinaldo. Multa: $5,865.50 a $586,550 por trabajador",
+      "mood": "explicando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "HOY VENCE EL AGUINALDO",
+        "subtitle": "Multa al patrón que no pague",
+        "counter": {
+          "label": "multa máxima por trabajador",
+          "prefix": "$",
+          "from": 0,
+          "to": 586550,
+          "decimals": 0,
+          "comma": true,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Mínima: $5,865.50",
+            "color": "panel"
+          },
+          {
+            "text": "De 50 a 5,000 UMA",
+            "color": "panel"
+          }
+        ],
+        "source": "Cadena Política (19 dic), Ley Federal del Trabajo",
+        "img": [
+          "wrapped-gift",
+          "balance-scale",
+          "calendar"
+        ]
+      }
+    },
+    {
+      "say": "¿Ya te pagaron? Si no, tienes un año para reclamar, y la Procuraduría de la Defensa del Trabajo te asesora gratis. Guarda tus recibos de nómina.",
+      "cap": "¿Ya te pagaron? Tienes 1 año para reclamar; Profedet asesora gratis",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "¿NO TE PAGARON?",
+        "subtitle": "Lo que puedes hacer",
+        "a": {
+          "label": "PARA RECLAMAR",
+          "value": "1 AÑO"
+        },
+        "b": {
+          "label": "ASESORÍA",
+          "value": "GRATIS"
+        },
+        "pill": {
+          "text": "Guarda tus recibos de nómina",
+          "color": "yel"
+        },
+        "source": "Cadena Política con información de Profedet (19 dic)",
+        "img": [
+          "receipt",
+          "briefcase",
+          "handshake"
+        ]
+      }
+    },
+    {
+      "say": "Tres: una buena. La economía habría crecido dos punto ocho por ciento en noviembre contra hace un año, según el Inegi.",
+      "cap": "Buena noticia: la economía habría crecido 2.8% anual en noviembre",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "LA ECONOMÍA CRECE",
+        "subtitle": "Estimación oportuna de noviembre",
+        "counter": {
+          "label": "contra noviembre de 2025",
+          "prefix": "+",
+          "suffix": "%",
+          "from": 0,
+          "to": 2.8,
+          "decimals": 1,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Estimación del Inegi",
+            "color": "panel"
+          }
+        ],
+        "source": "Inegi vía La Razón (19 dic)",
+        "img": [
+          "factory",
+          "chart-increasing",
+          "office-building"
+        ]
+      }
+    },
+    {
+      "say": "¿Quién empujó? Comercio y servicios, tres punto cinco por ciento; la industria, uno punto nueve.",
+      "cap": "Comercio y servicios +3.5%; industria +1.9%",
+      "mood": "contento",
+      "scene": {
+        "type": "hbars",
+        "title": "¿QUIÉN EMPUJÓ?",
+        "subtitle": "Crecimiento anual en noviembre",
+        "items": [
+          {
+            "label": "Comercio y servicios",
+            "value": 3.5,
+            "text": "+3.5%"
+          },
+          {
+            "label": "Economía total",
+            "value": 2.8,
+            "text": "+2.8%"
+          },
+          {
+            "label": "Industria",
+            "value": 1.9,
+            "text": "+1.9%"
+          }
+        ],
+        "source": "Inegi vía La Razón (19 dic)",
+        "img": [
+          "shopping-bags",
+          "construction",
+          "delivery-truck"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
