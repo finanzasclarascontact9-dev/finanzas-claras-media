@@ -1,0 +1,279 @@
+{
+  "date_label": "DOM 20 DIC",
+  "ticker": "MAGNA SIN ESTÍMULO DEL 19 AL 25 DE DIC: IEPS COMPLETO DE $6.70 POR LITRO  •  DIÉSEL: ESTÍMULO BAJA DE 52.80% A 43.32%  •  DÓLAR FIX DEL VIERNES: $20.0927  •  BOLSA MEXICANA: +2.40% EL VIERNES Y +1.02% EN LA SEMANA",
+  "lines": [
+    {
+      "say": "Esta Navidad la gasolina va sin descuento de impuesto… pero la tercera noticia sí es buena.",
+      "cap": "Esta Navidad la gasolina va sin descuento… pero la tercera sí es buena",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "Navidad *sin descuento* en la gasolina",
+        "tag": "HOY · 20 DIC",
+        "counter": {
+          "label": "impuesto por litro de Magna (antes: $6.62)",
+          "prefix": "$",
+          "from": 6.62,
+          "to": 6.7,
+          "decimals": 2,
+          "color": "red"
+        },
+        "text": "Y la tercera noticia sí es buena",
+        "img": [
+          "fuel-pump",
+          "christmas-tree"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: Hacienda le quitó el estímulo a la Magna para esta semana, del diecinueve al veinticinco. Pagas el impuesto completo: seis pesos con setenta por litro.",
+      "cap": "Magna sin estímulo del 19 al 25 de dic: impuesto completo de $6.70/litro",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "MAGNA SIN ESTÍMULO",
+        "subtitle": "Semana del 19 al 25 de diciembre",
+        "counter": {
+          "label": "IEPS por litro (semana pasada: $6.62)",
+          "prefix": "$",
+          "from": 6.62,
+          "to": 6.7,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Premium: 6 semanas sin apoyo",
+            "color": "panel"
+          },
+          {
+            "text": "Impuesto al 100%",
+            "color": "red"
+          }
+        ],
+        "source": "Expansión con datos de Hacienda (18 dic)",
+        "img": [
+          "fuel-pump",
+          "automobile",
+          "receipt"
+        ]
+      }
+    },
+    {
+      "say": "Y al diésel le recortaron el apoyo: su impuesto pasa de tres cuarenta y ocho a cuatro diecisiete por litro. Ojo si trabajas con diésel.",
+      "cap": "Diésel: su impuesto pasa de $3.48 a $4.17 por litro",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "EL DIÉSEL TAMBIÉN SUBE",
+        "subtitle": "Impuesto por litro",
+        "a": {
+          "label": "SEMANA PASADA",
+          "value": "$3.48"
+        },
+        "b": {
+          "label": "ESTA SEMANA",
+          "value": "$4.17"
+        },
+        "pill": {
+          "text": "Estímulo: de 52.80% a 43.32%",
+          "color": "red"
+        },
+        "source": "Expansión y El Imparcial con datos de Hacienda (18-19 dic)",
+        "img": [
+          "articulated-lorry",
+          "oil-drum",
+          "tractor"
+        ]
+      }
+    },
+    {
+      "say": "Tip: si vas a salir a carretera, haz cuentas. Si llenas cuarenta litros de Magna, doscientos sesenta y ocho pesos son puro impuesto. ¿Tú vas a viajar en Navidad?",
+      "cap": "Tip: en 40 litros de Magna, $268 son puro impuesto. ¿Viajas en Navidad?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: HAZ CUENTAS",
+        "subtitle": "Antes de salir a carretera",
+        "counter": {
+          "label": "IEPS en 40 litros de Magna",
+          "prefix": "$",
+          "from": 0,
+          "to": 268,
+          "decimals": 0,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "40 litros × $6.70",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de Hacienda vía Expansión (18 dic)",
+        "img": [
+          "motorway",
+          "abacus",
+          "spiral-calendar"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el dólar se quedó arriba de veinte el fin de semana. El tipo de cambio oficial del viernes fue de veinte punto cero nueve.",
+      "cap": "El dólar sigue arriba de $20: tipo de cambio oficial del viernes, $20.0927",
+      "mood": "pensando",
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL DÓLAR, ARRIBA DE $20",
+        "subtitle": "Mercados cerrados el fin de semana",
+        "counter": {
+          "label": "FIX de Banxico del viernes",
+          "prefix": "$",
+          "from": 19.9257,
+          "to": 20.0927,
+          "decimals": 4,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Jueves: $19.9257",
+            "color": "panel"
+          }
+        ],
+        "source": "Tribuna con datos de Banxico (20 dic)",
+        "img": [
+          "dollar-banknote",
+          "currency-exchange",
+          "globe-showing-americas"
+        ]
+      }
+    },
+    {
+      "say": "En ventanilla hoy te lo venden entre veinte con cincuenta y veinte con setenta. Si cambias quinientos dólares, esa diferencia son cien pesos: compara antes.",
+      "cap": "En ventanilla, de $20.50 a $20.70. En 500 dólares son $100 de diferencia",
+      "mood": "explicando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "compare",
+        "title": "COMPARA ANTES DE CAMBIAR",
+        "subtitle": "Venta en ventanilla, domingo",
+        "a": {
+          "label": "DESDE",
+          "value": "$20.50"
+        },
+        "b": {
+          "label": "HASTA",
+          "value": "$20.70"
+        },
+        "pill": {
+          "text": "500 dólares: $100 de diferencia",
+          "color": "yel"
+        },
+        "source": "Tribuna (20 dic)",
+        "img": [
+          "magnifying-glass-tilted-left",
+          "luggage",
+          "airplane"
+        ]
+      }
+    },
+    {
+      "say": "Tres: la buena. La Bolsa Mexicana subió dos punto cuatro por ciento el viernes y cerró la semana con su primera ganancia de diciembre.",
+      "cap": "La buena: la Bolsa Mexicana subió 2.4% y ganó 1.02% en la semana",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "LA BOLSA REPUNTA",
+        "subtitle": "Cierre del viernes 18 de diciembre",
+        "counter": {
+          "label": "Bolsa Mexicana en el día",
+          "prefix": "+",
+          "suffix": "%",
+          "from": 0,
+          "to": 2.4,
+          "decimals": 1,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "69,837 puntos",
+            "color": "panel"
+          },
+          {
+            "text": "Semana: +1.02%",
+            "color": "green"
+          }
+        ],
+        "source": "EFE vía Infobae (18 dic)",
+        "img": [
+          "chart-increasing",
+          "office-building",
+          "party-popper"
+        ]
+      }
+    },
+    {
+      "say": "Y Wall Street tuvo fiesta: el Nasdaq ganó cinco punto cinco por ciento en la semana y el S&P quinientos, tres por ciento.",
+      "cap": "Wall Street en la semana: Nasdaq +5.5% y S&P 500 +3%",
+      "mood": "contento",
+      "scene": {
+        "type": "hbars",
+        "title": "LA SEMANA EN LAS BOLSAS",
+        "subtitle": "Ganancia semanal al 18 de diciembre",
+        "items": [
+          {
+            "label": "Nasdaq",
+            "value": 5.5,
+            "text": "+5.5%"
+          },
+          {
+            "label": "S&P 500",
+            "value": 3.0,
+            "text": "+3%"
+          },
+          {
+            "label": "Bolsa Mexicana",
+            "value": 1.02,
+            "text": "+1.02%"
+          }
+        ],
+        "source": "El Financiero (18 dic)",
+        "img": [
+          "laptop",
+          "globe-showing-americas",
+          "trophy"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
