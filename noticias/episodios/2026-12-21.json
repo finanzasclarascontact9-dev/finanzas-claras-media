@@ -1,0 +1,261 @@
+{
+  "date_label": "LUN 21 DIC",
+  "ticker": "BANXICO: DESCARTADO ALGÚN RECORTE A LA TASA  •  INFLACIÓN DE NOVIEMBRE: 3.88% (META: 3%)  •  DÓLAR ABRE EN $20.01 (-0.53%)  •  CONSTRUCCIÓN EN OCTUBRE: -2.7% MENSUAL, +9.6% ANUAL",
+  "lines": [
+    {
+      "say": "¿Esperabas créditos más baratos? Banxico acaba de decir que no habrá más recortes por ahora.",
+      "cap": "¿Esperabas créditos más baratos? Banxico dice: no más recortes por ahora",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "Banxico: *no más recortes* por ahora",
+        "tag": "HOY · 21 DIC",
+        "text": "Las 3 noticias de tu lana hoy",
+        "img": [
+          "classical-building",
+          "credit-card"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: la gobernadora de Banxico dijo que queda descartado algún recorte a la tasa. ¿La razón? La inflación subió a tres punto ochenta y ocho por ciento en noviembre.",
+      "cap": "Banxico descarta recortar la tasa: la inflación subió a 3.88% en noviembre",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "BANXICO NO RECORTA MÁS",
+        "subtitle": "Entrevista a la gobernadora",
+        "counter": {
+          "label": "inflación anual en noviembre",
+          "suffix": "%",
+          "from": 0,
+          "to": 3.88,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Meta de Banxico: 3%",
+            "color": "panel"
+          }
+        ],
+        "source": "El Financiero (21 dic)",
+        "img": [
+          "chart-increasing",
+          "shopping-cart",
+          "classical-building"
+        ]
+      }
+    },
+    {
+      "say": "La idea es dejar la tasa donde está por un tiempo prolongado. Si piensas pedir un crédito, no cuentes con que se abarate pronto.",
+      "cap": "La tasa se queda donde está por un tiempo. Créditos: no esperes que bajen",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "LEJOS DE LA META",
+        "subtitle": "Inflación de noviembre",
+        "a": {
+          "label": "INFLACIÓN",
+          "value": "3.88%"
+        },
+        "b": {
+          "label": "META",
+          "value": "3%"
+        },
+        "pill": {
+          "text": "Tasa sin cambio por un tiempo",
+          "color": "yel"
+        },
+        "source": "El Financiero (21 dic)",
+        "img": [
+          "house",
+          "credit-card",
+          "hourglass-not-done"
+        ]
+      }
+    },
+    {
+      "say": "Tip: si ya te cayó el aguinaldo, antes de gastarlo revisa tus deudas y paga primero la que tenga la tasa más alta. ¿A ti ya te pagaron?",
+      "cap": "Tip: con el aguinaldo, paga primero la deuda con la tasa más alta",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "theme": "tip",
+        "title": "TIP: ORDENA TUS DEUDAS",
+        "subtitle": "Antes de gastar el aguinaldo",
+        "a": {
+          "label": "PRIMERO",
+          "value": "Tasa alta"
+        },
+        "b": {
+          "label": "DESPUÉS",
+          "value": "Tasa baja"
+        },
+        "pill": {
+          "text": "Así pagas menos intereses",
+          "color": "yel"
+        },
+        "source": "Recomendación educativa",
+        "img": [
+          "wrapped-gift",
+          "money-bag",
+          "balance-scale"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el peso arrancó la semana ganando. El dólar abrió en veinte con cero uno, medio punto abajo del cierre del viernes.",
+      "cap": "El peso arranca ganando: el dólar abrió en $20.01 (-0.53%)",
+      "mood": "contento",
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL PESO ABRE GANANDO",
+        "subtitle": "Apertura del lunes 21 de diciembre",
+        "counter": {
+          "label": "1 dólar = (viernes: $20.12)",
+          "prefix": "$",
+          "from": 20.12,
+          "to": 20.01,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "-0.53% vs. el viernes",
+            "color": "green"
+          }
+        ],
+        "source": "Infobae con datos de Dow Jones (21 dic)",
+        "img": [
+          "dollar-banknote",
+          "sunrise",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "Ojo: en ventanilla te lo venden más caro, entre veinte cincuenta y nueve y veinte sesenta y cuatro. Cien dólares ahí son más de dos mil cincuenta pesos.",
+      "cap": "En ventanilla, de $20.59 a $20.64: 100 dólares son de $2,059 a $2,064",
+      "mood": "explicando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "compare",
+        "title": "100 DÓLARES EN VENTANILLA",
+        "subtitle": "Venta del lunes",
+        "a": {
+          "label": "DESDE",
+          "value": "$2,059"
+        },
+        "b": {
+          "label": "HASTA",
+          "value": "$2,064"
+        },
+        "pill": {
+          "text": "Venta: $20.59 a $20.64",
+          "color": "yel"
+        },
+        "source": "Tribuna (21 dic)",
+        "img": [
+          "currency-exchange",
+          "luggage",
+          "airplane"
+        ]
+      }
+    },
+    {
+      "say": "Tres: las constructoras produjeron dos punto siete por ciento menos que en septiembre… pero nueve punto seis por ciento más que hace un año.",
+      "cap": "Construcción en octubre: -2.7% vs. septiembre, pero +9.6% en un año",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "LA CONSTRUCCIÓN CRECE",
+        "subtitle": "Producción de octubre contra hace un año",
+        "counter": {
+          "label": "constructoras, anual",
+          "prefix": "+",
+          "suffix": "%",
+          "from": 0,
+          "to": 9.6,
+          "decimals": 1,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Vs. septiembre: -2.7%",
+            "color": "red"
+          }
+        ],
+        "source": "La Razón con datos del Inegi (21 dic)",
+        "img": [
+          "building-construction",
+          "construction-worker",
+          "brick"
+        ]
+      }
+    },
+    {
+      "say": "Y lo bueno para el bolsillo: el salario real de los obreros de la construcción subió tres punto tres por ciento en un año.",
+      "cap": "Salario real de obreros de la construcción: +3.3% en un año",
+      "mood": "contento",
+      "scene": {
+        "type": "hbars",
+        "title": "¿CUÁNTO SUBIÓ EL SALARIO?",
+        "subtitle": "Remuneración real, octubre vs. hace un año",
+        "items": [
+          {
+            "label": "Obreros",
+            "value": 3.3,
+            "text": "+3.3%"
+          },
+          {
+            "label": "Promedio",
+            "value": 2.3,
+            "text": "+2.3%"
+          },
+          {
+            "label": "Administrativos",
+            "value": 1.1,
+            "text": "+1.1%"
+          }
+        ],
+        "source": "La Razón con datos del Inegi (21 dic)",
+        "img": [
+          "money-with-wings",
+          "hammer-and-wrench",
+          "receipt"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
