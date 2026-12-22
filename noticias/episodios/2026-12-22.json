@@ -1,0 +1,266 @@
+{
+  "date_label": "MAR 22 DIC",
+  "ticker": "ESCASEZ DE GASOLINA EN 9 ESTADOS  •  PEMEX: RETRASOS PUNTUALES, SIN RIESGO DE DESABASTO  •  DÓLAR CIERRA EN $19.93: MEJOR DÍA DEL PESO DESDE EL 4 DE NOVIEMBRE  •  WALL STREET: 4 SESIONES AL ALZA",
+  "lines": [
+    {
+      "say": "Antes de salir a carretera en Navidad, mira esto: hay escasez de gasolina en nueve estados.",
+      "cap": "Antes de salir a carretera, mira esto: escasez de gasolina en 9 estados",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "Falta *gasolina* en *9 estados*",
+        "tag": "HOY · 22 DIC",
+        "text": "Las 3 noticias de tu lana hoy",
+        "img": [
+          "fuel-pump",
+          "motorway"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: hay gasolineras sin Magna hasta por cuatro días, y otras reciben solo la mitad de lo que piden. Pasa en Jalisco, Guanajuato, Puebla y otros estados.",
+      "cap": "Gasolineras sin Magna hasta 4 días; otras reciben la mitad de lo que piden",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "ESCASEZ DE GASOLINA",
+        "subtitle": "Reportes de gasolineros, 21 de diciembre",
+        "counter": {
+          "label": "estados con problemas de suministro",
+          "from": 0,
+          "to": 9,
+          "decimals": 0,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Sin Magna hasta 4 días",
+            "color": "red"
+          },
+          {
+            "text": "Algunas reciben la mitad",
+            "color": "panel"
+          }
+        ],
+        "source": "El Financiero (21 dic)",
+        "img": [
+          "oncoming-automobile",
+          "world-map",
+          "warning"
+        ]
+      }
+    },
+    {
+      "say": "Pemex dice que sí hay gasolina suficiente y que no hay riesgo de desabasto: habla de retrasos puntuales por mantenimiento y clima.",
+      "cap": "Pemex: hay gasolina suficiente; los retrasos son por mantenimiento y clima",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "¿QUÉ DICE PEMEX?",
+        "subtitle": "Postura oficial",
+        "a": {
+          "label": "DESABASTO",
+          "value": "No hay riesgo"
+        },
+        "b": {
+          "label": "RETRASOS",
+          "value": "Puntuales"
+        },
+        "pill": {
+          "text": "Mantenimiento y puertos cerrados",
+          "color": "yel"
+        },
+        "source": "El Financiero con información de Pemex (21 dic)",
+        "img": [
+          "oil-drum",
+          "ship",
+          "cloud-with-rain"
+        ]
+      }
+    },
+    {
+      "say": "Tip: no viajes en reserva; carga antes de salir. Con el tope, la Magna debe estar abajo de veinticuatro pesos. ¿Tú vas a viajar?",
+      "cap": "Tip: carga antes de salir. Magna con tope abajo de $24. ¿Vas a viajar?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: NO VIAJES EN RESERVA",
+        "subtitle": "Con el precio tope de la Magna",
+        "counter": {
+          "label": "40 litros de Magna, menos de",
+          "prefix": "$",
+          "from": 0,
+          "to": 960,
+          "decimals": 0,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "Tope: abajo de $24 por litro",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de El Financiero (21 dic)",
+        "img": [
+          "luggage",
+          "abacus",
+          "alarm-clock"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el peso tuvo su mejor día desde el cuatro de noviembre. El dólar cerró en diecinueve noventa y tres.",
+      "cap": "El peso tuvo su mejor día desde el 4 de nov.: el dólar cerró en $19.93",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL DÓLAR BAJA DE $20",
+        "subtitle": "Cierre del lunes 21 de diciembre",
+        "counter": {
+          "label": "1 dólar = (arrancó la semana en ~$20.10)",
+          "prefix": "$",
+          "from": 20.1,
+          "to": 19.93,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Peso: +1% en el día",
+            "color": "green"
+          }
+        ],
+        "source": "Expansión con datos de Banxico (21 dic)",
+        "img": [
+          "dollar-banknote",
+          "chart-decreasing",
+          "money-bag"
+        ]
+      }
+    },
+    {
+      "say": "El tipo de cambio oficial bajó de veinte con nueve a diecinueve noventa y cuatro. Si pagas algo en dólares, hoy te sale más barato.",
+      "cap": "Tipo de cambio oficial: de $20.0927 a $19.9452",
+      "mood": "contento",
+      "scene": {
+        "type": "compare",
+        "title": "TIPO DE CAMBIO OFICIAL",
+        "subtitle": "FIX de Banxico",
+        "a": {
+          "label": "VIERNES",
+          "value": "$20.0927"
+        },
+        "b": {
+          "label": "LUNES",
+          "value": "$19.9452"
+        },
+        "pill": {
+          "text": "Bajó 14.75 centavos",
+          "color": "green"
+        },
+        "source": "Tribuna y UnoTV con datos de Banxico (20 y 22 dic)",
+        "img": [
+          "currency-exchange",
+          "credit-card",
+          "shopping-bags"
+        ]
+      }
+    },
+    {
+      "say": "Tres: Wall Street sumó cuatro días al alza. El S&P quinientos subió cero punto sesenta y cinco por ciento; la Bolsa Mexicana bajó.",
+      "cap": "Wall Street suma 4 días al alza; la Bolsa Mexicana bajó 0.27%",
+      "mood": "pensando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "4 DÍAS AL ALZA EN EU",
+        "subtitle": "Cierre del lunes 21 de diciembre",
+        "counter": {
+          "label": "S&P 500 en el día",
+          "prefix": "+",
+          "suffix": "%",
+          "from": 0,
+          "to": 0.65,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Bolsa Mexicana: -0.27%",
+            "color": "red"
+          }
+        ],
+        "source": "Expansión (21 dic)",
+        "img": [
+          "chart-increasing",
+          "office-building",
+          "statue-of-liberty"
+        ]
+      }
+    },
+    {
+      "say": "Y mañana Estados Unidos publica un dato de inflación que suele mover al dólar. Ojo ahí.",
+      "cap": "Dow +0.45% y Nasdaq +0.52%. Mañana sale un dato de inflación de EU",
+      "mood": "explicando",
+      "scene": {
+        "type": "hbars",
+        "title": "WALL STREET AL CIERRE",
+        "subtitle": "Lunes 21 de diciembre",
+        "items": [
+          {
+            "label": "S&P 500",
+            "value": 0.65,
+            "text": "+0.65%"
+          },
+          {
+            "label": "Nasdaq",
+            "value": 0.52,
+            "text": "+0.52%"
+          },
+          {
+            "label": "Dow Jones",
+            "value": 0.45,
+            "text": "+0.45%"
+          }
+        ],
+        "source": "Expansión (21 dic)",
+        "img": [
+          "laptop",
+          "calendar",
+          "magnifying-glass-tilted-left"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
