@@ -1,0 +1,139 @@
+{
+  "date_label": "MIÉ 23 DIC",
+  "ticker": "INFLACIÓN 1A QUINCENA DE DICIEMBRE: 4.68% ANUAL (INEGI)  •  JITOMATE: +58.20% EN LA QUINCENA  •  DÓLAR CIERRA EN $19.96 Y ABRE CERCA DE $20  •  DESABASTO DE MAGNA EN AL MENOS 10 ESTADOS",
+  "lines": [
+    {
+      "say": "Cuatro punto sesenta y ocho: así se disparó la inflación, y el jitomate subió cincuenta y ocho por ciento.",
+      "cap": "4.68%: así se disparó la inflación, y el jitomate subió 58%",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "La inflación *se disparó*",
+        "tag": "HOY · 23 DIC",
+        "counter": {"label": "inflación anual (noviembre: 3.88%)", "suffix": "%", "from": 3.88, "to": 4.68, "decimals": 2, "color": "red"},
+        "text": "Las 3 noticias de tu lana hoy",
+        "img": ["shopping-cart", "tomato"]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {"type": "intro"}
+    },
+    {
+      "say": "Uno: la inflación saltó a cuatro punto sesenta y ocho por ciento en la primera quincena de diciembre. En noviembre estaba en tres punto ochenta y ocho.",
+      "cap": "Inflación: 4.68% en la 1a quincena de diciembre (noviembre: 3.88%)",
+      "mood": "preocupado",
+      "react": {"text": "¡Uff!", "icon": "face-screaming-in-fear"},
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "SE DISPARA LA INFLACIÓN",
+        "subtitle": "Primera quincena de diciembre",
+        "counter": {"label": "inflación anual (noviembre: 3.88%)", "suffix": "%", "from": 3.88, "to": 4.68, "decimals": 2, "color": "red"},
+        "pills": [{"text": "Meta de Banxico: 3%", "color": "panel"}, {"text": "En 15 días: +1.02%", "color": "red"}],
+        "source": "La Razón con datos del Inegi (23 dic)",
+        "img": ["chart-increasing", "receipt", "money-with-wings"]
+      }
+    },
+    {
+      "say": "Lo que más subió en quince días: el jitomate, cincuenta y ocho por ciento; los boletos de avión, veinticuatro; y la calabaza, veinticuatro también.",
+      "cap": "En 15 días: jitomate +58.2%, avión +24.5%, calabaza +24.3%",
+      "mood": "pensando",
+      "scene": {
+        "type": "hbars",
+        "title": "LO QUE MÁS SUBIÓ",
+        "subtitle": "Variación en la quincena",
+        "items": [
+          {"label": "Jitomate", "value": 58.2, "text": "+58.20%"},
+          {"label": "Transporte aéreo", "value": 24.49, "text": "+24.49%"},
+          {"label": "Calabaza", "value": 24.33, "text": "+24.33%"}
+        ],
+        "source": "N+ con datos del Inegi (23 dic)",
+        "img": ["tomato", "airplane", "leafy-green"]
+      }
+    },
+    {
+      "say": "Tip: en el súper, compara y sustituye. El jitomate subió cincuenta y ocho por ciento, pero el tomate verde bajó tres. ¿Tú ya sentiste el golpe en tu cena?",
+      "cap": "Tip: compara y sustituye. ¿Ya sentiste el golpe en tu cena de Navidad?",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "theme": "tip",
+        "title": "TIP: COMPARA Y SUSTITUYE",
+        "subtitle": "Variación en la quincena",
+        "a": {"label": "JITOMATE", "value": "+58.2%"},
+        "b": {"label": "TOMATE VERDE", "value": "-3.1%"},
+        "pill": {"text": "Revisa precios antes de comprar", "color": "yel"},
+        "source": "N+ con datos del Inegi (23 dic)",
+        "img": ["basket", "magnifying-glass-tilted-left", "pot-of-food"]
+      }
+    },
+    {
+      "say": "Dos: el dólar volvió a rozar los veinte. Cerró ayer en diecinueve noventa y seis y hoy abrió cerca de veinte.",
+      "cap": "El dólar vuelve a rozar los $20: cerró en $19.96 y abrió cerca de $20",
+      "mood": "pensando",
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL DÓLAR ROZA LOS $20",
+        "subtitle": "Cierre del martes 22 de diciembre",
+        "counter": {"label": "1 dólar = (lunes: $19.93)", "prefix": "$", "from": 19.93, "to": 19.96, "decimals": 2, "color": "red"},
+        "pills": [{"text": "Hoy abrió cerca de $20", "color": "panel"}, {"text": "+0.18%", "color": "red"}],
+        "source": "Infobae con datos de Dow Jones (23 dic)",
+        "img": ["dollar-banknote", "currency-exchange", "chart-increasing"]
+      }
+    },
+    {
+      "say": "¿Por qué? El mercado ve ochenta y dos punto siete por ciento de probabilidad de que suban las tasas en Estados Unidos en enero. Eso fortalece al dólar.",
+      "cap": "82.7% de probabilidad de que EU suba tasas en enero: eso fortalece al dólar",
+      "mood": "explicando",
+      "react": {"text": "¡Ojo!", "icon": "eyes"},
+      "scene": {
+        "type": "compare",
+        "title": "¿POR QUÉ SUBE?",
+        "subtitle": "Lo que mira el mercado",
+        "a": {"label": "ÍNDICE DÓLAR", "value": "106.3"},
+        "b": {"label": "ALZA EN ENERO", "value": "82.7%"},
+        "pill": {"text": "Probabilidad de alza en EU", "color": "yel"},
+        "source": "El Imparcial (23 dic)",
+        "img": ["classical-building", "globe-showing-americas", "calendar"]
+      }
+    },
+    {
+      "say": "Tres: el desabasto de Magna ya llega a por lo menos diez estados. Hay pedidos de treinta mil litros que llegan con solo diez mil.",
+      "cap": "Desabasto de Magna en al menos 10 estados; retrasos de hasta una semana",
+      "mood": "preocupado",
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "YA SON 10 ESTADOS",
+        "subtitle": "Desabasto de gasolina Magna",
+        "counter": {"label": "estados con desabasto (ayer: 9)", "from": 9, "to": 10, "decimals": 0, "color": "red"},
+        "pills": [{"text": "Retrasos: hasta 1 semana", "color": "red"}],
+        "source": "Luces del Siglo con información de Reforma (22 dic)",
+        "img": ["fuel-pump", "articulated-lorry", "world-map"]
+      }
+    },
+    {
+      "say": "Pemex insiste en que hay inventario suficiente. Si vas a carretera, carga desde antes y no esperes al último día.",
+      "cap": "Pemex dice que hay inventario suficiente. Si viajas, carga desde antes",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "PIDEN 30 MIL, LLEGAN 10 MIL",
+        "subtitle": "Litros por pedido en algunas gasolineras",
+        "a": {"label": "PEDIDO", "value": "30,000 L"},
+        "b": {"label": "LLEGAN", "value": "10,000 L"},
+        "pill": {"text": "Un tercio de lo pedido", "color": "red"},
+        "source": "Luces del Siglo con información de Reforma (22 dic)",
+        "img": ["oil-drum", "oncoming-automobile", "hourglass-not-done"]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {"type": "outro", "title": "SÍGUEME", "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"}
+    }
+  ]
+}
