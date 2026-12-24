@@ -1,0 +1,274 @@
+{
+  "date_label": "JUE 24 DIC",
+  "ticker": "IEPS 2027: MAGNA DE $6.70 A $6.96 POR LITRO (+3.87%)  •  DIÉSEL +28.49 CENTAVOS  •  DÓLAR CIERRA EN $19.87 (BANXICO)  •  REFRESCO CON AZÚCAR: DE $3.08 A $3.20 POR LITRO",
+  "lines": [
+    {
+      "say": "Desde el uno de enero vas a pagar más impuesto por cada litro de gasolina… y de refresco.",
+      "cap": "Desde el 1 de enero pagas más impuesto por litro de gasolina… y de refresco",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "Sube el *impuesto a la gasolina*",
+        "tag": "HOY · 24 DIC",
+        "counter": {
+          "label": "impuesto por litro de Magna (2026: $6.70)",
+          "prefix": "$",
+          "from": 6.7,
+          "to": 6.96,
+          "decimals": 2,
+          "color": "red"
+        },
+        "text": "Las 3 noticias de tu lana hoy",
+        "img": [
+          "fuel-pump",
+          "cup-with-straw"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: Hacienda actualizó el impuesto a la gasolina para dos mil veintisiete. La Magna pasa de seis setenta a seis noventa y seis por litro: casi veintiséis centavos más.",
+      "cap": "Impuesto 2027: la Magna pasa de $6.70 a $6.96 por litro",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "SUBE EL IMPUESTO EN 2027",
+        "subtitle": "IEPS a la gasolina Magna",
+        "counter": {
+          "label": "por litro (2026: $6.70)",
+          "prefix": "$",
+          "from": 6.7,
+          "to": 6.96,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Actualización: +3.87%",
+            "color": "red"
+          },
+          {
+            "text": "Desde el 1 de enero",
+            "color": "panel"
+          }
+        ],
+        "source": "Infobae con datos de Hacienda (23 dic)",
+        "img": [
+          "classical-building",
+          "receipt",
+          "oncoming-automobile"
+        ]
+      }
+    },
+    {
+      "say": "El diésel sube veintiocho centavos y la Premium veintidós. Ojo: eso no quiere decir que suba igual en la bomba; la Magna tiene tope de veinticuatro pesos hasta febrero.",
+      "cap": "Diésel +28 centavos, Premium +22. La Magna sigue con tope de $24 a febrero",
+      "mood": "pensando",
+      "scene": {
+        "type": "hbars",
+        "title": "¿CUÁNTO SUBE POR LITRO?",
+        "subtitle": "Impuesto 2027 contra 2026",
+        "items": [
+          {
+            "label": "Diésel",
+            "value": 28.49,
+            "text": "+$0.2849"
+          },
+          {
+            "label": "Magna",
+            "value": 25.92,
+            "text": "+$0.2592"
+          },
+          {
+            "label": "Premium",
+            "value": 21.89,
+            "text": "+$0.2189"
+          }
+        ],
+        "source": "Infobae con datos de Hacienda (23 dic)",
+        "img": [
+          "articulated-lorry",
+          "oil-drum",
+          "chart-increasing"
+        ]
+      }
+    },
+    {
+      "say": "Tip: haz cuentas. En un tanque de cuarenta litros de Magna, el impuesto sube diez pesos con treinta y siete. ¿Tú cuánto cargas a la semana?",
+      "cap": "Tip: en 40 litros de Magna, el impuesto sube $10.37. ¿Cuánto cargas tú?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: HAZ CUENTAS",
+        "subtitle": "Tanque de 40 litros de Magna",
+        "counter": {
+          "label": "más impuesto por tanque",
+          "prefix": "$",
+          "from": 0,
+          "to": 10.37,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "40 litros × 25.92 centavos",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de Infobae (23 dic)",
+        "img": [
+          "abacus",
+          "motorway",
+          "memo"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el peso cerró ayer en modo navideño. Ganó cero punto treinta y seis por ciento y el dólar terminó en diecinueve ochenta y siete, según Banxico.",
+      "cap": "El peso ganó 0.36% ayer: el dólar cerró en $19.87, según Banxico",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL PESO GANA EN NAVIDAD",
+        "subtitle": "Cierre del miércoles 23 de diciembre",
+        "counter": {
+          "label": "1 dólar = (Banxico)",
+          "prefix": "$",
+          "from": 19.94,
+          "to": 19.87,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Peso: +0.36%",
+            "color": "green"
+          }
+        ],
+        "source": "El Financiero con datos de Banxico (23 dic)",
+        "img": [
+          "dollar-banknote",
+          "christmas-tree",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "Hoy en Nochebuena amanece en diecinueve noventa y siete. ¿Te mandaron dólares de allá? Compara antes de cambiarlos.",
+      "cap": "Hoy en Nochebuena amanece en $19.97. ¿Te mandaron dólares? Compara",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "AYER VS. HOY",
+        "subtitle": "Precio del dólar",
+        "a": {
+          "label": "CIERRE (BANXICO)",
+          "value": "$19.87"
+        },
+        "b": {
+          "label": "HOY, APERTURA",
+          "value": "$19.97"
+        },
+        "pill": {
+          "text": "Compara antes de cambiar",
+          "color": "yel"
+        },
+        "source": "El Financiero (23 dic) e Infobae con datos de Dow Jones (24 dic)",
+        "img": [
+          "currency-exchange",
+          "mobile-phone",
+          "wrapped-gift"
+        ]
+      }
+    },
+    {
+      "say": "Tres: también sube el impuesto al refresco con azúcar: de tres pesos con ocho a tres pesos con veinte por litro.",
+      "cap": "Refresco con azúcar: el impuesto pasa de $3.08 a $3.20 por litro",
+      "mood": "preocupado",
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "Y SUBE EL DEL REFRESCO",
+        "subtitle": "Impuesto por litro en 2027",
+        "counter": {
+          "label": "refresco con azúcar (2026: $3.08)",
+          "prefix": "$",
+          "from": 3.08,
+          "to": 3.2,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Con edulcorante: $1.558",
+            "color": "panel"
+          }
+        ],
+        "source": "Infobae con datos de Hacienda (23 dic)",
+        "img": [
+          "cup-with-straw",
+          "bottle-with-popping-cork",
+          "shopping-cart"
+        ]
+      }
+    },
+    {
+      "say": "Y el de cigarros pasa de ochenta y cinco a noventa y dos centavos por cigarro: una cajetilla de veinte paga un peso con treinta y seis más.",
+      "cap": "Cigarros: de $0.85 a $0.92 de impuesto cada uno; cajetilla de 20: +$1.36",
+      "mood": "explicando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "compare",
+        "title": "IMPUESTO POR CIGARRO",
+        "subtitle": "2026 contra 2027",
+        "a": {
+          "label": "2026",
+          "value": "$0.8516"
+        },
+        "b": {
+          "label": "2027",
+          "value": "$0.9197"
+        },
+        "pill": {
+          "text": "Cajetilla de 20: +$1.36",
+          "color": "red"
+        },
+        "source": "Infobae con datos de Hacienda (23 dic)",
+        "img": [
+          "cigarette",
+          "calendar",
+          "money-with-wings"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
