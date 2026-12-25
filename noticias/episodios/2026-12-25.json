@@ -1,0 +1,268 @@
+{
+  "date_label": "VIE 25 DIC",
+  "ticker": "MÁS DEL 15% DE LAS GASOLINERAS VENDE MAGNA ARRIBA DE $24  •  PROMEDIO MAGNA: $23.73  •  DÓLAR CIERRA EN $19.84 (+0.17% PESO)  •  DOW JONES +0.86%  •  S&P 500 +0.71%  •  BMV +0.07%",
+  "lines": [
+    {
+      "say": "El dólar volvió a bajar… pero la gasolina arriba de veinticuatro pesos ya está en casi el doble de gasolineras.",
+      "cap": "El dólar bajó… pero casi el doble de gasolineras vende Magna sobre $24",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "El dólar baja, *la gasolina no*",
+        "tag": "HOY · 25 DIC",
+        "counter": {
+          "label": "gasolineras con Magna arriba de $24 (junio: 8%)",
+          "suffix": "%",
+          "from": 8,
+          "to": 15,
+          "decimals": 0,
+          "color": "red"
+        },
+        "img": [
+          "fuel-pump",
+          "money-bag"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: más del quince por ciento de las gasolineras ya vende la Magna arriba de veinticuatro pesos. En junio eran poco más del ocho por ciento.",
+      "cap": "Más del 15% de las gasolineras vende Magna arriba de $24. En junio, 8%",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "MAGNA ARRIBA DE $24",
+        "subtitle": "Gasolineras que pasan el tope",
+        "counter": {
+          "label": "más del 15% de estaciones (junio: 8%)",
+          "suffix": "%",
+          "from": 8,
+          "to": 15,
+          "decimals": 0,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Cumplimiento: 84%",
+            "color": "red"
+          }
+        ],
+        "source": "El Financiero (24 dic)",
+        "img": [
+          "oncoming-automobile",
+          "chart-increasing",
+          "warning"
+        ]
+      }
+    },
+    {
+      "say": "El promedio nacional va en veintitrés setenta y tres, pero en Quintana Roo y Baja California Sur ya llega a veinticinco.",
+      "cap": "Promedio: $23.73. En Quintana Roo y Baja California Sur llega a $25",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "¿CUÁNTO CUESTA?",
+        "subtitle": "Litro de Magna",
+        "a": {
+          "label": "PROMEDIO NACIONAL",
+          "value": "$23.73"
+        },
+        "b": {
+          "label": "Q. ROO Y BCS",
+          "value": "Hasta $25"
+        },
+        "pill": {
+          "text": "Dato al 21 de diciembre",
+          "color": "panel"
+        },
+        "source": "El Financiero (24 dic)",
+        "img": [
+          "beach-with-umbrella",
+          "desert",
+          "receipt"
+        ]
+      }
+    },
+    {
+      "say": "Tip: compara antes de cargar. Un tanque de cuarenta litros a veinticinco pesos cuesta cincuenta pesos con ochenta más que al promedio.",
+      "cap": "Tip: 40 litros a $25 cuestan $50.80 más que al promedio. Compara antes",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: COMPARA PRECIOS",
+        "subtitle": "Tanque de 40 litros",
+        "counter": {
+          "label": "de diferencia por tanque",
+          "prefix": "$",
+          "from": 0,
+          "to": 50.8,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "40 × ($25 − $23.73)",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de El Financiero (24 dic)",
+        "img": [
+          "abacus",
+          "motorway",
+          "magnifying-glass-tilted-left"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el peso cerró la Nochebuena ganando cero punto diecisiete por ciento. El dólar terminó en diecinueve ochenta y cuatro, su mejor cierre desde el catorce de diciembre.",
+      "cap": "El peso ganó 0.17%: el dólar cerró en $19.84, mejor cierre desde el 14 dic",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL PESO CIERRA FUERTE",
+        "subtitle": "Cierre del jueves 24 de diciembre",
+        "counter": {
+          "label": "1 dólar =",
+          "prefix": "$",
+          "from": 19.87,
+          "to": 19.84,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Peso: +0.17%",
+            "color": "green"
+          }
+        ],
+        "source": "En Blanco y Negro con análisis de Monex (24 dic)",
+        "img": [
+          "dollar-banknote",
+          "christmas-tree",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "En la semana el dólar cayó uno punto treinta y cinco por ciento, y hoy amanece en diecinueve ochenta y cinco. ¿Te llegaron dólares de regalo?",
+      "cap": "En la semana, dólar -1.35%. Hoy amanece en $19.85. ¿Te llegaron dólares?",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "SEMANA VS. HOY",
+        "subtitle": "Precio del dólar",
+        "a": {
+          "label": "EN LA SEMANA",
+          "value": "-1.35%"
+        },
+        "b": {
+          "label": "HOY, APERTURA",
+          "value": "$19.85"
+        },
+        "pill": {
+          "text": "Hoy no abren bancos",
+          "color": "yel"
+        },
+        "source": "Infobae con datos de Dow Jones (25 dic)",
+        "img": [
+          "currency-exchange",
+          "wrapped-gift",
+          "mobile-phone"
+        ]
+      }
+    },
+    {
+      "say": "Tres: Wall Street cerró la Nochebuena en verde. El Dow Jones subió cero punto ochenta y seis por ciento y el S&P quinientos, cero punto setenta y uno.",
+      "cap": "Wall Street en verde en Nochebuena: Dow Jones +0.86% y S&P 500 +0.71%",
+      "mood": "celebrando",
+      "scene": {
+        "type": "hbars",
+        "badge": 3,
+        "title": "WALL STREET EN VERDE",
+        "subtitle": "Wall Street, jueves 24 de diciembre",
+        "items": [
+          {
+            "label": "Dow Jones",
+            "value": 0.86,
+            "text": "+0.86%"
+          },
+          {
+            "label": "S&P 500",
+            "value": 0.71,
+            "text": "+0.71%"
+          },
+          {
+            "label": "Nasdaq",
+            "value": 0.5,
+            "text": "+0.50%"
+          }
+        ],
+        "source": "En Blanco y Negro (24 dic)",
+        "img": [
+          "statue-of-liberty",
+          "chart-increasing",
+          "bell"
+        ]
+      }
+    },
+    {
+      "say": "Y la Bolsa Mexicana apenas subió cero punto cero siete por ciento. Hoy todos los mercados descansan por Navidad.",
+      "cap": "La Bolsa Mexicana subió 0.07%, a 70,821 puntos. Hoy descansa por Navidad",
+      "mood": "explicando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "stat",
+        "title": "BOLSA MEXICANA",
+        "subtitle": "Cierre del 24 de diciembre",
+        "counter": {
+          "label": "puntos del IPC",
+          "from": 0,
+          "to": 70820.65,
+          "decimals": 0,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Hoy: mercados cerrados",
+            "color": "panel"
+          }
+        ],
+        "source": "En Blanco y Negro (24 dic)",
+        "img": [
+          "classical-building",
+          "santa-claus",
+          "calendar"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
