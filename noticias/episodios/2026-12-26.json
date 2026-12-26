@@ -1,0 +1,269 @@
+{
+  "date_label": "SÁB 26 DIC",
+  "ticker": "SALARIO MÍNIMO 2027: DE $315.04 A $348.12 DIARIOS (+10.5%)  •  FRONTERA NORTE: $462.91 (+5%)  •  DÓLAR CIERRA NAVIDAD EN $19.84  •  INFLACIÓN: 4.68%  •  JITOMATE +58.20% EN LA QUINCENA",
+  "lines": [
+    {
+      "say": "Tu salario mínimo sube en enero… pero la tercera noticia tiene un detalle.",
+      "cap": "El salario mínimo sube en enero… pero la tercera noticia tiene un detalle",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "Sube el *salario mínimo*… *pero ojo*",
+        "tag": "HOY · 26 DIC",
+        "counter": {
+          "label": "salario mínimo diario (2026: $315.04)",
+          "prefix": "$",
+          "from": 315.04,
+          "to": 348.12,
+          "decimals": 2,
+          "color": "green"
+        },
+        "img": [
+          "man-construction-worker",
+          "calendar"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: desde el uno de enero el salario mínimo sube diez punto cinco por ciento: de trescientos quince a trescientos cuarenta y ocho pesos al día.",
+      "cap": "Desde el 1 de enero el mínimo sube 10.5%: de $315.04 a $348.12 al día",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "SUBE EL MÍNIMO",
+        "subtitle": "Salario mínimo general, por día",
+        "counter": {
+          "label": "desde el 1 de enero (2026: $315.04)",
+          "prefix": "$",
+          "from": 315.04,
+          "to": 348.12,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Aumento: +10.5%",
+            "color": "green"
+          }
+        ],
+        "source": "Maya Comunicación con datos de Conasami y DOF (25 dic)",
+        "img": [
+          "briefcase",
+          "money-bag",
+          "chart-increasing"
+        ]
+      }
+    },
+    {
+      "say": "En la frontera norte sube cinco por ciento y queda en cuatrocientos sesenta y dos pesos con noventa y uno.",
+      "cap": "Frontera norte: sube 5% y queda en $462.91 al día",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "¿CUÁNTO GANAS AL DÍA?",
+        "subtitle": "Salario mínimo 2027",
+        "a": {
+          "label": "GENERAL",
+          "value": "$348.12"
+        },
+        "b": {
+          "label": "FRONTERA NORTE",
+          "value": "$462.91"
+        },
+        "pill": {
+          "text": "Frontera: +5%",
+          "color": "panel"
+        },
+        "source": "Maya Comunicación con datos de Conasami y DOF (25 dic)",
+        "img": [
+          "world-map",
+          "factory",
+          "receipt"
+        ]
+      }
+    },
+    {
+      "say": "Tip: saca la cuenta. Son treinta y tres pesos más al día; en treinta días, casi mil pesos. ¿Ya pensaste a qué los vas a destinar?",
+      "cap": "Tip: $33.08 más al día; en 30 días, $992.40. ¿A qué los vas a destinar?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: SACA LA CUENTA",
+        "subtitle": "Diferencia en 30 días",
+        "counter": {
+          "label": "más con el mínimo general",
+          "prefix": "$",
+          "from": 0,
+          "to": 992.4,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "30 × $33.08",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de Conasami (25 dic)",
+        "img": [
+          "abacus",
+          "memo",
+          "coin"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el dólar cerró Navidad en diecinueve ochenta y cuatro. Lleva tres días a la baja y en la semana cayó uno punto treinta y siete por ciento.",
+      "cap": "El dólar cerró Navidad en $19.84: tres días a la baja y -1.37% en la semana",
+      "mood": "celebrando",
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL DÓLAR SIGUE BAJANDO",
+        "subtitle": "Cierre del viernes 25 de diciembre",
+        "counter": {
+          "label": "1 dólar = (24 dic: $19.85)",
+          "prefix": "$",
+          "from": 19.85,
+          "to": 19.84,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Semana: -1.37%",
+            "color": "green"
+          }
+        ],
+        "source": "Infobae con datos de Dow Jones (25 dic)",
+        "img": [
+          "dollar-banknote",
+          "chart-decreasing",
+          "christmas-tree"
+        ]
+      }
+    },
+    {
+      "say": "Hoy sábado no hay mercado, así que ese precio sigue hasta el lunes. Si cobras en pesos, es buena noticia.",
+      "cap": "Hoy no hay mercado: ese precio sigue al lunes. Si cobras en pesos, es bueno",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "NOCHEBUENA VS. NAVIDAD",
+        "subtitle": "Precio del dólar al cierre",
+        "a": {
+          "label": "24 DE DICIEMBRE",
+          "value": "$19.85"
+        },
+        "b": {
+          "label": "25 DE DICIEMBRE",
+          "value": "$19.84"
+        },
+        "pill": {
+          "text": "Reabre el lunes",
+          "color": "yel"
+        },
+        "source": "Infobae con datos de Dow Jones (25 dic)",
+        "img": [
+          "currency-exchange",
+          "spiral-calendar",
+          "mobile-phone"
+        ]
+      }
+    },
+    {
+      "say": "Tres, el detalle: la inflación ya va en cuatro punto sesenta y ocho por ciento. Hace un año era de tres punto setenta y dos.",
+      "cap": "La inflación ya va en 4.68%. Hace un año, en la misma quincena, era 3.72%",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "OJO: SUBE LA INFLACIÓN",
+        "subtitle": "1ª quincena de diciembre, anual",
+        "counter": {
+          "label": "inflación anual (2025: 3.72%)",
+          "suffix": "%",
+          "from": 3.72,
+          "to": 4.68,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Meta de Banxico: 3%",
+            "color": "panel"
+          }
+        ],
+        "source": "Maya Comunicación con datos de Inegi (25 dic)",
+        "img": [
+          "shopping-cart",
+          "chart-increasing",
+          "warning"
+        ]
+      }
+    },
+    {
+      "say": "Y en el súper pega más: frutas y verduras subieron treinta y tres por ciento en un año, y el jitomate cincuenta y ocho en una quincena. ¿Cuánto te costó la cena?",
+      "cap": "Frutas y verduras: +33.48% en un año. Jitomate: +58.20% en una quincena",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "hbars",
+        "title": "LO QUE MÁS SUBIÓ",
+        "subtitle": "Jitomate: en la quincena · lo demás: anual",
+        "items": [
+          {
+            "label": "Jitomate",
+            "value": 58.2,
+            "text": "+58.20%"
+          },
+          {
+            "label": "Frutas y verduras",
+            "value": 33.48,
+            "text": "+33.48%"
+          },
+          {
+            "label": "Inflación general",
+            "value": 4.68,
+            "text": "+4.68%"
+          }
+        ],
+        "source": "Maya Comunicación con datos de Inegi (25 dic)",
+        "img": [
+          "tomato",
+          "leafy-green",
+          "basket"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
