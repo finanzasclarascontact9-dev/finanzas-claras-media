@@ -1,0 +1,263 @@
+{
+  "date_label": "DOM 27 DIC",
+  "ticker": "INFORMALIDAD LABORAL: 55.4% EN NOVIEMBRE  •  DESOCUPACIÓN: 2.8%  •  DÓLAR BANXICO 24 DIC: $19.8424  •  TASA BANXICO: 6.25%  •  DEUDA PÚBLICA: 56.4% DEL PIB  •  8 CALIFICADORAS MANTIENEN GRADO DE INVERSIÓN",
+  "lines": [
+    {
+      "say": "Más de cincuenta y cinco de cada cien personas que trabajan en México lo hacen en la informalidad.",
+      "cap": "Más de 55 de cada 100 personas que trabajan en México son informales",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "*55 de cada 100* trabajan en la *informalidad*",
+        "tag": "HOY · 27 DIC",
+        "counter": {
+          "label": "informalidad laboral (nov 2025: 54.8%)",
+          "suffix": "%",
+          "from": 54.8,
+          "to": 55.4,
+          "decimals": 1,
+          "color": "red"
+        },
+        "img": [
+          "man-construction-worker",
+          "briefcase"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: en noviembre la informalidad laboral llegó a cincuenta y cinco punto cuatro por ciento. Un año antes era de cincuenta y cuatro punto ocho.",
+      "cap": "Informalidad laboral en noviembre: 55.4%. Un año antes, 54.8%",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "SUBE LA INFORMALIDAD",
+        "subtitle": "Noviembre de 2026",
+        "counter": {
+          "label": "de quienes trabajan (nov 2025: 54.8%)",
+          "suffix": "%",
+          "from": 54.8,
+          "to": 55.4,
+          "decimals": 1,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Fuerza laboral: 62.8 millones",
+            "color": "panel"
+          }
+        ],
+        "source": "Factor Energético con datos de Inegi (26 dic)",
+        "img": [
+          "hammer",
+          "shopping-bags",
+          "chart-increasing"
+        ]
+      }
+    },
+    {
+      "say": "Y el desempleo pasó de dos punto siete a dos punto ocho por ciento. Hay trabajo, pero mucho sin seguro ni ahorro para el retiro.",
+      "cap": "El desempleo pasó de 2.7% a 2.8%. Mucho trabajo es sin seguro ni retiro",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "DESEMPLEO",
+        "subtitle": "Noviembre, un año contra otro",
+        "a": {
+          "label": "NOV 2025",
+          "value": "2.7%"
+        },
+        "b": {
+          "label": "NOV 2026",
+          "value": "2.8%"
+        },
+        "pill": {
+          "text": "Fuente: Inegi",
+          "color": "panel"
+        },
+        "source": "Factor Energético con datos de Inegi (26 dic)",
+        "img": [
+          "office-building",
+          "hospital",
+          "older-person"
+        ]
+      }
+    },
+    {
+      "say": "Tip: si trabajas por tu cuenta, nadie aparta por ti. Si ganas el mínimo, guarda el aumento de enero: treinta y tres pesos al día. ¿Tú ya apartas algo?",
+      "cap": "Tip: guarda el aumento del mínimo: $33.08 al día. ¿Tú ya apartas algo?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: APARTA TÚ MISMO",
+        "subtitle": "Aumento del salario mínimo en 2027",
+        "counter": {
+          "label": "por día ($348.12 − $315.04)",
+          "prefix": "$",
+          "from": 0,
+          "to": 33.08,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "En 30 días: $992.40",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de Conasami",
+        "img": [
+          "money-bag",
+          "memo",
+          "coin"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el peso aguantó toda la semana sin que el dólar pasara de veinte. Banxico lo dejó en diecinueve ochenta y cuatro en su último cierre.",
+      "cap": "El dólar no pasó de $20 en la semana. Banxico: $19.84 en su último cierre",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "DÓLAR BAJO $20",
+        "subtitle": "Cierre oficial del jueves 24 de diciembre",
+        "counter": {
+          "label": "1 dólar = (Banxico)",
+          "prefix": "$",
+          "from": 0,
+          "to": 19.8424,
+          "decimals": 4,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Toda la semana bajo $20",
+            "color": "green"
+          }
+        ],
+        "source": "La Razón con datos de Banxico (26 dic)",
+        "img": [
+          "dollar-banknote",
+          "chart-decreasing",
+          "bank"
+        ]
+      }
+    },
+    {
+      "say": "El mercado reabre mañana. La tasa de Banxico sigue en seis punto veinticinco por ciento y decide otra vez en febrero.",
+      "cap": "Mercado reabre el lunes. Tasa Banxico: 6.25%; decide otra vez en febrero",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "LO QUE SIGUE",
+        "subtitle": "Banco de México",
+        "a": {
+          "label": "TASA ACTUAL",
+          "value": "6.25%"
+        },
+        "b": {
+          "label": "PRÓXIMA DECISIÓN",
+          "value": "Febrero"
+        },
+        "pill": {
+          "text": "Mercado reabre el lunes",
+          "color": "yel"
+        },
+        "source": "La Razón (26 dic)",
+        "img": [
+          "spiral-calendar",
+          "classical-building",
+          "mobile-phone"
+        ]
+      }
+    },
+    {
+      "say": "Tres: Hacienda dice que México mantiene el grado de inversión con las ocho calificadoras. Eso ayuda a que el país pague menos por sus préstamos.",
+      "cap": "Hacienda: México mantiene el grado de inversión con las 8 calificadoras",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "MÉXICO, CON BUENA NOTA",
+        "subtitle": "Calificadoras con grado de inversión",
+        "counter": {
+          "label": "de 8 calificadoras",
+          "from": 0,
+          "to": 8,
+          "decimals": 0,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Deuda: 56.4% del PIB",
+            "color": "panel"
+          }
+        ],
+        "source": "La Razón con datos de Hacienda (26 dic)",
+        "img": [
+          "classical-building",
+          "check-mark-button",
+          "bar-chart"
+        ]
+      }
+    },
+    {
+      "say": "Ojo: una tiene perspectiva negativa. Hacienda calcula que la economía crecerá dos punto dos por ciento este año; Banxico, uno punto nueve.",
+      "cap": "Una tiene perspectiva negativa. Crecimiento: Hacienda 2.2%, Banxico 1.9%",
+      "mood": "pensando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "hbars",
+        "title": "¿CUÁNTO CRECE MÉXICO?",
+        "subtitle": "Pronóstico para 2026",
+        "items": [
+          {
+            "label": "Hacienda",
+            "value": 2.2,
+            "text": "2.2%"
+          },
+          {
+            "label": "Banxico",
+            "value": 1.9,
+            "text": "1.9%"
+          }
+        ],
+        "source": "La Razón con datos de Hacienda (26 dic)",
+        "img": [
+          "factory",
+          "seedling",
+          "magnifying-glass-tilted-left"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
