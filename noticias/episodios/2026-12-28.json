@@ -1,0 +1,266 @@
+{
+  "date_label": "LUN 28 DIC",
+  "ticker": "MAGNA PROMEDIO: $23.742  •  NUEVO LEÓN: $24.14  •  JALISCO: $24.02  •  DÓLAR ABRE EN $19.90  •  FIX BANXICO: $19.8510  •  REMESAS ENE-OCT: 53,255 MDD (+2.6%)",
+  "lines": [
+    {
+      "say": "Antes de cargar gasolina esta semana, mira esto: en dos estados la Magna ya pasa de veinticuatro.",
+      "cap": "Antes de cargar gasolina, mira esto: en 2 estados la Magna ya pasa de $24",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "Antes de cargar, *mira esto*",
+        "tag": "HOY · 28 DIC",
+        "counter": {
+          "label": "Magna en Nuevo León (promedio: $23.74)",
+          "prefix": "$",
+          "from": 23.74,
+          "to": 24.14,
+          "decimals": 2,
+          "color": "red"
+        },
+        "img": [
+          "fuel-pump",
+          "warning"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: la Magna promedia veintitrés setenta y cuatro en el país. Pero en Nuevo León llega a veinticuatro catorce y en Jalisco a veinticuatro con dos.",
+      "cap": "Magna: promedio $23.74. Nuevo León $24.14 y Jalisco $24.02",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "hbars",
+        "badge": 1,
+        "title": "MAGNA POR ESTADO",
+        "subtitle": "Precio por litro, 27 de diciembre",
+        "items": [
+          {
+            "label": "Nuevo León",
+            "value": 24.14,
+            "text": "$24.14"
+          },
+          {
+            "label": "Jalisco",
+            "value": 24.021,
+            "text": "$24.02"
+          },
+          {
+            "label": "Promedio",
+            "value": 23.742,
+            "text": "$23.74"
+          }
+        ],
+        "source": "TV Azteca (27 dic) e Infobae (28 dic)",
+        "img": [
+          "oncoming-automobile",
+          "world-map",
+          "chart-increasing"
+        ]
+      }
+    },
+    {
+      "say": "La más barata está en Tamaulipas, en veintiún noventa y cuatro. Y ojo: el uno de enero sube el impuesto a la gasolina.",
+      "cap": "La más barata: Tamaulipas, $21.94. Y el 1 de enero sube el impuesto",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "CARA VS. BARATA",
+        "subtitle": "Litro de Magna",
+        "a": {
+          "label": "NUEVO LEÓN",
+          "value": "$24.14"
+        },
+        "b": {
+          "label": "TAMAULIPAS",
+          "value": "$21.94"
+        },
+        "pill": {
+          "text": "1 de enero: sube el IEPS",
+          "color": "red"
+        },
+        "source": "TV Azteca con datos de PetroIntelligence (27 dic)",
+        "img": [
+          "receipt",
+          "calendar",
+          "oil-drum"
+        ]
+      }
+    },
+    {
+      "say": "Tip: compara antes de cargar. Entre esos dos precios, un tanque de cuarenta litros cambia ochenta y siete pesos con noventa y dos. ¿Tú sabes cuánto pagas por litro?",
+      "cap": "Tip: entre esos precios, 40 litros cambian $87.92. ¿Sabes cuánto pagas?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: COMPARA PRECIOS",
+        "subtitle": "Tanque de 40 litros",
+        "counter": {
+          "label": "de diferencia por tanque",
+          "prefix": "$",
+          "from": 0,
+          "to": 87.92,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "40 × ($24.14 − $21.94)",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de TV Azteca (27 dic)",
+        "img": [
+          "abacus",
+          "motorway",
+          "magnifying-glass-tilted-left"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el dólar arranca la última semana del año en diecinueve noventa, casi donde cerró antes de Navidad.",
+      "cap": "El dólar arranca la última semana del año en $19.90",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "ÚLTIMA SEMANA DEL AÑO",
+        "subtitle": "Apertura del lunes 28 de diciembre",
+        "counter": {
+          "label": "1 dólar =",
+          "prefix": "$",
+          "from": 0,
+          "to": 19.9,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Sigue abajo de $20",
+            "color": "green"
+          }
+        ],
+        "source": "Antena San Luis (28 dic)",
+        "img": [
+          "dollar-banknote",
+          "spiral-calendar",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "La referencia oficial de Banxico para hoy es diecinueve ochenta y cinco. Si pagas algo en dólares, esa es la que cuenta.",
+      "cap": "La referencia oficial de Banxico para hoy: $19.8510",
+      "mood": "explicando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "compare",
+        "title": "APERTURA VS. BANXICO",
+        "subtitle": "Precio del dólar hoy",
+        "a": {
+          "label": "APERTURA",
+          "value": "$19.90"
+        },
+        "b": {
+          "label": "FIX BANXICO",
+          "value": "$19.8510"
+        },
+        "pill": {
+          "text": "Tasa Banxico: 6.25%",
+          "color": "panel"
+        },
+        "source": "Antena San Luis y UnoTV con datos de Banxico (28 dic)",
+        "img": [
+          "currency-exchange",
+          "classical-building",
+          "credit-card"
+        ]
+      }
+    },
+    {
+      "say": "Tres: de enero a octubre llegaron más de cincuenta y tres mil millones de dólares en remesas, dos punto seis por ciento más que el año pasado.",
+      "cap": "Remesas de enero a octubre: 53,255 millones de dólares, +2.6%",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "LLEGAN MÁS REMESAS",
+        "subtitle": "Enero a octubre de 2026",
+        "counter": {
+          "label": "millones de dólares",
+          "from": 0,
+          "to": 53255,
+          "decimals": 0,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "+2.6% anual",
+            "color": "green"
+          }
+        ],
+        "source": "Miled con datos de Banxico (27 dic)",
+        "img": [
+          "people-hugging",
+          "mobile-phone",
+          "envelope-with-arrow"
+        ]
+      }
+    },
+    {
+      "say": "La remesa promedio es de cuatrocientos veintiséis dólares: al tipo de cambio de hoy son ocho mil cuatrocientos setenta y siete pesos. ¿A tu familia le mandan?",
+      "cap": "Remesa promedio: 426 dólares. A $19.90 son $8,477.40. ¿Te mandan?",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "UNA REMESA PROMEDIO",
+        "subtitle": "Octubre de 2026",
+        "a": {
+          "label": "EN DÓLARES",
+          "value": "426"
+        },
+        "b": {
+          "label": "EN PESOS ($19.90)",
+          "value": "$8,477"
+        },
+        "pill": {
+          "text": "96.6% llega por transferencia",
+          "color": "panel"
+        },
+        "source": "Cálculo con datos de Miled y Banxico (27 dic)",
+        "img": [
+          "money-with-wings",
+          "house",
+          "globe-showing-americas"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
