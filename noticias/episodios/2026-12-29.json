@@ -1,0 +1,268 @@
+{
+  "date_label": "MAR 29 DIC",
+  "ticker": "DÓLAR CIERRA EN $19.90 (BANXICO, -0.29% PESO)  •  MÁXIMO DEL DÍA: $19.9981  •  HOY ABRE EN $19.89  •  ROSCA Y CHOCOLATE PARA 15: $1,028 (+14.1%)  •  BMV +0.47% A 71,155  •  PETRÓLEO WTI $79.89",
+  "lines": [
+    {
+      "say": "Un ataque a miles de kilómetros acaba de mover el dólar que tú pagas: casi tocó veinte pesos.",
+      "cap": "Un ataque a miles de kilómetros movió el dólar que pagas: casi tocó $20",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "El dólar *casi toca $20*",
+        "tag": "HOY · 29 DIC",
+        "counter": {
+          "label": "máximo del lunes (cierre previo: $19.84)",
+          "prefix": "$",
+          "from": 19.84,
+          "to": 19.99,
+          "decimals": 2,
+          "color": "red"
+        },
+        "img": [
+          "dollar-banknote",
+          "globe-showing-americas"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: tras el ataque de Estados Unidos a Cuba, el peso perdió cero punto veintinueve por ciento. El dólar cerró en diecinueve noventa, según Banxico.",
+      "cap": "Tras el ataque de EU a Cuba, el peso perdió 0.29%: dólar en $19.90",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "EL PESO SE ASUSTA",
+        "subtitle": "Cierre del lunes 28 de diciembre",
+        "counter": {
+          "label": "1 dólar = (jueves: $19.84)",
+          "prefix": "$",
+          "from": 19.8424,
+          "to": 19.9,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Peso: -0.29%",
+            "color": "red"
+          }
+        ],
+        "source": "El Financiero con datos de Banxico (29 dic)",
+        "img": [
+          "globe-showing-americas",
+          "chart-increasing",
+          "warning"
+        ]
+      }
+    },
+    {
+      "say": "En la madrugada llegó a diecinueve noventa y nueve, y hoy amanece en diecinueve ochenta y nueve.",
+      "cap": "En la madrugada llegó a $19.99; hoy amanece en $19.89",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "MÁXIMO VS. HOY",
+        "subtitle": "Precio del dólar",
+        "a": {
+          "label": "MÁXIMO DEL LUNES",
+          "value": "$19.99"
+        },
+        "b": {
+          "label": "HOY, APERTURA",
+          "value": "$19.89"
+        },
+        "pill": {
+          "text": "Compara antes de cambiar",
+          "color": "yel"
+        },
+        "source": "El Financiero (29 dic) e Infobae con datos de Dow Jones (29 dic)",
+        "img": [
+          "currency-exchange",
+          "alarm-clock",
+          "sunrise"
+        ]
+      }
+    },
+    {
+      "say": "Tip: si pagas algo en dólares, haz cuentas. Mil dólares cuestan hoy cincuenta y siete pesos con sesenta más que el jueves. ¿Te toca pagar algo en dólares?",
+      "cap": "Tip: mil dólares cuestan $57.60 más que el jueves. ¿Pagas en dólares?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: HAZ CUENTAS",
+        "subtitle": "Si pagas 1,000 dólares",
+        "counter": {
+          "label": "más que con el cierre del jueves",
+          "prefix": "$",
+          "from": 0,
+          "to": 57.6,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "1,000 × 5.76 centavos",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de Banxico (El Financiero, 29 dic)",
+        "img": [
+          "abacus",
+          "credit-card",
+          "memo"
+        ]
+      }
+    },
+    {
+      "say": "Dos: partir la rosca va a salir más caro. Una rosca grande con chocolate para quince personas costará en promedio mil veintiocho pesos.",
+      "cap": "Rosca grande con chocolate para 15 personas: $1,028 en promedio",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "LA ROSCA, MÁS CARA",
+        "subtitle": "Rosca grande y chocolate, hasta 15 personas",
+        "counter": {
+          "label": "en promedio (enero 2026: $901)",
+          "prefix": "$",
+          "from": 901,
+          "to": 1028,
+          "decimals": 0,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Aumento: +14.1%",
+            "color": "red"
+          }
+        ],
+        "source": "El Financiero con datos de ANPEC (29 dic)",
+        "img": [
+          "crown",
+          "hot-beverage",
+          "wrapped-gift"
+        ]
+      }
+    },
+    {
+      "say": "Una rosca grande sola va de seiscientos cuarenta pesos en la panadería de la colonia a setecientos sesenta en franquicias. Compara antes de comprar.",
+      "cap": "Rosca grande sola: $640 en panadería de colonia, $760 en franquicia",
+      "mood": "pensando",
+      "scene": {
+        "type": "hbars",
+        "title": "¿DÓNDE LA COMPRAS?",
+        "subtitle": "Rosca grande tradicional",
+        "items": [
+          {
+            "label": "Franquicia",
+            "value": 760,
+            "text": "$760"
+          },
+          {
+            "label": "Súper",
+            "value": 695,
+            "text": "$695"
+          },
+          {
+            "label": "Panadería",
+            "value": 640,
+            "text": "$640"
+          }
+        ],
+        "source": "El Financiero con datos de ANPEC (29 dic)",
+        "img": [
+          "bread",
+          "shopping-cart",
+          "house"
+        ]
+      }
+    },
+    {
+      "say": "Tres: aun con el susto, la Bolsa Mexicana subió cero punto cuarenta y siete por ciento y cerró en setenta y un mil ciento cincuenta y cinco puntos.",
+      "cap": "Aun con el susto, la Bolsa Mexicana subió 0.47%: cerró en 71,155 puntos",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "LA BOLSA AGUANTA",
+        "subtitle": "Cierre del lunes 28 de diciembre",
+        "counter": {
+          "label": "puntos del IPC",
+          "from": 70820,
+          "to": 71155,
+          "decimals": 0,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "+0.47% en el día",
+            "color": "green"
+          }
+        ],
+        "source": "El Financiero (29 dic)",
+        "img": [
+          "classical-building",
+          "chart-increasing",
+          "bar-chart"
+        ]
+      }
+    },
+    {
+      "say": "En Nueva York, el Dow Jones bajó cero punto once por ciento, y el petróleo cayó uno punto veintinueve, a setenta y nueve con ochenta y nueve dólares.",
+      "cap": "Dow Jones -0.11%. El petróleo WTI cayó 1.29%, a 79.89 dólares",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "AFUERA DE MÉXICO",
+        "subtitle": "Lunes 28 de diciembre",
+        "a": {
+          "label": "DOW JONES",
+          "value": "-0.11%"
+        },
+        "b": {
+          "label": "PETRÓLEO WTI",
+          "value": "-1.29%"
+        },
+        "pill": {
+          "text": "Barril: 79.89 dólares",
+          "color": "panel"
+        },
+        "source": "El Financiero (29 dic)",
+        "img": [
+          "statue-of-liberty",
+          "oil-drum",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
