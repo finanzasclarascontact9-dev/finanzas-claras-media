@@ -1,0 +1,268 @@
+{
+  "date_label": "MIÉ 30 DIC",
+  "ticker": "MAGNA: $23.745 (+1.2 CENTAVOS EN LA SEMANA)  •  PREMIUM: $28.657  •  DIÉSEL: $26.997  •  DÓLAR CIERRA EN $19.8937 (BANXICO)  •  IMPORTACIÓN DE GRANOS ENE-NOV: 45.51 MILLONES DE TONELADAS",
+  "lines": [
+    {
+      "say": "La gasolina y el dólar casi no se movieron… pero México rompió récord comprando granos del extranjero.",
+      "cap": "La gasolina y el dólar casi no se movieron… pero hay récord en granos",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "Récord: México *compra más granos afuera*",
+        "tag": "HOY · 30 DIC",
+        "counter": {
+          "label": "millones de toneladas, ene-nov (2025: 43.55)",
+          "from": 43.55,
+          "to": 45.51,
+          "decimals": 2,
+          "color": "red"
+        },
+        "img": [
+          "ear-of-corn",
+          "ship"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: la gasolina sube de a poquito. La Magna va en veintitrés setenta y cuatro, apenas un centavo arriba de hace una semana.",
+      "cap": "La Magna va en $23.745: apenas 1.2 centavos más que hace una semana",
+      "mood": "pensando",
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "GASOLINA, DE A POQUITO",
+        "subtitle": "Magna, promedio nacional por litro",
+        "counter": {
+          "label": "29 de diciembre (22 dic: $23.733)",
+          "prefix": "$",
+          "from": 23.733,
+          "to": 23.745,
+          "decimals": 3,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Semana: +1.2 centavos",
+            "color": "red"
+          }
+        ],
+        "source": "Línea Directa con datos de PetroIntelligence (29 dic)",
+        "img": [
+          "fuel-pump",
+          "oncoming-automobile",
+          "chart-increasing"
+        ]
+      }
+    },
+    {
+      "say": "La Premium está en veintiocho sesenta y seis y el diésel en veintiséis noventa y nueve.",
+      "cap": "Premium: $28.657. Diésel: $26.997",
+      "mood": "explicando",
+      "scene": {
+        "type": "hbars",
+        "title": "¿CUÁNTO CUESTA EL LITRO?",
+        "subtitle": "Promedio nacional, 29 de diciembre",
+        "items": [
+          {
+            "label": "Premium",
+            "value": 28.657,
+            "text": "$28.657"
+          },
+          {
+            "label": "Diésel",
+            "value": 26.997,
+            "text": "$26.997"
+          },
+          {
+            "label": "Magna",
+            "value": 23.745,
+            "text": "$23.745"
+          }
+        ],
+        "source": "Infobae (30 dic) y PetroIntelligence (29 dic)",
+        "img": [
+          "articulated-lorry",
+          "oil-drum",
+          "receipt"
+        ]
+      }
+    },
+    {
+      "say": "Tip: antes del viaje de Año Nuevo, saca la cuenta. Un tanque de cuarenta litros de Magna cuesta novecientos cuarenta y nueve pesos con ochenta. ¿Tú vas a salir a carretera?",
+      "cap": "Tip: 40 litros de Magna cuestan $949.80. ¿Vas a salir a carretera?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: SACA LA CUENTA",
+        "subtitle": "Tanque de 40 litros de Magna",
+        "counter": {
+          "label": "a precio promedio",
+          "prefix": "$",
+          "from": 0,
+          "to": 949.8,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "40 × $23.745",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de PetroIntelligence (29 dic)",
+        "img": [
+          "abacus",
+          "motorway",
+          "luggage"
+        ]
+      }
+    },
+    {
+      "say": "Dos: el peso aguantó el susto por Cuba. Ayer ganó cero punto cero tres por ciento y el dólar cerró en diecinueve ochenta y nueve, según Banxico.",
+      "cap": "El peso aguantó el susto por Cuba: +0.03%, dólar en $19.89 (Banxico)",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "EL PESO AGUANTA",
+        "subtitle": "Cierre del martes 29 de diciembre",
+        "counter": {
+          "label": "1 dólar = (lunes: $19.90)",
+          "prefix": "$",
+          "from": 19.9,
+          "to": 19.8937,
+          "decimals": 4,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Peso: +0.03%",
+            "color": "green"
+          }
+        ],
+        "source": "El CEO con datos de Banxico (29 dic)",
+        "img": [
+          "dollar-banknote",
+          "shield",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "En el día se movió entre diecinueve ochenta y cuatro y diecinueve noventa y tres. Con poco movimiento de fin de año, ojo con los cambios bruscos.",
+      "cap": "En el día se movió entre $19.84 y $19.93. Ojo con los cambios bruscos",
+      "mood": "explicando",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "compare",
+        "title": "MÍNIMO VS. MÁXIMO",
+        "subtitle": "Dólar, martes 29 de diciembre",
+        "a": {
+          "label": "MÍNIMO",
+          "value": "$19.84"
+        },
+        "b": {
+          "label": "MÁXIMO",
+          "value": "$19.93"
+        },
+        "pill": {
+          "text": "Poco volumen de fin de año",
+          "color": "yel"
+        },
+        "source": "El CEO con análisis de Monex (29 dic)",
+        "img": [
+          "currency-exchange",
+          "spiral-calendar",
+          "mobile-phone"
+        ]
+      }
+    },
+    {
+      "say": "Tres: de enero a noviembre, México importó un récord de cuarenta y cinco punto cincuenta y un millones de toneladas de granos y oleaginosas.",
+      "cap": "Ene-nov: México importó un récord de 45.51 millones de toneladas de granos",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "RÉCORD DE GRANOS",
+        "subtitle": "Granos y oleaginosas, enero a noviembre",
+        "counter": {
+          "label": "millones de toneladas importadas",
+          "from": 0,
+          "to": 45.51,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Récord histórico",
+            "color": "red"
+          }
+        ],
+        "source": "AMLAC con datos de GCMA (29 dic)",
+        "img": [
+          "sheaf-of-rice",
+          "package",
+          "world-map"
+        ]
+      }
+    },
+    {
+      "say": "Y nos costó catorce mil ochocientos setenta y tres millones de dólares. Mientras más compramos afuera, más nos pega cuando sube el dólar.",
+      "cap": "Costo: 14,873 millones de dólares. Si sube el dólar, más nos pega",
+      "mood": "pensando",
+      "scene": {
+        "type": "stat",
+        "title": "¿CUÁNTO NOS COSTÓ?",
+        "subtitle": "Importación de granos, enero a noviembre",
+        "counter": {
+          "label": "millones de dólares",
+          "from": 0,
+          "to": 14873,
+          "decimals": 0,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Más compras = más dólares",
+            "color": "panel"
+          }
+        ],
+        "source": "AMLAC con datos de GCMA (29 dic)",
+        "img": [
+          "flatbread",
+          "money-with-wings",
+          "bread"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
