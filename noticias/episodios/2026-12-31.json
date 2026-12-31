@@ -1,0 +1,263 @@
+{
+  "date_label": "JUE 31 DIC",
+  "ticker": "DÓLAR CIERRA EN $20.03 (BANXICO)  •  PESO -0.69% EN EL DÍA  •  PESO -9.5% EN 2026 (MONEX)  •  DEUDA PÚBLICA: 52.8% DEL PIB  •  $149,856 POR HABITANTE  •  BMV 70,631 (-0.24%)  •  BMV EN 2026: +9.83%",
+  "lines": [
+    {
+      "say": "¿Vas a pagar o cambiar dólares en Año Nuevo? Ojo: el dólar volvió a pasar de veinte pesos.",
+      "cap": "¿Vas a pagar o cambiar dólares en Año Nuevo? El dólar volvió a pasar de $20",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "El dólar *otra vez arriba de $20*",
+        "tag": "HOY · 31 DIC",
+        "counter": {
+          "label": "1 dólar (cierre previo: $19.89)",
+          "prefix": "$",
+          "from": 19.89,
+          "to": 20.03,
+          "decimals": 2,
+          "color": "red"
+        },
+        "img": [
+          "dollar-banknote",
+          "party-popper"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: el peso perdió cero punto sesenta y nueve por ciento y el dólar cerró en veinte con tres centavos, según Banxico. En el año, el peso cae nueve punto cinco por ciento.",
+      "cap": "Dólar en $20.03 (Banxico): peso -0.69% en el día y -9.5% en 2026",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "EL DÓLAR PASA DE $20",
+        "subtitle": "Cierre del miércoles 30 de diciembre",
+        "counter": {
+          "label": "1 dólar = (martes: $19.89)",
+          "prefix": "$",
+          "from": 19.89,
+          "to": 20.03,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Peso en 2026: -9.5%",
+            "color": "red"
+          }
+        ],
+        "source": "Infobae con datos de Banxico (30 dic) y Bloomberg Línea con datos de Monex (30 dic)",
+        "img": [
+          "chart-increasing",
+          "money-with-wings",
+          "spiral-calendar"
+        ]
+      }
+    },
+    {
+      "say": "¿Por qué? El dólar se fortaleció en el mundo y crecen las apuestas a que Estados Unidos suba sus tasas en enero.",
+      "cap": "El dólar se fortaleció y crecen apuestas de alza de tasas en EU en enero",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "¿QUÉ LO MOVIÓ?",
+        "subtitle": "Factores del miércoles",
+        "a": {
+          "label": "ÍNDICE DÓLAR",
+          "value": "+0.17%"
+        },
+        "b": {
+          "label": "PROB. ALZA EN ENERO",
+          "value": "Más de 80%"
+        },
+        "pill": {
+          "text": "Próxima decisión: 27 de enero",
+          "color": "panel"
+        },
+        "source": "La Jornada (30 dic)",
+        "img": [
+          "statue-of-liberty",
+          "globe-showing-americas",
+          "classical-building"
+        ]
+      }
+    },
+    {
+      "say": "Tip: haz cuentas. Quinientos dólares hoy cuestan sesenta y ocho pesos con sesenta y cinco más que el martes. ¿Tienes pagos en dólares?",
+      "cap": "Tip: 500 dólares cuestan $68.65 más que el martes. ¿Pagas en dólares?",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: HAZ CUENTAS",
+        "subtitle": "Si pagas 500 dólares",
+        "counter": {
+          "label": "más que con el cierre del martes",
+          "prefix": "$",
+          "from": 0,
+          "to": 68.65,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "500 × 13.73 centavos",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de La Jornada (30 dic)",
+        "img": [
+          "abacus",
+          "credit-card",
+          "memo"
+        ]
+      }
+    },
+    {
+      "say": "Dos: la deuda pública llegó a cincuenta y dos punto ocho por ciento del tamaño de la economía: más de veinte billones de pesos.",
+      "cap": "La deuda pública llegó a 52.8% del PIB: más de 20 billones de pesos",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Ojo!",
+        "icon": "eyes"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "DEUDA DEL PAÍS",
+        "subtitle": "Al cierre de noviembre de 2026",
+        "counter": {
+          "label": "del PIB",
+          "suffix": "%",
+          "from": 0,
+          "to": 52.8,
+          "decimals": 1,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "20.14 billones de pesos",
+            "color": "panel"
+          }
+        ],
+        "source": "Infobae con datos de Hacienda (30 dic)",
+        "img": [
+          "classical-building",
+          "receipt",
+          "scroll"
+        ]
+      }
+    },
+    {
+      "say": "Son ciento cuarenta y nueve mil ochocientos cincuenta y seis pesos por habitante, y casi trece de cada cien pesos de gasto se van a la deuda.",
+      "cap": "Son $149,856 por habitante. Casi 13 de cada 100 pesos de gasto, a la deuda",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "¿CUÁNTO NOS TOCA?",
+        "subtitle": "Deuda pública",
+        "a": {
+          "label": "POR HABITANTE",
+          "value": "$149,856"
+        },
+        "b": {
+          "label": "DE CADA $100 DE GASTO",
+          "value": "Casi $13"
+        },
+        "pill": {
+          "text": "Intereses y costos, ene-oct",
+          "color": "panel"
+        },
+        "source": "Infobae con datos de Hacienda (30 dic)",
+        "img": [
+          "busts-in-silhouette",
+          "money-bag",
+          "chart-increasing"
+        ]
+      }
+    },
+    {
+      "say": "Tres: la Bolsa Mexicana bajó cero punto veinticuatro por ciento y quedó en setenta mil seiscientos treinta y un puntos.",
+      "cap": "La Bolsa Mexicana bajó 0.24%, segunda caída seguida: 70,631 puntos",
+      "mood": "pensando",
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "LA BOLSA CIERRA EL AÑO",
+        "subtitle": "Cierre del miércoles 30 de diciembre",
+        "counter": {
+          "label": "puntos del IPC",
+          "from": 0,
+          "to": 70631,
+          "decimals": 0,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "-0.24% en el día",
+            "color": "red"
+          }
+        ],
+        "source": "Infobae con datos de EFE (30 dic)",
+        "img": [
+          "bar-chart",
+          "office-building",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "Pero en el año gana nueve punto ochenta y tres por ciento. ¿Cómo te fue a ti en dos mil veintiséis?",
+      "cap": "Pero en 2026 gana 9.83%; diciembre le restó 1.83%. ¿Cómo te fue en 2026?",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "compare",
+        "title": "BOLSA MEXICANA EN 2026",
+        "subtitle": "Cambio acumulado",
+        "a": {
+          "label": "EN EL AÑO",
+          "value": "+9.83%"
+        },
+        "b": {
+          "label": "EN DICIEMBRE",
+          "value": "-1.83%"
+        },
+        "pill": {
+          "text": "Último día del año: hoy",
+          "color": "panel"
+        },
+        "source": "Infobae con datos de EFE (30 dic)",
+        "img": [
+          "trophy",
+          "sparkles",
+          "calendar"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
