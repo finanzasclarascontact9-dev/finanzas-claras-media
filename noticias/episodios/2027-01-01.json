@@ -1,0 +1,275 @@
+{
+  "date_label": "VIE 1 ENE",
+  "ticker": "DÓLAR CIERRA 2026 EN $20.0453 (BANXICO)  •  PESO -11.31% EN 2026  •  SALARIO MÍNIMO: $348.12 DESDE HOY  •  FRONTERA: $462.91  •  BOLSA MEXICANA +9.72% EN 2026  •  S&P 500 +6.1%  •  NASDAQ +5.4%  •  DOW +3.0%",
+  "lines": [
+    {
+      "say": "En un año, el dólar pasó de dieciocho pesos a más de veinte. Y eso pega en tu bolsillo.",
+      "cap": "En un año, el dólar pasó de $18 a más de $20. Y eso pega en tu bolsillo",
+      "mood": "sorprendido",
+      "scene": {
+        "type": "hook",
+        "title": "El dólar *subió más de $2* en 2026",
+        "tag": "HOY · 1 ENE",
+        "counter": {
+          "label": "1 dólar (cierre 2025: $18.01)",
+          "prefix": "$",
+          "from": 18.01,
+          "to": 20.05,
+          "decimals": 2,
+          "color": "red"
+        },
+        "img": [
+          "dollar-banknote",
+          "spiral-calendar"
+        ]
+      }
+    },
+    {
+      "say": "Soy MONE, y estas son tus tres noticias de hoy.",
+      "cap": "Soy MONE y estas son tus 3 noticias de hoy",
+      "scene": {
+        "type": "intro"
+      }
+    },
+    {
+      "say": "Uno: el peso cerró el año en veinte pesos con cuatro centavos por dólar, según Banxico. Perdió once punto treinta y uno por ciento.",
+      "cap": "El dólar cerró 2026 en $20.0453 (Banxico): el peso perdió 11.31% en el año",
+      "mood": "preocupado",
+      "react": {
+        "text": "¡Uff!",
+        "icon": "face-screaming-in-fear"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 1,
+        "title": "ASÍ CERRÓ EL PESO 2026",
+        "subtitle": "Cierre del 31 de diciembre",
+        "counter": {
+          "label": "1 dólar = (cierre 2025: $18.01)",
+          "prefix": "$",
+          "from": 18.01,
+          "to": 20.05,
+          "decimals": 2,
+          "color": "red"
+        },
+        "pills": [
+          {
+            "text": "Peso en 2026: -11.31%",
+            "color": "red"
+          }
+        ],
+        "source": "Infobae con datos de EFE y Banxico (31 dic)",
+        "img": [
+          "chart-increasing",
+          "money-with-wings",
+          "bank"
+        ]
+      }
+    },
+    {
+      "say": "Fue su peor año desde dos mil veinticuatro, y todos sus cierres arriba de veinte pesos llegaron en diciembre.",
+      "cap": "Su peor año desde 2024; todos sus cierres arriba de $20, en diciembre",
+      "mood": "pensando",
+      "scene": {
+        "type": "compare",
+        "title": "EL AÑO DEL PESO",
+        "subtitle": "Cierres de 2026 (Banxico)",
+        "a": {
+          "label": "MEJOR: 4 SEP",
+          "value": "$16.89"
+        },
+        "b": {
+          "label": "PEOR: 18 DIC",
+          "value": "$20.14"
+        },
+        "pill": {
+          "text": "4 meses seguidos a la baja",
+          "color": "panel"
+        },
+        "source": "Infobae con datos de EFE y Banxico (31 dic)",
+        "img": [
+          "roller-coaster",
+          "calendar",
+          "chart-decreasing"
+        ]
+      }
+    },
+    {
+      "say": "Tip: haz cuentas. Mil dólares hoy cuestan dos mil treinta y siete pesos con treinta más que hace un año. ¿Tú pagas algo en dólares?",
+      "cap": "Tip: 1,000 dólares cuestan $2,037.30 más que hace un año",
+      "mood": "explicando",
+      "scene": {
+        "type": "stat",
+        "theme": "tip",
+        "title": "TIP: HAZ CUENTAS",
+        "subtitle": "Si pagas 1,000 dólares",
+        "counter": {
+          "label": "más que con el cierre de 2025",
+          "prefix": "$",
+          "from": 0,
+          "to": 2037.3,
+          "decimals": 2,
+          "color": "yel"
+        },
+        "pills": [
+          {
+            "text": "1,000 × ($20.0453 - $18.0080)",
+            "color": "panel"
+          }
+        ],
+        "source": "Cálculo con datos de Banxico vía Infobae/EFE (31 dic)",
+        "img": [
+          "abacus",
+          "credit-card",
+          "memo"
+        ]
+      }
+    },
+    {
+      "say": "Dos: desde hoy el salario mínimo sube diez punto cinco por ciento, a trescientos cuarenta y ocho pesos con doce al día.",
+      "cap": "Desde hoy el salario mínimo sube 10.5%: $348.12 al día; frontera, $462.91",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Bien!",
+        "icon": "rocket"
+      },
+      "scene": {
+        "type": "stat",
+        "badge": 2,
+        "title": "SALARIO MÍNIMO 2027",
+        "subtitle": "Vigente desde el 1 de enero",
+        "counter": {
+          "label": "por día (2026: $315.04)",
+          "prefix": "$",
+          "from": 315.04,
+          "to": 348.12,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Frontera norte: $462.91 (+5%)",
+            "color": "panel"
+          }
+        ],
+        "source": "Ámbito y Vanguardia con datos del DOF (30 dic)",
+        "img": [
+          "construction-worker",
+          "briefcase",
+          "money-bag"
+        ]
+      }
+    },
+    {
+      "say": "Ojo, si tienes pensión del Seguro Social: tu ajuste por inflación llega hasta el pago de febrero. ¿Ya sabías?",
+      "cap": "Ojo pensionados del IMSS: su ajuste por inflación llega hasta febrero",
+      "mood": "explicando",
+      "scene": {
+        "type": "compare",
+        "title": "¿Y LAS PENSIONES?",
+        "subtitle": "Pensionados actuales del IMSS",
+        "a": {
+          "label": "PAGO DE ENERO (4 ENE)",
+          "value": "Sin cambio"
+        },
+        "b": {
+          "label": "PAGO DE FEBRERO",
+          "value": "Ajuste por inflación"
+        },
+        "pill": {
+          "text": "No reciben el 10.5% del mínimo",
+          "color": "panel"
+        },
+        "source": "Ámbito (30 dic)",
+        "img": [
+          "older-person",
+          "hospital",
+          "alarm-clock"
+        ]
+      }
+    },
+    {
+      "say": "Tres: la Bolsa Mexicana cerró el año en setenta mil quinientos cincuenta y ocho puntos, con una ganancia de nueve punto setenta y dos por ciento.",
+      "cap": "La Bolsa Mexicana cerró 2026 en 70,558 puntos: ganó 9.72% en el año",
+      "mood": "celebrando",
+      "scene": {
+        "type": "stat",
+        "badge": 3,
+        "title": "LA BOLSA CIERRA 2026",
+        "subtitle": "Índice principal, 31 de diciembre",
+        "counter": {
+          "label": "ganancia en el año",
+          "prefix": "+",
+          "suffix": "%",
+          "from": 0,
+          "to": 9.72,
+          "decimals": 2,
+          "color": "green"
+        },
+        "pills": [
+          {
+            "text": "Cierre: 70,558 puntos",
+            "color": "panel"
+          }
+        ],
+        "source": "Infobae con datos de EFE (31 dic)",
+        "img": [
+          "bar-chart",
+          "office-building",
+          "trophy"
+        ]
+      }
+    },
+    {
+      "say": "Y le ganó a Wall Street: el S and P quinientos subió seis punto uno por ciento y el Dow Jones, tres.",
+      "cap": "Le ganó a Wall Street: S&P 500 +6.1%, Nasdaq +5.4% y Dow Jones +3.0%",
+      "mood": "celebrando",
+      "react": {
+        "text": "¡Wow!",
+        "icon": "star-struck"
+      },
+      "scene": {
+        "type": "hbars",
+        "title": "GANANCIA EN 2026",
+        "subtitle": "Bolsas de México y EU",
+        "items": [
+          {
+            "label": "Bolsa Mexicana",
+            "value": 9.72,
+            "text": "+9.72%"
+          },
+          {
+            "label": "S&P 500",
+            "value": 6.1,
+            "text": "+6.1%"
+          },
+          {
+            "label": "Nasdaq",
+            "value": 5.4,
+            "text": "+5.4%"
+          },
+          {
+            "label": "Dow Jones",
+            "value": 3.0,
+            "text": "+3.0%"
+          }
+        ],
+        "source": "El Financiero e Infobae/EFE (31 dic)",
+        "img": [
+          "statue-of-liberty",
+          "sparkles",
+          "globe-showing-americas"
+        ]
+      }
+    },
+    {
+      "say": "Sígueme para no perderte MONEticias: las noticias de finanzas cada mañana, en un minuto. ¡Nos vemos mañana!",
+      "cap": "Sígueme: MONEticias cada mañana en 1 minuto",
+      "scene": {
+        "type": "outro",
+        "title": "SÍGUEME",
+        "text": "MONEticias: noticias de finanzas cada mañana en 1 minuto"
+      }
+    }
+  ]
+}
